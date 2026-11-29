@@ -4,7 +4,7 @@ import type { Perfil, Post } from '../../motor/tipos';
 import { dataCompleta, h, midiaEl, naoEncontrado, textoRico, verPerfil, verPost } from '../comum';
 import { registrar } from '../registro';
 import type { ContextoPagina } from '../registro';
-import { abrirOnion, avatarAnonimo, ex, link, numBR, paginaOnion, portao, semente, slugHandle } from './base';
+import { abrirOnion, avatarAnonimo, ex, link, numBR, paginaOnion, portao, rotularTabela, semente, slugHandle } from './base';
 
 const DOMINIO = 'balcao6efhhpsianls6wqtvb4y3zmmdubcgfkbaedla3teilld37opcd.onion';
 
@@ -88,7 +88,7 @@ function listagem(ctx: ContextoPagina): HTMLElement {
       link(ctx, DOMINIO, cat ? 'todas' : h('b', null, 'todas')),
       ...cats.map((c) => [' · ', link(ctx, `${DOMINIO}/?cat=${encodeURIComponent(c)}`, c === cat ? h('b', null, c) : c)]).flat(),
     ),
-    h('table', { class: 'me-tabela' },
+    rotularTabela(h('table', { class: 'me-tabela' },
       h('thead', null, h('tr', null, ...['Anúncio', 'Categoria', 'Setor', 'País', 'Vendedor', 'Preço', 'Escrow', 'Status'].map((t) => h('th', null, t)))),
       h('tbody', null, ...lista.map((p) => {
         const v = perfil(p.autor);
@@ -104,7 +104,7 @@ function listagem(ctx: ContextoPagina): HTMLElement {
           h('td', null, selo(s)),
         );
       })),
-    ),
+    )),
     lista.length ? null : h('p', null, 'Nada nesta categoria. O que é raro, e suspeito.'),
   );
 }

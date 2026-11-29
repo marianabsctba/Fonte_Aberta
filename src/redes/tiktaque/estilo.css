@@ -11,12 +11,17 @@
   container-type: inline-size;
   container-name: tiktaque;
   display: flex;
-  align-items: flex-start;
+  flex-direction: column;
   min-height: 100%;
   background: var(--tt-fundo);
   color: var(--tt-texto);
   font: 15px/1.4 'IBM Plex Sans', system-ui, sans-serif;
   box-sizing: border-box;
+}
+.site-tiktaque .tt-app {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: flex-start;
 }
 .site-tiktaque *,
 .site-tiktaque *::before,
@@ -877,4 +882,112 @@
 .site-tiktaque .tt-usuario-txt {
   flex: 1;
   min-width: 0;
+}
+
+/* celular: barra de ícones embaixo, grade de 3 colunas */
+@container tiktaque (max-width: 600px) {
+  .site-tiktaque .tt-app {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .site-tiktaque .tt-principal {
+    flex: 1 0 auto;
+  }
+  .site-tiktaque .tt-nav {
+    order: 2;
+    position: sticky;
+    top: auto;
+    bottom: 0;
+    z-index: 6;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 4px 6px;
+    gap: 0;
+    border-right: 0;
+    border-top: 1px solid var(--tt-borda);
+    background: var(--tt-fundo);
+  }
+  .site-tiktaque .tt-nav .tt-logo,
+  .site-tiktaque .tt-nav-sep,
+  .site-tiktaque .tt-nav-conta,
+  .site-tiktaque .tt-nav-dica {
+    display: none;
+  }
+  .site-tiktaque .tt-nav-item {
+    padding: 8px;
+  }
+  .site-tiktaque .tt-nav-item .svg svg {
+    width: 24px;
+    height: 24px;
+  }
+  .site-tiktaque .tt-pagina {
+    padding: 14px 10px 30px;
+  }
+  .site-tiktaque .tt-titulo-pag {
+    font-size: 21px;
+  }
+  .site-tiktaque .tt-feed {
+    padding: 10px 10px 30px;
+  }
+  .site-tiktaque .tt-feed-video {
+    margin-left: 0;
+    gap: 10px;
+  }
+  .site-tiktaque .tt-perfil-cab {
+    gap: 14px;
+  }
+  .site-tiktaque .tt-perfil-av .avatar {
+    width: 84px !important;
+    height: 84px !important;
+  }
+  .site-tiktaque .tt-perfil-info h1 {
+    font-size: 21px;
+    overflow-wrap: anywhere;
+  }
+  .site-tiktaque .tt-perfil-numeros {
+    flex-wrap: wrap;
+    gap: 4px 14px;
+  }
+  .site-tiktaque .tt-abas {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .site-tiktaque .tt-abas button {
+    flex: none;
+    padding: 10px 14px;
+  }
+  .site-tiktaque .tt-grade {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .site-tiktaque .tt-live {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+  .site-tiktaque .tt-live-dados {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .site-tiktaque .tt-live-dados dd {
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+  }
+  .site-tiktaque .tt-video-palco {
+    padding: 12px 8px;
+  }
+  .site-tiktaque .tt-video-lado {
+    padding: 14px 10px 30px;
+  }
+  .site-tiktaque .tt-chat {
+    overflow-wrap: anywhere;
+  }
+  .site-tiktaque img {
+    max-width: 100%;
+  }
+}
+.nav-pagina > .site-tiktaque {
+  overflow-x: clip;
 }

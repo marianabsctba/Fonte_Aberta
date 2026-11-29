@@ -221,3 +221,34 @@
   .site-rostolivro .rl-perfil-foto .avatar { width: 120px !important; height: 120px !important; }
   .site-rostolivro .rl-fotos-grade { grid-template-columns: repeat(3, 1fr); }
 }
+/* celular */
+@container (max-width: 600px) {
+  .site-rostolivro .rl-topo { display: flex; gap: 6px; padding: 0 8px; }
+  .site-rostolivro .rl-topo-esq { flex: 1; min-width: 0; gap: 6px; }
+  .site-rostolivro .rl-logo svg { width: 34px; height: 34px; }
+  .site-rostolivro .rl-busca { width: auto; flex: 1; min-width: 0; padding: 7px 10px; }
+  .site-rostolivro .rl-busca input { min-width: 0; }
+  .site-rostolivro .rl-topo-meio { gap: 0; }
+  .site-rostolivro .rl-aba { width: 42px; }
+  .site-rostolivro .rl-conta { display: block; max-width: 74px; padding: 4px 8px; font-size: 11px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-rostolivro .rl-corpo { padding: 10px 0 40px; }
+  .site-rostolivro .rl-perfil, .site-rostolivro .rl-grupo { margin-top: -10px; }
+  .site-rostolivro .rl-capa { height: 140px; border-radius: 0; }
+  .site-rostolivro .rl-capa.grupo { height: 140px; padding: 14px; font-size: 22px; }
+  .site-rostolivro .rl-perfil-id { padding: 0 12px 12px; gap: 10px; margin-top: -44px; }
+  .site-rostolivro .rl-perfil-foto .avatar { width: 96px !important; height: 96px !important; }
+  .site-rostolivro .rl-perfil-nome { flex-basis: 100%; }
+  .site-rostolivro .rl-perfil-nome h1 { font-size: 22px; flex-wrap: wrap; overflow-wrap: anywhere; }
+  .site-rostolivro .rl-perfil-botoes { flex-wrap: wrap; }
+  .site-rostolivro .rl-perfil-abas { padding: 0 6px; overflow-x: auto; scrollbar-width: none; }
+  .site-rostolivro .rl-perfil-abas button { padding: 12px 10px 10px; white-space: nowrap; flex: none; }
+  .site-rostolivro .rl-grupo-id { padding: 12px 14px; }
+  .site-rostolivro .rl-grupo-id h1 { font-size: 22px; overflow-wrap: anywhere; }
+  .site-rostolivro .rl-amigos-grade { grid-template-columns: minmax(0, 1fr); }
+  .site-rostolivro .rl-cartao { border-radius: 0; padding: 12px; margin-bottom: 10px; }
+  .site-rostolivro .rl-midias { margin-left: -12px; margin-right: -12px; }
+  .site-rostolivro .rl-texto.grande { font-size: 19px; }
+  .site-rostolivro .rl-balao, .site-rostolivro .rl-cartao-quem { overflow-wrap: anywhere; }
+  .site-rostolivro img { max-width: 100%; }
+}
+.nav-pagina > .site-rostolivro { overflow-x: clip; }

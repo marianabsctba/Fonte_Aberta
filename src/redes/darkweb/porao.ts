@@ -4,7 +4,7 @@ import type { Perfil, Post } from '../../motor/tipos';
 import { dataCompleta, h, mesAno, naoEncontrado, textoRico, verPerfil, verPost } from '../comum';
 import { registrar } from '../registro';
 import type { ContextoPagina } from '../registro';
-import { abrirOnion, avatarAnonimo, ex, link, paginaOnion, portao, postsComRespostas, semente, slugHandle } from './base';
+import { abrirOnion, avatarAnonimo, ex, link, paginaOnion, portao, postsComRespostas, rotularTabela, semente, slugHandle } from './base';
 
 const DOMINIO = 'poraokeucrlbqbnccn2dhu6sm7b3jedj2fsulrcbgvnksojzwhsq4xj7.onion';
 const EMAIL_CORP = 'analista@lupaacida.exemplo';
@@ -94,10 +94,10 @@ function indice(ctx: ContextoPagina): HTMLElement {
     );
   });
   return moldura(ctx,
-    h('table', { class: 'po-tabela' },
+    rotularTabela(h('table', { class: 'po-tabela' },
       h('thead', null, h('tr', null, h('th', null, ''), h('th', null, 'Seção'), h('th', null, 'Tópicos'), h('th', null, 'Posts'), h('th', null, 'Último post'))),
       h('tbody', null, ...linhas),
-    ),
+    )),
     h('p', { class: 'po-legenda' }, registrado()
       ? 'Membros cadastrados leem tudo. Lembrete: ler também deixa rastro.'
       : 'Visitantes veem só os títulos. Para ler, registre-se. Sim, com e-mail. Não, não usamos para nada. Talvez.'),
@@ -115,7 +115,7 @@ function secao(ctx: ContextoPagina, id: string): HTMLElement {
     h('div', { class: 'po-trilha' }, link(ctx, DOMINIO, 'Porão'), ' » ', s.nome),
     h('h2', { class: 'po-titulo' }, s.nome),
     h('p', { class: 'po-desc' }, s.descricao),
-    h('table', { class: 'po-tabela' },
+    rotularTabela(h('table', { class: 'po-tabela' },
       h('thead', null, h('tr', null, h('th', null, 'Tópico'), h('th', null, 'Autor'), h('th', null, 'Respostas'), h('th', null, 'Visitas'), h('th', null, 'Último post'))),
       h('tbody', null, ...threads.map((t) => {
         const autor = perfil(t.autor);
@@ -129,7 +129,7 @@ function secao(ctx: ContextoPagina, id: string): HTMLElement {
           h('td', { class: 'po-ult' }, h('small', null, dataCompleta(ult.data), h('br'), 'por ', nomeNoPost(ult, perfil(ult.autor)))),
         );
       })),
-    ),
+    )),
   );
 }
 

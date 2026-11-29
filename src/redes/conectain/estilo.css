@@ -235,3 +235,36 @@
   .site-conectain .ci-perfil-empresa { width: auto; }
   .site-conectain .ci-gente { grid-template-columns: repeat(2, 1fr); }
 }
+/* celular: tudo empilhado, menu só com ícones */
+@container (max-width: 600px) {
+  .site-conectain .ci-topo-int { gap: 6px; padding: 0 8px; }
+  .site-conectain .ci-logo svg { width: 30px; height: 30px; }
+  .site-conectain .ci-busca { width: auto; flex: 1; min-width: 0; padding: 6px 8px; }
+  .site-conectain .ci-busca input { min-width: 0; }
+  .site-conectain .ci-topo-int > .ci-esp { display: none; }
+  .site-conectain .ci-nav-item { min-width: 40px; padding: 0 4px; }
+  .site-conectain .ci-nav-item > span:last-child { display: none; }
+  .site-conectain .ci-nav-item.conta { margin-left: 2px; }
+  .site-conectain .ci-corpo { padding: 10px 0 40px; }
+  .site-conectain .ci-cartao { border-radius: 0; }
+  .site-conectain .ci-acoes { margin: 0 4px; }
+  .site-conectain .ci-acao { min-width: 0; padding: 8px 2px; font-size: 12px; }
+  .site-conectain .ci-ac { flex-direction: column; gap: 2px; }
+  .site-conectain .ci-capa { height: 110px; }
+  .site-conectain .ci-perfil-foto { margin: -64px 0 0 14px; }
+  .site-conectain .ci-perfil-foto .avatar { width: 104px !important; height: 104px !important; }
+  .site-conectain .ci-perfil-info { flex-direction: column; gap: 10px; padding: 8px 14px 0; }
+  .site-conectain .ci-perfil-col h1 { font-size: 20px; flex-wrap: wrap; }
+  .site-conectain .ci-perfil-empresa { width: auto; }
+  .site-conectain .ci-perfil-botoes { padding: 12px 14px 0; }
+  .site-conectain .ci-emp-logo { margin-left: 14px; }
+  .site-conectain .ci-emp-info { padding: 10px 14px 0; }
+  .site-conectain .ci-pilulas { flex-wrap: wrap; }
+  .site-conectain .ci-ficha { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .site-conectain .ci-ficha dd { margin-bottom: 8px; }
+  .site-conectain .ci-gente { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .site-conectain .ci-vaga { flex-wrap: wrap; }
+  .site-conectain .ci-sobre, .site-conectain .ci-item-txt, .site-conectain .ci-post-quem, .site-conectain .ci-coment-col { overflow-wrap: anywhere; }
+  .site-conectain img { max-width: 100%; }
+}
+.nav-pagina > .site-conectain { overflow-x: clip; }

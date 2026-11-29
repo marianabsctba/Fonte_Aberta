@@ -74,3 +74,10 @@
 .site-zapzap .zz-linha:has(.zz-reacoes) { margin-bottom: 16px; }
 .site-zapzap .zz-rodape { flex: none; display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: #f0f2f5; color: var(--zz-suave); font-size: 20px; }
 .site-zapzap .zz-campo { flex: 1; background: #fff; border-radius: 20px; padding: 9px 14px; font-size: 14px; color: #8696a0; }
+
+/* celular */
+@container (max-width: 600px) {
+  .site-zapzap .zz-texto { overflow-wrap: anywhere; }
+  .site-zapzap img { max-width: 100%; }
+}
+.nav-pagina > .site-zapzap { overflow-x: clip; }

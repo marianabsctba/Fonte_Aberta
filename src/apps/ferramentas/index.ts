@@ -1154,6 +1154,12 @@ export function criarFerramentas(): HTMLElement {
       b.classList.toggle('ativo', id === f);
       b.setAttribute('aria-selected', String(id === f));
     }
+    // janela estreita: as abas rolam na horizontal, então traz a ativa para a vista
+    const b = botoes.get(f);
+    if (b && nav.scrollWidth > nav.clientWidth) {
+      const dx = b.getBoundingClientRect().left - nav.getBoundingClientRect().left;
+      nav.scrollLeft += dx - (nav.clientWidth - b.offsetWidth) / 2;
+    }
     atualizarRelogio();
   };
 

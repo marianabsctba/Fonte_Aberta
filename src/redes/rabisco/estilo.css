@@ -745,3 +745,62 @@
   padding: 32px;
   text-align: center;
 }
+
+/* celular */
+@container rabisco (max-width: 600px) {
+  .site-rabisco .rb-topo {
+    gap: 8px;
+    padding: 0 10px;
+  }
+  .site-rabisco .rb-logo > span:last-child {
+    display: none;
+  }
+  .site-rabisco .rb-busca {
+    min-width: 0;
+    padding: 0 10px;
+  }
+  .site-rabisco .rb-topo-dir .rb-btn {
+    height: 30px;
+    padding: 0 10px;
+    font-size: 13px;
+  }
+  .site-rabisco .rb-pagina {
+    padding: 8px 0 30px;
+  }
+  .site-rabisco .rb-banner {
+    height: 56px;
+  }
+  .site-rabisco .rb-sub-cab-in {
+    padding: 0 12px 10px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .site-rabisco .rb-sub-cab-in .rb-icone-sub {
+    width: 56px !important;
+    height: 56px !important;
+  }
+  .site-rabisco .rb-sub-cab-in > div {
+    min-width: 0;
+  }
+  .site-rabisco .rb-sub-cab-in h1 {
+    font-size: 19px;
+    overflow-wrap: anywhere;
+  }
+  .site-rabisco .rb-ordem {
+    flex-wrap: wrap;
+  }
+  .site-rabisco .rb-abas {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .site-rabisco .rb-abas > * {
+    flex: none;
+  }
+  .site-rabisco img {
+    max-width: 100%;
+  }
+}
+.nav-pagina > .site-rabisco {
+  overflow-x: clip;
+}

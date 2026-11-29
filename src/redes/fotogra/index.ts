@@ -207,7 +207,7 @@ function casca(ctx: ContextoPagina, ativo: string, ...conteudo: (Node | null)[])
   const conta = est().perfilAtivo === 'fantoche' && est().fantoche ? est().fantoche!.usuario : 'analista.lupaacida';
   const item = (id: string, url: string, ic: string, rotulo: string) =>
     link(ctx, url, { class: `fg-nav-item ${ativo === id ? 'ativo' : ''}` }, icone(ic), h('span', null, rotulo));
-  return h('div', { class: 'site-fotogra' },
+  return h('div', { class: 'site-fotogra' }, h('div', { class: 'fg-app' },
     h('aside', { class: 'fg-nav' },
       link(ctx, DOM, { class: 'fg-logo' }, h('span', { class: 'fg-logo-ic', html: ICONE }), h('span', { class: 'fg-logo-txt' }, 'Fotogrã')),
       item('inicio', DOM, SVG.casa, 'Página inicial'),
@@ -219,7 +219,7 @@ function casca(ctx: ContextoPagina, ativo: string, ...conteudo: (Node | null)[])
       ),
     ),
     h('main', { class: 'fg-main' }, ...conteudo),
-  );
+  ));
 }
 
 // ---------- página inicial ----------

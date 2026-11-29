@@ -280,8 +280,8 @@ function paginaCanal(ctx: ContextoPagina, srvId: string, canalId?: string, foco?
     )),
   );
 
-  const centro = h('main', { class: 'dc-col-chat' },
-    h('header', { class: 'dc-chat-topo' }, h('span', { class: 'dc-hash' }, '#'), h('b', null, canal.id), canal.topico ? h('span', { class: 'dc-topico' }, canal.topico) : null),
+  const centro = h('main', { class: 'dc-col-chat', onclick: (e: Event) => { if (!(e.target as HTMLElement).closest('.dc-menu')) raiz.querySelector('.dc-app')?.classList.remove('dc-canais-aberto'); } },
+    h('header', { class: 'dc-chat-topo' }, h('button', { class: 'dc-menu', title: 'Servidores e canais', 'aria-label': 'Servidores e canais', onclick: () => raiz.querySelector('.dc-app')?.classList.toggle('dc-canais-aberto') }, '☰'), h('span', { class: 'dc-hash' }, '#'), h('b', null, canal.id), canal.topico ? h('span', { class: 'dc-topico' }, canal.topico) : null),
     listaMensagens(msgs, s, ctx, raiz, foco),
     h('div', { class: 'dc-compor' }, h('input', { disabled: true, placeholder: `Conversar em #${canal.id} (melhor não: quem observa não fala)` })),
   );

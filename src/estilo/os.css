@@ -246,7 +246,7 @@
 .janela { grid-template-columns: minmax(0, 1fr); }
 .jan-corpo > *, .navegador, .nav-pagina, .nav-campo { min-width: 0; }
 .nav-endereco { width: 100%; }
-.nav-pagina > * { max-width: 100%; overflow-x: hidden; }
+.nav-pagina > * { max-width: 100%; overflow-x: clip; }
 @media (max-width: 640px) {
   .nav-favoritos { display: none; }
   .nav-bt { width: 26px; }

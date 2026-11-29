@@ -69,3 +69,12 @@
 .site-telegrama .tg-achado:hover { background: #f0f4f7; }
 .site-telegrama .tg-achado small { display: block; color: var(--tg-suave); }
 .site-telegrama .tg-nada { color: var(--tg-suave); margin-top: 16px; }
+
+/* celular */
+@container (max-width: 600px) {
+  .site-telegrama .tg-corpo { padding: 10px 8px; gap: 12px; }
+  .site-telegrama .tg-info { padding: 16px; }
+  .site-telegrama .tg-texto, .site-telegrama .tg-info { overflow-wrap: anywhere; }
+  .site-telegrama img { max-width: 100%; }
+}
+.nav-pagina > .site-telegrama { overflow-x: clip; }

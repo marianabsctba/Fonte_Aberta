@@ -13,13 +13,18 @@
   container-type: inline-size;
   container-name: piu;
   display: flex;
-  justify-content: center;
-  align-items: flex-start;
+  flex-direction: column;
   min-height: 100%;
   background: var(--piu-fundo);
   color: var(--piu-texto);
   font: 15px/1.35 'IBM Plex Sans', system-ui, sans-serif;
   box-sizing: border-box;
+}
+.site-piu .piu-app {
+  flex: 1 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
 }
 .site-piu *,
 .site-piu *::before,
@@ -887,4 +892,101 @@
 }
 .site-piu .piu-editado {
   font-size: 13px;
+}
+
+/* Celular: a coluna da esquerda vira barra de ícones embaixo, como no app. */
+@container piu (max-width: 600px) {
+  .site-piu .piu-app {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .site-piu .piu-centro {
+    width: 100%;
+    flex: 1 0 auto;
+    border-left: 0;
+    border-right: 0;
+  }
+  .site-piu .piu-nav {
+    order: 2;
+    width: 100%;
+    position: sticky;
+    bottom: 0;
+    z-index: 6;
+    align-self: auto;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--piu-borda);
+  }
+  .site-piu .piu-nav-fixo {
+    position: static;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2px 4px;
+  }
+  .site-piu .piu-logo,
+  .site-piu .piu-nav-piar,
+  .site-piu .piu-nav-conta {
+    display: none;
+  }
+  .site-piu .piu-nav-item {
+    padding: 10px;
+  }
+  .site-piu .piu-nav-item .svg svg {
+    width: 24px;
+    height: 24px;
+  }
+  .site-piu .piu-acao {
+    padding: 0 5px;
+  }
+  .site-piu .piu-post-cab .piu-link-perfil {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .site-piu .piu-post-cab .piu-nome {
+    min-width: 0;
+  }
+  .site-piu .piu-post-cab .piu-tempo,
+  .site-piu .piu-post-cab .piu-mais {
+    flex-shrink: 0;
+  }
+  .site-piu .piu-perfil-linha1 {
+    height: 56px;
+    gap: 8px;
+  }
+  .site-piu .piu-avatar-grande {
+    margin-top: -56px;
+  }
+  .site-piu .piu-avatar-grande .avatar,
+  .site-piu .piu-avatar-grande.vazio {
+    width: 92px !important;
+    height: 92px !important;
+  }
+  .site-piu .piu-perfil-botoes {
+    min-width: 0;
+    gap: 6px;
+  }
+  .site-piu .piu-texto,
+  .site-piu .piu-destaque-texto,
+  .site-piu .piu-bio {
+    overflow-wrap: anywhere;
+  }
+  .site-piu img {
+    max-width: 100%;
+  }
+}
+@container piu (max-width: 380px) {
+  .site-piu .piu-acoes-dir .piu-acao:first-child {
+    display: none;
+  }
+  .site-piu .piu-acao {
+    padding: 0 4px;
+  }
+}
+
+/* clip (e não hidden) para não quebrar o position: sticky da barra e do topo */
+.nav-pagina > .site-piu {
+  overflow-x: clip;
 }

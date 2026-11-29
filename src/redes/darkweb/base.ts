@@ -82,3 +82,14 @@ export function portao(chave: string, raiz: HTMLElement, opcoes: { titulo: strin
   raiz.replaceChildren(caixa);
   return raiz;
 }
+
+/** Copia o cabeçalho de cada coluna para data-rotulo das células, para a tabela virar blocos rotulados em janela estreita. */
+export function rotularTabela<T extends HTMLElement>(tabela: T): T {
+  const rotulos = [...tabela.querySelectorAll('thead th')].map((th) => th.textContent?.trim() ?? '');
+  tabela.querySelectorAll('tbody tr').forEach((tr) => {
+    [...tr.children].forEach((td, i) => {
+      if (rotulos[i]) td.setAttribute('data-rotulo', rotulos[i]);
+    });
+  });
+  return tabela;
+}

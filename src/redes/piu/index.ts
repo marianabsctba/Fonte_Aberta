@@ -682,7 +682,7 @@ function renderizar(ctx: ContextoPagina): HTMLElement {
   else if (a === 'salvos') centro = paginaSimples(ctx, 'Salvos', 'Nada salvo. Para guardar uma pista de verdade, use o caderno: ele não some quando o autor apaga o post.');
   else if (b === 'status' && c) centro = paginaStatus(ctx, a, c);
   else centro = paginaPerfil(ctx, a, b);
-  return h('div', { class: 'site-piu' }, navEsquerda(ctx), h('main', { class: 'piu-centro' }, centro), barraDireita(ctx));
+  return h('div', { class: 'site-piu' }, h('div', { class: 'piu-app' }, navEsquerda(ctx), h('main', { class: 'piu-centro' }, centro), barraDireita(ctx)));
 }
 
 function titulo(ctx: ContextoPagina): string {

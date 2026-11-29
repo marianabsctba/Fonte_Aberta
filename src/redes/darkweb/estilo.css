@@ -43,6 +43,7 @@
 
 /* ================= PORÃO ================= */
 .site-porao {
+  container-type: inline-size;
   min-height: 100%;
   background: #1b1d16;
   color: #d8d4bf;
@@ -104,6 +105,7 @@
 
 /* ================= MARÉ BAIXA (vazamento) ================= */
 .site-vazamento {
+  container-type: inline-size;
   min-height: 100%;
   background: #050a0c radial-gradient(ellipse at top, #0b2226 0%, #050a0c 60%);
   color: #cfdcdc;
@@ -165,6 +167,7 @@
 
 /* ================= BALCÃO (mercado) ================= */
 .site-mercado {
+  container-type: inline-size;
   min-height: 100%;
   background: #0f2a22;
   color: #e9e2cc;
@@ -226,6 +229,7 @@
 
 /* ================= COLAR ================= */
 .site-colar {
+  container-type: inline-size;
   min-height: 100%;
   background: #f4f1e8;
   color: #262320;
@@ -259,3 +263,124 @@
 .site-colar .cl-codigo code { white-space: pre; color: #262320; font: inherit; }
 .site-colar .cl-cru { background: #fff; border: 1px solid #d8d1bf; padding: 10px; font: 12px/1.5 'Courier New', monospace; white-space: pre-wrap; word-break: break-word; }
 .site-colar .cl-rodape { margin-top: 26px; text-align: center; color: #8f877d; font-size: 11px; }
+
+/* ================= JANELA ESTREITA (celular) ================= */
+/* Tabelas viram blocos: a primeira coluna ocupa a linha, as outras vêm rotuladas (data-rotulo). */
+@container (max-width: 600px) {
+  .site-porao .dw-portao,
+  .site-mercado .dw-portao { margin: 24px 10px; padding: 18px 14px; }
+
+  /* Porão */
+  .site-porao .po-pagina { padding: 8px 10px 24px; }
+  .site-porao .po-topo { flex-wrap: wrap; gap: 6px 14px; }
+  .site-porao .po-logo { font-size: 8px; }
+  .site-porao .po-nav { line-height: 1.9; }
+  .site-porao .po-tabela,
+  .site-porao .po-tabela tbody,
+  .site-porao .po-tabela tr,
+  .site-porao .po-tabela td { display: block; width: auto; }
+  .site-porao .po-tabela thead { display: none; }
+  .site-porao .po-tabela tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 8px 10px; border-top: 1px solid #33362a; }
+  .site-porao .po-tabela tbody tr:nth-child(odd) { background: #212419; }
+  .site-porao .po-tabela td,
+  .site-porao .po-tabela tbody tr:nth-child(odd) td { padding: 0; border: 0; background: none; text-align: left; }
+  .site-porao .po-tabela td:not([class]) { flex: 1 1 100%; }
+  .site-porao .po-tabela td:not([class]) + td:not([class]) { flex-basis: auto; }
+  .site-porao .po-tabela td:not([class]) + td:not([class])::before,
+  .site-porao .po-tabela td.po-num::before,
+  .site-porao .po-tabela td.po-ult::before { content: attr(data-rotulo) ': '; color: #8a876f; font-size: 10px; text-transform: uppercase; }
+  .site-porao .po-tabela .po-ico { display: none; }
+  .site-porao .po-tabela .po-ult { flex: 1 1 100%; }
+  .site-porao .po-post,
+  .site-porao .po-post tbody,
+  .site-porao .po-post tr,
+  .site-porao .po-post td { display: block; width: auto; }
+  .site-porao .po-post .po-autor { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 10px; align-items: start; text-align: left; border-right: 0; border-bottom: 1px solid #3a3d2f; }
+  .site-porao .po-autor > * { grid-column: 2; }
+  .site-porao .po-autor .avatar { grid-column: 1; grid-row: 1 / span 3; margin: 0; width: 48px !important; height: 48px !important; font-size: 18px !important; }
+  .site-porao .po-autor .po-ficha { margin-top: 2px; }
+  .site-porao .po-cab { flex-wrap: wrap; }
+  .site-porao .po-data { white-space: normal; }
+  .site-porao .po-texto { padding: 10px; overflow-wrap: anywhere; }
+  .site-porao .po-perfil { flex-direction: column; gap: 10px; }
+  .site-porao .po-perfil-lado { display: flex; gap: 10px; align-items: center; text-align: left; }
+  .site-porao .po-ficha-tab,
+  .site-porao .po-ficha-tab tbody,
+  .site-porao .po-ficha-tab tr,
+  .site-porao .po-ficha-tab th,
+  .site-porao .po-ficha-tab td { display: block; width: auto; }
+  .site-porao .po-ficha-tab th { text-align: left; padding: 6px 0 0; }
+  .site-porao .po-ficha-tab td { padding: 0 0 6px; overflow-wrap: anywhere; }
+  .site-porao .po-form { padding: 10px; }
+  .site-porao .po-form input[type=text],
+  .site-porao .po-opcao input[type=text] { max-width: 100%; min-width: 0; }
+  .site-porao code { overflow-wrap: anywhere; }
+
+  /* Maré Baixa (vazamento) */
+  .site-vazamento .vz-pagina { padding: 10px 10px 24px; }
+  .site-vazamento .vz-topo { flex-wrap: wrap; gap: 8px; }
+  .site-vazamento .vz-nav { flex-wrap: wrap; gap: 6px 14px; }
+  .site-vazamento .vz-contador-grande { font-size: 26px; }
+  .site-vazamento .vz-grade,
+  .site-vazamento .vz-info { grid-template-columns: minmax(0, 1fr); }
+  .site-vazamento .vz-vitima h2 { font-size: 18px; flex-wrap: wrap; overflow-wrap: anywhere; }
+  .site-vazamento .vz-ficha,
+  .site-vazamento .vz-ficha tbody,
+  .site-vazamento .vz-ficha tr,
+  .site-vazamento .vz-ficha th,
+  .site-vazamento .vz-ficha td { display: block; }
+  .site-vazamento .vz-ficha th { padding: 6px 0 0; }
+  .site-vazamento .vz-ficha td,
+  .site-vazamento .vz-texto,
+  .site-vazamento .vz-card,
+  .site-vazamento .vz-msg { overflow-wrap: anywhere; }
+  .site-vazamento .vz-msg { max-width: 90%; }
+  .site-vazamento .vz-chat { padding: 8px; }
+  .site-vazamento .vz-chat-cab { flex-wrap: wrap; gap: 4px 10px; }
+  .site-vazamento .vz-chat-entrada input { min-width: 0; }
+
+  /* Balcão (mercado) */
+  .site-mercado .me-pagina { padding: 0 10px 24px; }
+  .site-mercado .me-topo { flex-wrap: wrap; gap: 8px; }
+  .site-mercado .me-marca a { flex-wrap: wrap; font-size: 19px; }
+  .site-mercado .me-conta { flex-wrap: wrap; gap: 8px; }
+  .site-mercado .me-nav { flex-wrap: wrap; }
+  .site-mercado .me-nav a { padding: 6px 10px; }
+  .site-mercado .me-tabela,
+  .site-mercado .me-tabela tbody,
+  .site-mercado .me-tabela tr,
+  .site-mercado .me-tabela td { display: block; width: auto; }
+  .site-mercado .me-tabela thead { display: none; }
+  .site-mercado .me-tabela tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 8px 10px; border-top: 1px solid #1d4a3e; }
+  .site-mercado .me-tabela td { padding: 0; border: 0; }
+  .site-mercado .me-tabela td:first-child { flex: 1 1 100%; }
+  .site-mercado .me-tabela td[data-rotulo]:not(:first-child)::before { content: attr(data-rotulo) ': '; color: #7f9d8f; font-size: 10px; }
+  .site-mercado .me-anuncio { grid-template-columns: minmax(0, 1fr); }
+  .site-mercado .me-anuncio-corpo { padding: 10px; }
+  .site-mercado .me-texto,
+  .site-mercado .me-ficha td,
+  .site-mercado code,
+  .site-mercado .me-fb { overflow-wrap: anywhere; }
+  .site-mercado .me-ficha th { width: 90px; }
+  .site-mercado .me-perfil { flex-direction: column; gap: 10px; }
+  .site-mercado .me-fb-cab { flex-wrap: wrap; }
+
+  /* Colar */
+  .site-colar .cl-pagina { padding: 0 10px 24px; }
+  .site-colar .cl-topo { flex-wrap: wrap; gap: 8px; }
+  .site-colar .cl-grade { grid-template-columns: minmax(0, 1fr); }
+  .site-colar .cl-codigo { padding-left: 34px; }
+  .site-colar .cl-codigo li { padding-left: 6px; }
+  .site-colar .cl-codigo code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .site-colar .cl-opcoes,
+  .site-colar .cl-botoes { flex-wrap: wrap; }
+
+  .site-porao img,
+  .site-vazamento img,
+  .site-mercado img,
+  .site-colar img { max-width: 100%; }
+}
+.nav-pagina > .site-porao,
+.nav-pagina > .site-vazamento,
+.nav-pagina > .site-mercado,
+.nav-pagina > .site-colar { overflow-x: clip; }

@@ -156,3 +156,27 @@
 .site-codigohub .gh-inicio { max-width: 1000px; margin: 0 auto; padding: 40px 24px; }
 .site-codigohub .gh-inicio h1 { font-size: 32px; margin: 0 0 8px; }
 .site-codigohub .gh-inicio > p { color: var(--gh-suave); font-size: 16px; margin-bottom: 32px; }
+
+/* celular: tudo empilhado, arquivos em duas linhas, código e diff quebrando linha */
+@container (max-width: 600px) {
+  .site-codigohub .gh-topo { gap: 10px; padding: 10px 12px; }
+  .site-codigohub .gh-busca { min-width: 0; }
+  .site-codigohub .gh-abas { padding: 0 8px; }
+  .site-codigohub .gh-repo-titulo { padding: 0 12px 10px; font-size: 16px; overflow-wrap: anywhere; }
+  .site-codigohub .gh-repo-acoes { margin-left: 0; flex-wrap: wrap; }
+  .site-codigohub .gh-perfil, .site-codigohub .gh-repo-corpo, .site-codigohub .gh-busca-pag { padding: 14px 10px; gap: 16px; }
+  .site-codigohub .gh-lateral-av .avatar { width: 88px !important; height: 88px !important; font-size: 32px !important; }
+  .site-codigohub .gh-lateral h1 { font-size: 20px; }
+  .site-codigohub .gh-arquivo { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 8px 12px; }
+  .site-codigohub .gh-arquivo-commit { grid-column: 1 / -1; grid-row: 2; font-size: 12.5px; }
+  .site-codigohub .gh-commit-linha { flex-wrap: wrap; padding: 10px 12px; }
+  .site-codigohub .gh-commit-msg { min-width: 0; overflow-wrap: anywhere; }
+  .site-codigohub .gh-commit-cab { padding: 12px; }
+  .site-codigohub .gh-commit-cab h2 { font-size: 17px; overflow-wrap: anywhere; }
+  .site-codigohub .gh-commit-cab, .site-codigohub .gh-commit-autor, .site-codigohub .gh-gitlog, .site-codigohub .gh-codigo pre, .site-codigohub .gh-diff-corpo pre, .site-codigohub .gh-md, .site-codigohub .gh-bio { overflow-wrap: anywhere; }
+  .site-codigohub .gh-diff-corpo pre { padding: 0 8px; }
+  .site-codigohub .gh-md pre { white-space: pre-wrap; }
+  .site-codigohub .gh-codigo td { padding: 0 6px; }
+  .site-codigohub img { max-width: 100%; }
+}
+.nav-pagina > .site-codigohub { overflow-x: clip; }

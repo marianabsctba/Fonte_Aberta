@@ -11,6 +11,7 @@
   --fa-carimbo: #b3261e;
   --fa-verde: #2f6b3a;
   --fa-azul: #24507a;
+  container-type: inline-size;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -379,4 +380,36 @@
 @media (max-width: 640px) {
   .app-ferramentas .fa-painel { padding: 10px 10px 14px 46px; }
   .app-ferramentas .fa-corpo { margin: 0 4px; }
+}
+
+/* janela estreita (celular): abas roláveis numa linha, campos empilhados, tabelas com rolagem própria */
+@container (max-width: 600px) {
+  .app-ferramentas .fa-topo { flex-wrap: wrap; gap: 4px 10px; padding: 6px 10px 4px; }
+  .app-ferramentas .fa-topo-dir { flex-wrap: wrap; gap: 6px; }
+  .app-ferramentas .fa-abas {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    padding: 6px 4px 0;
+  }
+  .app-ferramentas .fa-aba { flex: none; white-space: nowrap; }
+  .app-ferramentas .fa-corpo { margin: 0 4px; background-image: none; }
+  .app-ferramentas .fa-painel { padding: 10px 10px 14px; }
+  .app-ferramentas .fa-form { flex-wrap: wrap; }
+  .app-ferramentas .fa-entrada { flex-basis: 160px; }
+  .app-ferramentas .fa-resultado-corpo { padding: 8px; }
+  .app-ferramentas .fa-campos { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .app-ferramentas .fa-campos dd { margin: 0 0 6px; overflow-wrap: anywhere; }
+  .app-ferramentas .fa-cartoes { grid-template-columns: minmax(0, 1fr); }
+  .app-ferramentas .fa-tabela-caixa { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .app-ferramentas .fa-exif-linha { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .app-ferramentas .fa-tx-col { flex-basis: 100%; }
+  .app-ferramentas .fa-tx-seta { padding-top: 0; transform: rotate(90deg); }
+  .app-ferramentas .fa-tx-data { margin-left: 0; }
+  .app-ferramentas .fa-hash-placar { flex-wrap: wrap; }
+  .app-ferramentas .fa-dec-cadeia { flex-wrap: wrap; }
+  .app-ferramentas .fa-carteira-end { overflow-wrap: anywhere; }
+  .app-ferramentas .fa-menu { max-width: calc(100% - 16px); }
+  .app-ferramentas img, .app-ferramentas svg { max-width: 100%; }
 }

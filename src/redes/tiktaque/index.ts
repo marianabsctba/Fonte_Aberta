@@ -565,7 +565,7 @@ function renderizar(ctx: ContextoPagina): HTMLElement {
     if (b === 'video' && c) corpo = paginaVideo(ctx, handle, c);
     else corpo = paginaPerfil(ctx, handle, b === 'lives' ? 'lives' : b === 'curtidos' ? 'curtidos' : 'videos');
   } else corpo = h('div', { class: 'tt-pagina' }, naoEncontrado('TikTaque'));
-  return h('div', { class: 'site-tiktaque' }, navEsquerda(ctx), h('main', { class: 'tt-principal' }, corpo));
+  return h('div', { class: 'site-tiktaque' }, h('div', { class: 'tt-app' }, navEsquerda(ctx), h('main', { class: 'tt-principal' }, corpo)));
 }
 
 function titulo(ctx: ContextoPagina): string {
