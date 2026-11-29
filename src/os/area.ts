@@ -91,7 +91,8 @@ function barraTopo(): HTMLElement[] {
   const rest = Math.max(0, minutosRestantes());
   const hh = Math.floor(rest / 60);
   const mm = rest % 60;
-  const urg = rest < 6 * 60 ? 'urgente' : rest < 24 * 60 ? 'atencao' : '';
+  const total = Math.max(1, minutoDe(caso().prazo));
+  const urg = rest < total * 0.1 ? 'urgente' : rest < total * 0.33 ? 'atencao' : '';
   const opsec = h('div', { class: `topo-opsec n${e.opsec}`, title: e.opsecMotivos.length ? `Deslizes:\n${e.opsecMotivos.join('\n')}` : 'Nenhum deslize. Ainda.' },
     h('span', { class: 'topo-rot' }, 'OPSEC'),
     ...[1, 2, 3].map((i) => h('i', { class: i <= e.opsec ? 'cheio' : '' })));
@@ -172,6 +173,14 @@ export function abrirApp(id: AppId, url?: string): void {
     relatorio: criarRelatorio,
     manual: criarManual,
   };
+  // o relatório se refaz ao reabrir, para listar pessoas e fatos novos
+  if (id === 'relatorio' && janelaAberta(id)) {
+    const corpo = corpoDaJanela(id);
+    corpo?.replaceChildren(criarRelatorio());
+    focar(id);
+    som.faixa('relatorio');
+    return;
+  }
   abrirJanela({ id, titulo: nome, icone, largura, altura, classe: `jan-${id}`, conteudo: criar[id] });
   if (id === 'relatorio') som.faixa('relatorio');
 }
