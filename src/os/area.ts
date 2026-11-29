@@ -208,23 +208,32 @@ function instalarAnotador(el: HTMLElement): void {
   let texto = '';
   let origem = '';
   const esconder = () => { bt.hidden = true; };
+  const toque = matchMedia('(pointer: coarse)').matches;
+  const avaliar = () => {
+    const sel = window.getSelection();
+    const t = sel?.toString().trim() ?? '';
+    if (!sel || !t || t.length > 200 || sel.rangeCount === 0) return esconder();
+    const no = sel.anchorNode instanceof Element ? sel.anchorNode : sel.anchorNode?.parentElement;
+    if (!no?.closest('.jan-corpo') || no.closest('input, textarea, .app-caderno')) return esconder();
+    const r = sel.getRangeAt(0).getBoundingClientRect();
+    texto = t;
+    origem = (no.closest('.nav-pagina') as HTMLElement | null)?.dataset.url ?? no.closest('.janela')?.getAttribute('aria-label') ?? '';
+    bt.hidden = false;
+    bt.style.left = `${Math.max(8, Math.min(window.innerWidth - 110, r.right + 6))}px`;
+    // no toque, o menu do sistema fica em cima da seleção: o botão vai para baixo
+    bt.style.top = toque ? `${Math.min(window.innerHeight - 60, r.bottom + 14)}px` : `${Math.max(8, r.top - 38)}px`;
+  };
   document.addEventListener('pointerup', (ev) => {
     if ((ev.target as HTMLElement).closest('.anotar-flutuante')) return;
-    setTimeout(() => {
-      const sel = window.getSelection();
-      const t = sel?.toString().trim() ?? '';
-      if (!sel || !t || t.length > 200 || sel.rangeCount === 0) return esconder();
-      const no = sel.anchorNode instanceof Element ? sel.anchorNode : sel.anchorNode?.parentElement;
-      if (!no?.closest('.jan-corpo') || no.closest('input, textarea, .app-caderno')) return esconder();
-      const r = sel.getRangeAt(0).getBoundingClientRect();
-      texto = t;
-      origem = (no.closest('.nav-pagina') as HTMLElement | null)?.dataset.url ?? no.closest('.janela')?.getAttribute('aria-label') ?? '';
-      bt.hidden = false;
-      bt.style.left = `${Math.min(window.innerWidth - 110, r.right + 6)}px`;
-      bt.style.top = `${Math.max(8, r.top - 38)}px`;
-    }, 0);
+    setTimeout(avaliar, 0);
   });
-  document.addEventListener('scroll', esconder, true);
+  // seleção por toque longo (celular) não dispara pointerup de forma confiável
+  let t0: ReturnType<typeof setTimeout> | undefined;
+  document.addEventListener('selectionchange', () => {
+    clearTimeout(t0);
+    t0 = setTimeout(avaliar, 250);
+  });
+  document.addEventListener('scroll', () => { if (!toque) esconder(); }, true);
   bt.addEventListener('pointerdown', (e) => e.preventDefault());
   bt.onclick = () => {
     anotar(texto, origem);

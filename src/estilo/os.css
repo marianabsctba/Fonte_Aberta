@@ -241,3 +241,19 @@
   .dock-app { min-width: 46px; }
   .topo-marca small, .topo-conta span + * { display: none; }
 }
+
+/* nada passa da largura da janela (celular) */
+.janela { grid-template-columns: minmax(0, 1fr); }
+.jan-corpo > *, .navegador, .nav-pagina, .nav-campo { min-width: 0; }
+.nav-endereco { width: 100%; }
+.nav-pagina > * { max-width: 100%; overflow-x: hidden; }
+@media (max-width: 640px) {
+  .nav-favoritos { display: none; }
+  .nav-bt { width: 26px; }
+  .nav-aba { min-width: 90px; }
+  .topo { gap: 8px; font-size: 12px; }
+  .topo-marca b { display: none; }
+  .topo-hora span:first-child { display: none; }
+  .capa-carimbo { top: 20px; font-size: 16px; }
+  .janela { min-width: 0; }
+}

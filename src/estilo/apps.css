@@ -147,3 +147,4 @@
   .app-mensagens, .app-arquivos, .app-manual { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .msg-contatos, .arq-lista, .man-indice { max-height: 160px; }
 }
+.qd-no { touch-action: none; }

@@ -24,7 +24,7 @@ export function criarQuadro(): HTMLElement {
   const camada = h('div', { class: 'qd-camada', style: `width:${LARG}px;height:${ALT}px` });
   camada.appendChild(svg);
   const tela = h('div', { class: 'qd-tela' }, camada);
-  let zoom = 0.85;
+  let zoom = window.innerWidth < 640 ? 0.55 : 0.85;
   const aplicarZoom = () => { camada.style.transform = `scale(${zoom})`; camada.style.transformOrigin = '0 0'; };
   aplicarZoom();
   const info = h('div', { class: 'qd-info' });
@@ -171,7 +171,7 @@ export function criarQuadro(): HTMLElement {
       }
     });
     for (const [id, n] of nos) if (!ids.has(id)) { n.el.remove(); nos.delete(id); }
-    info.textContent = fs.length ? `${fs.length} fatos · ${est().anotacoes.length} anotações` : '';
+    info.textContent = fs.length ? `${fs.length} ${fs.length === 1 ? "fato" : "fatos"} · ${est().anotacoes.length} ${est().anotacoes.length === 1 ? "anotação" : "anotações"}` : '';
     camada.classList.toggle('vazio', fs.length === 0 && est().anotacoes.length === 0);
     requestAnimationFrame(desenharFios);
   };
