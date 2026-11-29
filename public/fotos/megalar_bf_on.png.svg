@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1080" viewBox="0 0 1080 1080">
+<defs>
+  <radialGradient id="fundo" cx="50%" cy="66%" r="75%">
+    <stop offset="0" stop-color="#5a1d05"/><stop offset=".35" stop-color="#2a0d04"/><stop offset=".75" stop-color="#0d0705"/><stop offset="1" stop-color="#050404"/>
+  </radialGradient>
+  <linearGradient id="fogo1" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#ff3d00"/><stop offset=".55" stop-color="#ff7a00"/><stop offset="1" stop-color="#ffb300" stop-opacity=".2"/>
+  </linearGradient>
+  <linearGradient id="fogo2" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#ff9800"/><stop offset=".6" stop-color="#ffc21a"/><stop offset="1" stop-color="#fff3b0" stop-opacity=".3"/>
+  </linearGradient>
+  <linearGradient id="fogo3" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#fff7d6"/><stop offset="1" stop-color="#ffe066"/>
+  </linearGradient>
+  <linearGradient id="cromo" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#b9bec6"/><stop offset=".6" stop-color="#5b6069"/><stop offset="1" stop-color="#c8ccd2"/>
+  </linearGradient>
+  <linearGradient id="laranja" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff9a4d"/><stop offset=".5" stop-color="#ff6b1a"/><stop offset="1" stop-color="#c94400"/>
+  </linearGradient>
+  <linearGradient id="caixa" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#c98a4b"/><stop offset=".5" stop-color="#e3aa6a"/><stop offset="1" stop-color="#a26a33"/>
+  </linearGradient>
+  <radialGradient id="brasa" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#ff8a00" stop-opacity=".75"/><stop offset="1" stop-color="#ff3d00" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="grade" cx="40%" cy="40%" r="60%">
+    <stop offset="0" stop-color="#f3f6fa"/><stop offset="1" stop-color="#8a9099"/>
+  </radialGradient>
+  <filter id="sombra" x="-20%" y="-20%" width="140%" height="150%">
+    <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".65"/>
+  </filter>
+  <filter id="incandescente" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+  <clipPath id="cesto"><path d="M60 60 L580 60 L515 300 L130 300 Z"/></clipPath>
+</defs>
+
+<rect width="1080" height="1080" fill="url(#fundo)"/>
+<!-- raios de fundo -->
+<g opacity=".07" fill="#ffc21a">
+  <path d="M540 700 L0 120 L0 300 Z"/><path d="M540 700 L200 0 L380 0 Z"/><path d="M540 700 L640 0 L820 0 Z"/><path d="M540 700 L1080 60 L1080 260 Z"/><path d="M540 700 L1080 520 L1080 700 Z"/><path d="M540 700 L0 520 L0 700 Z"/>
+</g>
+
+<!-- logo -->
+<g transform="translate(60 64)">
+  <rect width="92" height="92" rx="20" fill="#ff6b1a"/>
+  <rect width="92" height="46" rx="20" fill="#fff" opacity=".12"/>
+  <path d="M46 14 L80 42 L72 42 L72 78 L20 78 L20 42 L12 42 Z" fill="#fff"/>
+  <path d="M52 34 L34 58 L45 58 L39 74 L60 49 L49 49 Z" fill="#ff6b1a"/>
+  <text x="108" y="64" font-family="'Arial Black','Segoe UI Black',Impact,sans-serif" font-weight="900" font-size="52" font-style="italic" letter-spacing="-1" fill="#fff">MEGA<tspan fill="#ff6b1a">LAR</tspan></text>
+</g>
+
+<!-- TÁ ON -->
+<g font-family="'Arial Black','Segoe UI Black',Impact,sans-serif" font-weight="900" font-style="italic" text-anchor="middle">
+  <text x="548" y="392" font-size="215" fill="#000" opacity=".5" letter-spacing="-8">TÁ ON!</text>
+  <text x="540" y="380" font-size="215" fill="url(#laranja)" stroke="#fff" stroke-width="8" paint-order="stroke" letter-spacing="-8">TÁ ON!</text>
+</g>
+
+<!-- linhas de velocidade -->
+<g stroke="#ffc21a" stroke-linecap="round" opacity=".55">
+  <path d="M40 640 L210 640" stroke-width="10"/><path d="M80 700 L230 700" stroke-width="7"/><path d="M20 760 L200 760" stroke-width="12"/><path d="M110 820 L240 820" stroke-width="6"/>
+</g>
+
+<!-- brilho do fogo -->
+<ellipse cx="600" cy="560" rx="330" ry="260" fill="url(#brasa)"/>
+
+<!-- carrinho -->
+<g transform="translate(250 485)" filter="url(#sombra)">
+  <!-- chamas de tras -->
+  <g filter="url(#incandescente)" opacity=".8"><ellipse cx="330" cy="40" rx="260" ry="110" fill="#ff5a00"/></g>
+  <path d="M90 70 C60 -40 140 -70 120 -150 C190 -90 200 -40 210 0 C220 -70 250 -120 230 -210 C330 -140 330 -40 320 -10 C340 -60 380 -90 370 -160 C450 -90 450 -10 440 20 C470 -20 500 -30 520 -90 C570 -10 560 40 550 70 Z" fill="url(#fogo1)"/>
+  <path d="M140 70 C120 0 170 -30 165 -90 C220 -40 230 0 240 30 C250 -20 280 -60 275 -130 C340 -70 345 0 335 30 C355 -10 385 -30 390 -80 C440 -20 440 30 430 70 Z" fill="url(#fogo2)"/>
+  <path d="M210 70 C200 30 230 10 235 -30 C265 0 270 30 275 50 C285 20 300 0 305 -40 C340 0 345 40 340 70 Z" fill="url(#fogo3)"/>
+  <!-- produtos -->
+  <g transform="translate(150 -40)">
+    <rect x="0" y="40" width="130" height="110" fill="url(#caixa)"/>
+    <path d="M0 40 L30 20 L160 20 L130 40 Z" fill="#f0c48e"/>
+    <path d="M130 40 L160 20 L160 130 L130 150 Z" fill="#8a5726"/>
+    <rect x="20" y="70" width="90" height="28" rx="4" fill="#ff6b1a"/>
+    <text x="65" y="91" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-weight="900" font-style="italic" font-size="18" fill="#fff">MEGALAR</text>
+    <path d="M10 112 L118 112" stroke="#7a4a1d" stroke-width="3" stroke-dasharray="8 6"/>
+  </g>
+  <g transform="translate(395 -55)">
+    <rect x="-6" y="80" width="12" height="80" fill="#d9dde3"/>
+    <circle r="78" cy="60" fill="#fff" opacity=".12"/>
+    <circle r="70" cy="60" fill="#e6e9ee"/>
+    <circle r="62" cy="60" fill="#3a8bd6"/>
+    <g fill="#bfe1ff" opacity=".9"><path d="M0 60 C-10 20 20 0 40 20 Z"/><path d="M0 60 C40 60 50 95 25 110 Z"/><path d="M0 60 C-30 90 -60 75 -55 45 Z"/></g>
+    <circle cy="60" r="12" fill="#1f5f9e"/>
+    <circle r="62" cy="60" fill="none" stroke="url(#grade)" stroke-width="5"/>
+    <g stroke="#cfd4da" stroke-width="2" opacity=".85" fill="none"><circle cy="60" r="46"/><circle cy="60" r="30"/><path d="M-62 60 L62 60 M0 -2 L0 122 M-44 16 L44 104 M44 16 L-44 104"/></g>
+  </g>
+  <!-- cesto -->
+  <path d="M60 60 L580 60 L515 300 L130 300 Z" fill="#ff6b1a" opacity=".12"/>
+  <g clip-path="url(#cesto)" stroke="url(#cromo)" stroke-width="7">
+    <path d="M110 40 L170 320 M170 40 L215 320 M230 40 L260 320 M290 40 L305 320 M350 40 L350 320 M410 40 L395 320 M470 40 L440 320 M530 40 L485 320"/>
+    <path d="M40 110 L600 110 M40 160 L600 160 M40 210 L600 210 M40 255 L600 255"/>
+  </g>
+  <path d="M60 60 L580 60 L515 300 L130 300 Z" fill="none" stroke="url(#cromo)" stroke-width="14" stroke-linejoin="round"/>
+  <!-- alca -->
+  <path d="M60 60 L20 -10 L-60 -10" fill="none" stroke="url(#cromo)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="-110" y="-26" width="80" height="32" rx="16" fill="#ff6b1a"/>
+  <rect x="-110" y="-26" width="80" height="12" rx="6" fill="#fff" opacity=".3"/>
+  <!-- base -->
+  <path d="M130 300 L150 360 L540 360" fill="none" stroke="url(#cromo)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g><circle cx="190" cy="400" r="34" fill="#1a1a1d"/><circle cx="190" cy="400" r="14" fill="url(#cromo)"/><path d="M190 360 L190 372" stroke="#8a9099" stroke-width="8"/></g>
+  <g><circle cx="500" cy="400" r="34" fill="#1a1a1d"/><circle cx="500" cy="400" r="14" fill="url(#cromo)"/><path d="M500 360 L500 372" stroke="#8a9099" stroke-width="8"/></g>
+  <!-- chamas da frente -->
+  <path d="M80 70 C70 30 100 20 95 -20 C130 10 140 40 150 70 Z" fill="url(#fogo1)"/>
+  <path d="M480 70 C470 20 520 0 515 -50 C560 0 560 40 560 70 Z" fill="url(#fogo1)"/>
+  <!-- faiscas -->
+  <g fill="#ffd23f"><circle cx="120" cy="-180" r="6"/><circle cx="300" cy="-260" r="5"/><circle cx="470" cy="-200" r="7"/><circle cx="560" cy="-120" r="4"/><circle cx="40" cy="-80" r="4"/><circle cx="380" cy="-300" r="3"/></g>
+</g>
+
+<!-- selo BLACK FRIDAY -->
+<g transform="translate(900 640) rotate(-10)" filter="url(#sombra)">
+  <circle r="128" fill="#111"/>
+  <circle r="128" fill="none" stroke="#ffc21a" stroke-width="10"/>
+  <circle r="108" fill="none" stroke="#ffc21a" stroke-width="2" stroke-dasharray="4 7"/>
+  <g font-family="'Arial Black','Segoe UI Black',Impact,sans-serif" font-weight="900" text-anchor="middle" font-style="italic">
+    <text y="-8" font-size="50" fill="#fff" letter-spacing="-1">BLACK</text>
+    <text y="44" font-size="46" fill="#ffc21a" letter-spacing="-1">FRIDAY</text>
+  </g>
+  <text y="82" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="18" fill="#fff" letter-spacing="4">2026</text>
+</g>
+
+<!-- rodape -->
+<g transform="translate(0 930)">
+  <rect width="1080" height="150" fill="#ff6b1a"/>
+  <rect width="1080" height="8" fill="#ffc21a"/>
+  <text x="60" y="68" font-family="'Arial Black','Segoe UI Black',Impact,sans-serif" font-weight="900" font-style="italic" font-size="44" fill="#fff" letter-spacing="-1">1.200 LOJAS + SITE</text>
+  <text x="60" y="110" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="26" fill="#2a0d04">Corre que o estoque não espera!</text>
+  <g transform="translate(720 34)">
+    <rect width="300" height="84" rx="42" fill="#111"/>
+    <text x="150" y="54" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="800" font-size="28" fill="#fff">megalar.exemplo</text>
+  </g>
+</g>
+</svg>

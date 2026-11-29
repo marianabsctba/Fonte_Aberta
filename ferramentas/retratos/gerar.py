@@ -46,9 +46,9 @@ SPECS = [
     dict(id="vera", f=1, anos=58, raca="caucasian", peso=0.5, musc=0.45, alt=0.5, pele="middleage_caucasian_female", olho="azul",
          rosto=[("head/head-age-incr", 0.8), ("eyes/l-eye-bag-incr", 0.5), ("eyes/r-eye-bag-incr", 0.5), ("mouth/mouth-laugh-lines-in", 0.6), ("neck/neck-double-incr", 0.2), ("head/head-oval", 0.5), ("nose/nose-hump-incr", 0.25), ("cheek/l-cheek-bones-incr", 0.3), ("cheek/r-cheek-bones-incr", 0.3), ("mouth/mouth-lowerlip-volume-decr", 0.3)],
          sorriso=0.25, cabelo="short02", cor_cabelo="#b9b6b0", sobrancelha="eyebrow003", cor_sobrancelha="#8a8580",
-         roupa=[("toigo_female_suit_2", "lisa", ["#2c3138"])], sem_gravata=True, oculos=dict(cor="#2a2522", forma="retangular", espessura=1.0),
+         roupa=[("female_elegantsuit01", "lisa", ["#2c3a4f"])], oculos=dict(cor="#2a2522", forma="retangular", espessura=1.0),
          fundo=dict(tipo="escritorio", cor="#c9c2b6", luzes="#ffe2b0"), giro=-12),
-    dict(id="bruna", f=1, anos=31, raca={"caucasian": 0.6, "african": 0.35, "asian": 0.05}, peso=0.48, musc=0.45, alt=0.45, pele="young_caucasian_female", olho="castanho",
+    dict(id="bruna", f=1, anos=31, raca={"caucasian": 0.6, "african": 0.35, "asian": 0.05}, peso=0.48, musc=0.45, alt=0.45, pele="callharvey3d_midtoned_female", tom=("#8a5a3c", 0.35), olho="castanho",
          rosto=[("head/head-round", 0.3), ("mouth/mouth-upperlip-volume-incr", 0.3), ("eyebrows/eyebrows-angle-up", 0.4)],
          sorriso=0.35, assimetria=0.6, cabelo="long01", cor_cabelo="#2e1d13", sobrancelha="eyebrow004",
          roupa=[("toigo_fisherman_sweater", "lisa", ["#3d4a3c"])],
@@ -58,9 +58,9 @@ SPECS = [
          sorriso=0.2, cabelo=None, sobrancelha="eyebrow007", cor_sobrancelha="#5b534c",
          roupa=[("male_elegantsuit01", "tinta", ["#3a3e46"])],
          fundo=dict(tipo="escritorio", cor="#8a6e55", luzes="#ffd59a"), giro=-8),
-    dict(id="nelson", f=0, anos=45, raca=PARDO, peso=0.62, musc=0.45, alt=0.5, pele="middleage_caucasian_male", olho="escuro",
+    dict(id="nelson", f=0, anos=45, raca=PARDO, peso=0.62, musc=0.45, alt=0.5, pele="middleage_african_male", tom=("#a06c48", 0.35), olho="escuro",
          rosto=[("eyes/l-eye-bag-incr", 0.9), ("eyes/r-eye-bag-incr", 0.9), ("eyes/l-eye-bag-height-incr", 0.5), ("eyes/r-eye-bag-height-incr", 0.5), ("head/head-fat-incr", 0.3), ("eyes/l-eye-height2-decr", 0.3), ("eyes/r-eye-height2-decr", 0.3)],
-         sorriso=0.05, olheira=0.6, cabelo="short02", cor_cabelo="#231a14", sobrancelha="eyebrow006",
+         sorriso=0.0, expr=[("eyebrows-left-inner-up", 0.55), ("eyebrows-right-inner-up", 0.55), ("eye-left-closure", 0.22), ("eye-right-closure", 0.22), ("mouth-depression", 0.25)], cabelo="short02", cor_cabelo="#231a14", sobrancelha="eyebrow006",
          roupa=[("namuhekam_male_polo_shirt", "lisa", ["#1f3450"])],
          fundo=dict(tipo="escritorio", cor="#9aa3ab", luzes="#dfefff"), giro=10),
     dict(id="thiago", f=0, anos=27, raca="caucasian", peso=0.3, musc=0.35, alt=0.6, pele="young_caucasian_male", olho="castanho",
@@ -75,22 +75,22 @@ SPECS = [
          fundo=dict(tipo="cozinha", cor="#f3e6d3", luzes="#ffd9a0"), giro=12),
     dict(id="sueli", f=1, anos=59, raca="caucasian", peso=0.72, musc=0.4, alt=0.38, pele="middleage_caucasian_female", olho="castanho",
          rosto=[("head/head-round", 0.4), ("neck/neck-double-incr", 0.3), ("cheek/l-cheek-volume-incr", 0.3), ("cheek/r-cheek-volume-incr", 0.3)],
-         sorriso=0.7, cabelo="bob01", cor_cabelo="#5e1f22", sobrancelha="eyebrow001", cor_sobrancelha="#4a3028",
+         sorriso=0.7, cabelo="short02", cor_cabelo="#6e2226", sobrancelha="eyebrow001", cor_sobrancelha="#4a3028",
          roupa=[("toigo_fisherman_sweater", "estampa", ["#1d4f7a", "#f0d36a", "#e46a6a", "#f6efe2"])],
          fundo=dict(tipo="sala", cor="#d8cdb8", luzes="#ffe8c0"), giro=-14),
-    dict(id="luana", f=1, anos=27, raca=PARDO, peso=0.42, musc=0.45, alt=0.55, pele="young_caucasian_female", olho="escuro",
+    dict(id="luana", f=1, anos=27, raca=PARDO, peso=0.42, musc=0.45, alt=0.55, pele="callharvey3d_midtoned_female", tom=("#7c4f33", 0.3), olho="escuro",
          rosto=[("head/head-invertedtriangular", 0.3), ("mouth/mouth-lowerlip-volume-incr", 0.3), ("nose/nose-scale-horiz-decr", 0.2)],
          sorriso=0.5, cabelo="long01", cor_cabelo="#0e0b0a", sobrancelha="eyebrow005",
          roupa=[("toigo_basic_tucked_t-shirt", "lisa", ["#d6d0c4"])],
          fundo=dict(tipo="rua", cor="#88a0a8", luzes="#ffe9c4"), giro=10),
-    dict(id="chico", f=0, anos=22, raca={"african": 0.5, "caucasian": 0.42, "asian": 0.08}, peso=0.45, musc=0.45, alt=0.45, pele="young_african_male", olho="escuro",
+    dict(id="chico", f=0, anos=22, raca={"african": 0.5, "caucasian": 0.42, "asian": 0.08}, peso=0.45, musc=0.45, alt=0.45, pele="young_african_male", tom=("#9a6a46", 0.25), olho="escuro",
          rosto=[("head/head-oval", 0.3), ("nose/nose-flaring-incr", 0.2), ("mouth/mouth-upperlip-volume-incr", 0.2)],
-         sorriso=0.6, cabelo="short04", cor_cabelo="#120d0a", sobrancelha="eyebrow006",
+         sorriso=0.7, cabelo="afro01", cor_cabelo="#160f0b", sobrancelha="eyebrow006",
          roupa=[("elvs_crude_t-shirt_male", "lisa", ["#e5e1d8"])], headset="#1b1b1f",
          fundo=dict(tipo="gamer", cor="#120f18", luzes="#ff2fa0", luzes2="#29e07a"), giro=8),
     dict(id="tati", f=1, anos=24, raca="caucasian", peso=0.45, musc=0.4, alt=0.45, pele="young_caucasian_female", olho="verde",
          rosto=[("head/head-oval", 0.3), ("nose/nose-scale-horiz-decr", 0.2), ("eyes/l-eye-scale-incr", 0.15), ("eyes/r-eye-scale-incr", 0.15)],
-         sorriso=0.55, cabelo="bob01", cor_cabelo="#e0559b", sobrancelha="eyebrow002", cor_sobrancelha="#3a2820",
+         sorriso=0.55, cabelo="long01", cor_cabelo="#e0559b", sobrancelha="eyebrow002", cor_sobrancelha="#3a2820",
          roupa=[("joepal_crude_t-shirt_female", "lisa", ["#1d1d22"])],
          fundo=dict(tipo="liso", cor="#77c8c0"), giro=-12),
     dict(id="wellington", f=0, anos=41, raca="african", peso=0.6, musc=0.5, alt=0.6, pele="middleage_african_male", olho="escuro",
@@ -100,7 +100,7 @@ SPECS = [
          fundo=dict(tipo="escritorio", cor="#b8b4ac", luzes="#f2f6ff"), giro=-10),
     dict(id="priscila", f=1, anos=38, raca={"asian": 0.85, "caucasian": 0.15, "african": 0.0}, peso=0.42, musc=0.4, alt=0.4, pele="middleage_asian_female", olho="escuro",
          rosto=[("head/head-oval", 0.4), ("mouth/mouth-lowerlip-volume-incr", 0.2)],
-         sorriso=0.55, cabelo="bob01", cor_cabelo="#110d0c", sobrancelha="eyebrow001",
+         sorriso=0.55, cabelo="braid01", cor_cabelo="#110d0c", sobrancelha="eyebrow001",
          roupa=[("female_elegantsuit01", "lisa", ["#c9c4d6"])],
          fundo=dict(tipo="rua", cor="#a9b89a", luzes="#fff1d0"), giro=12),
     dict(id="jorge", f=0, anos=70, raca="caucasian", peso=0.75, musc=0.4, alt=0.42, pele="middleage_caucasian_male", olho="castanho",
@@ -110,10 +110,10 @@ SPECS = [
          fundo=dict(tipo="quintal", cor="#7a9a62", luzes="#fff3cf"), giro=10),
     dict(id="otavio", f=0, anos=52, raca="caucasian", peso=0.5, musc=0.5, alt=0.65, pele="middleage_caucasian_male", olho="verde",
          rosto=[("head/head-square", 0.35), ("chin/chin-prominent-incr", 0.3), ("chin/chin-width-incr", 0.2), ("nose/nose-scale-vert-incr", 0.15)],
-         sorriso=0.9, cabelo="short02", cor_cabelo="#8e8882", sobrancelha="eyebrow007", cor_sobrancelha="#5a524b",
-         roupa=[("male_elegantsuit01", "tinta", ["#2a3442"])], sem_gravata=True,
+         sorriso=0.7, cabelo="short02", cor_cabelo="#8e8882", sobrancelha="eyebrow007", cor_sobrancelha="#5a524b",
+         roupa=[("male_casualsuit01", "tinta", ["#f2f4f7"])],
          fundo=dict(tipo="palco", cor="#1d2a3c", luzes="#5aa0ff"), giro=-8),
-    dict(id="debora", f=1, anos=35, raca=PARDO, peso=0.55, musc=0.4, alt=0.5, pele="middleage_caucasian_female", olho="castanho",
+    dict(id="debora", f=1, anos=35, raca=PARDO, peso=0.55, musc=0.4, alt=0.5, pele="callharvey3d_midtoned_female", tom=("#7e5034", 0.3), olho="castanho",
          rosto=[("head/head-oval", 0.3), ("cheek/l-cheek-bones-incr", 0.2), ("cheek/r-cheek-bones-incr", 0.2)],
          sorriso=0.4, cabelo="ponytail01", cor_cabelo="#3b2618", sobrancelha="eyebrow002",
          roupa=[("female_elegantsuit01", "lisa", ["#f4f1ea"])], cracha="#e2571e",
@@ -123,19 +123,19 @@ SPECS = [
          sorriso=0.6, cabelo="short04", cor_cabelo="#15100d", sobrancelha="eyebrow009",
          roupa=[("namuhekam_male_polo_shirt", "lisa", ["#e2571e"])], emblema="#ffffff",
          fundo=dict(tipo="loja", cor="#e9e4da", luzes="#fff6e0"), giro=-10),
-    dict(id="kaique", f=0, anos=20, raca=PARDO, peso=0.32, musc=0.4, alt=0.5, pele="young_caucasian_male", olho="escuro",
+    dict(id="kaique", f=0, anos=20, raca=PARDO, peso=0.32, musc=0.4, alt=0.5, pele="young_african_male", tom=("#a8744e", 0.4), olho="escuro",
          rosto=[("head/head-oval", 0.3), ("cheek/l-cheek-volume-decr", 0.3), ("cheek/r-cheek-volume-decr", 0.3), ("ears/l-ear-flap-incr", 0.3), ("ears/r-ear-flap-incr", 0.3)],
          sorriso=0.1, cabelo="short01", cor_cabelo="#1a120d", sobrancelha="eyebrow006",
          roupa=[("elvs_crude_t-shirt_male", "lisa", ["#5b5f66"])],
          fundo=dict(tipo="quarto", cor="#3a4150", luzes="#9ab8ff"), giro=10),
     dict(id="patricia", f=1, anos=39, raca="caucasian", peso=0.45, musc=0.45, alt=0.6, pele="middleage_caucasian_female", olho="verde",
          rosto=[("head/head-oval", 0.4), ("nose/nose-scale-vert-incr", 0.2), ("mouth/mouth-scale-horiz-incr", 0.2)],
-         sorriso=0.35, cabelo="bob02", cor_cabelo="#3b2a20", sobrancelha="eyebrow005", oculos=dict(cor="#141414", forma="redonda", espessura=2.2),
-         roupa=[("female_elegantsuit01", "lisa", ["#7a2e2e"])],
+         sorriso=0.35, cabelo="ponytail01", cor_cabelo="#3b2a20", sobrancelha="eyebrow005", oculos=dict(cor="#141414", forma="redonda", espessura=2.2),
+         roupa=[("female_casualsuit01", "lisa", ["#b58b2e"])],
          fundo=dict(tipo="redacao", cor="#b6bec4", luzes="#e8f2ff"), giro=-12),
     dict(id="fernando", f=0, anos=33, raca="caucasian", peso=0.45, musc=0.62, alt=0.6, pele="toigo_light_skin_male_bronze", olho="castanho",
          rosto=[("head/head-square", 0.3), ("chin/chin-prominent-incr", 0.3), ("cheek/l-cheek-bones-incr", 0.3), ("cheek/r-cheek-bones-incr", 0.3)],
-         sorriso=1.0, sorriso_aberto=True, cabelo="short04", cor_cabelo="#2b1c12", sobrancelha="eyebrow010",
+         sorriso=1.0, sorriso_aberto=True, expr=[("mouth-upward-retraction", 0.3), ("eyebrows-left-up", 0.3), ("eyebrows-right-up", 0.3)], cabelo="short04", cor_cabelo="#2b1c12", sobrancelha="eyebrow010",
          roupa=[("elvs_crude_t-shirt_male", "lisa", ["#131316"])],
          fundo=dict(tipo="liso", cor="#f2c14e"), giro=6),
     dict(id="rafa", f=0, anos=30, raca="asian", peso=0.42, musc=0.45, alt=0.55, pele="young_asian_male", olho="escuro",
@@ -145,13 +145,13 @@ SPECS = [
          fundo=dict(tipo="estante", cor="#a58e72", luzes="#ffe0b0"), giro=12),
     dict(id="cida", f=1, anos=67, raca={"african": 0.55, "caucasian": 0.45, "asian": 0.0}, peso=0.65, musc=0.35, alt=0.32, pele="middleage_african_female", olho="castanho",
          rosto=[("head/head-round", 0.4), ("cheek/l-cheek-volume-incr", 0.3), ("cheek/r-cheek-volume-incr", 0.3), ("neck/neck-double-incr", 0.3)],
-         sorriso=0.8, cabelo="bob02", cor_cabelo="#e8e6e2", sobrancelha="eyebrow001", cor_sobrancelha="#8a8480",
+         sorriso=0.8, cabelo="afro01", cor_cabelo="#e8e6e2", sobrancelha="eyebrow001", cor_sobrancelha="#8a8480",
          roupa=[("toigo_fisherman_sweater", "lisa", ["#9d7bb0"])],
          fundo=dict(tipo="sala", cor="#e6d3bf", luzes="#ffe2b8"), giro=10),
-    dict(id="anderson", f=0, anos=29, raca=PARDO, peso=0.48, musc=0.5, alt=0.55, pele="young_caucasian_male2", olho="mel",
-         rosto=[("head/head-diamond", 0.3), ("chin/chin-prominent-incr", 0.2), ("eyebrows/eyebrows-angle-up", 0.2)],
-         sorriso=0.85, cabelo="short02", cor_cabelo="#1c140e", sobrancelha="eyebrow010",
-         roupa=[("male_casualsuit01", "tinta", ["#f1f3f6"])],
+    dict(id="anderson", f=0, anos=29, raca=PARDO, peso=0.48, musc=0.5, alt=0.55, pele="young_african_male", tom=("#b07a52", 0.35), olho="mel",
+         rosto=[("head/head-diamond", 0.3), ("chin/chin-prominent-incr", 0.2), ("eyebrows/eyebrows-angle-up", 0.2), ("asym/asym-mouth-1-l", 0.8), ("asym/asym-brown-1-r", 0.6)],
+         sorriso=0.75, expr=[("eyebrows-right-up", 0.35), ("eye-left-slit", 0.2)], cabelo="short02", cor_cabelo="#1c140e", sobrancelha="eyebrow010",
+         roupa=[("male_casualsuit01", "tinta", ["#ecd6d8"])],
          fundo=dict(tipo="rua", cor="#c9b79a", luzes="#ffd890"), giro=-10),
 ]
 
@@ -183,15 +183,24 @@ def expressao(base, s):
     raca = raca_dict(s["raca"])
     pasta = os.path.join(ALVOS, "expression", "units", max(raca, key=raca.get))
     sor = s.get("sorriso", 0.3)
-    partes = [("mouth-corner-puller", 0.25 + 0.6 * sor), ("eye-left-slit", 0.12 * sor), ("eye-right-slit", 0.12 * sor)]
+    partes = [("mouth-corner-puller", 0.25 + 0.6 * sor), ("eye-left-slit", 0.12 * sor), ("eye-right-slit", 0.12 * sor)] if sor > 0 else []
     if s.get("sorriso_aberto"):
         partes += [("mouth-open", 0.12), ("mouth-elevation", 0.25)]
     if s.get("assimetria"):
         partes += [("eyebrows-left-up", 0.25 * s["assimetria"])]
-    for arq, peso in partes:
+    partes += s.get("expr", [])
+    for i, (arq, peso) in enumerate(partes):
         c = os.path.join(pasta, arq + ".target.gz")
         if os.path.exists(c):
-            TargetService.load_target(base, c, weight=peso, name="exp_" + arq)
+            TargetService.load_target(base, c, weight=peso, name=f"exp{i}_" + arq)
+        else:
+            print("AVISO expressão ausente", arq)
+    # cada rosto ganha uma assimetria própria, pequena (ninguém é simétrico)
+    rnd = random.Random("rosto-" + s["id"])
+    for grupo in ("eye", "nose", "mouth", "jaw", "cheek", "brown"):
+        n = {"eye": 8, "nose": 4, "mouth": 2, "jaw": 3, "cheek": 2, "brown": 2}[grupo]
+        rel = f"asym/asym-{grupo}-{rnd.randint(1, n)}-{rnd.choice('lr')}"
+        carregar_alvo(base, rel, rnd.uniform(0.15, 0.4), nome="asim_" + grupo)
 
 
 def tirar_sobreposicao():
@@ -208,6 +217,7 @@ def criar(s):
     expressao(base, s)
     HumanService.set_character_skin(achar("skins", s["pele"], "mhmat"), base, skin_type="ENHANCED_SSS")
     pele_sss(base)
+    pele_detalhe(base, s)
     rig = HumanService.add_builtin_rig(base, "game_engine", import_weights=True)
     rig = rig or next(o for o in bpy.data.objects if o.type == "ARMATURE")
     olhos = HumanService.add_mhclo_asset(achar("eyes", "high-poly"), base, asset_type="Eyes", subdiv_levels=0, material_type="PROCEDURAL_EYES")
@@ -219,6 +229,12 @@ def criar(s):
         sob.name = "sobrancelha"
         if s.get("cor_sobrancelha"):
             tingir(sob, s["cor_sobrancelha"], "tinta", alvo_lum=None)
+    if s.get("sorriso_aberto"):
+        for tipo, nome in (("teeth", "teeth_base"), ("tongue", "tongue01")):
+            try:
+                HumanService.add_mhclo_asset(achar(tipo, nome), base, asset_type=tipo.capitalize(), subdiv_levels=0)
+            except Exception as e:
+                print("AVISO", tipo, e)
     HumanService.add_mhclo_asset(achar("eyelashes", "eyelashes02" if s["f"] else "eyelashes01"), base, asset_type="Eyelashes", subdiv_levels=0)
     if s.get("cabelo"):
         h = HumanService.add_mhclo_asset(achar("hair", s["cabelo"]), base, asset_type="Hair", subdiv_levels=0)
@@ -259,6 +275,29 @@ def pele_sss(base):
     for sl in base.material_slots:
         if sl.material and sl.material.use_nodes:
             ajustar(sl.material.node_tree)
+
+
+def pele_detalhe(base, s):
+    """Poros mais marcados e, para quem é pardo, o tom da pele puxado para o moreno (mistura de cor do MPFB)."""
+    for sl in base.material_slots:
+        if not sl.material or not sl.material.use_nodes:
+            continue
+        for n in sl.material.node_tree.nodes:
+            if n.type != "GROUP":
+                continue
+            ent = n.inputs
+            if "Pore strength" in ent:
+                ent["Pore strength"].default_value = 0.5
+            if "Roughness" in ent:
+                ent["Roughness"].default_value = 0.52
+            if "SSS strength" in ent:
+                ent["SSS strength"].default_value = 0.15
+            if "Clearcoat" in ent:
+                ent["Clearcoat"].default_value = 0.05
+            if s.get("tom") and "colorMixIn" in ent:
+                cor, forca = s["tom"]
+                ent["colorMixIn"].default_value = (*rgb(cor), 1)
+                ent["colorMixInStrength"].default_value = forca
 
 
 def cor_olho(olhos, nome):
@@ -330,7 +369,7 @@ def tingir(obj, cor, modo, alvo_lum=True):
             elif modo == "estampa":
                 cores = cor
                 co = nt.nodes.new("ShaderNodeTexCoord")
-                vor = nt.nodes.new("ShaderNodeTexVoronoi"); vor.inputs["Scale"].default_value = 55
+                vor = nt.nodes.new("ShaderNodeTexVoronoi"); vor.inputs["Scale"].default_value = 150
                 nt.links.new(co.outputs["Object"], vor.inputs["Vector"])
                 rampa = nt.nodes.new("ShaderNodeValToRGB")
                 el = rampa.color_ramp.elements
@@ -908,8 +947,8 @@ def luzes(s, md):
         ob.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
         return ob
     lado = 1 if s.get("giro", 0) >= 0 else -1
-    area("chave", (alvo.x - 0.9 * lado, alvo.y - 1.1, alvo.z + 0.6), 95, 1.4, (1.0, 0.97, 0.92))
-    area("preenche", (alvo.x + 1.1 * lado, alvo.y - 0.9, alvo.z + 0.1), 30, 1.6, (0.92, 0.95, 1.0))
+    area("chave", (alvo.x - 1.1 * lado, alvo.y - 0.9, alvo.z + 0.6), 120, 1.2, (1.0, 0.97, 0.92))
+    area("preenche", (alvo.x + 1.1 * lado, alvo.y - 0.9, alvo.z + 0.1), 18, 1.6, (0.92, 0.95, 1.0))
     area("contorno", (alvo.x + 0.6 * lado, alvo.y + 0.9, alvo.z + 0.6), 55, 0.8, (1.0, 0.95, 0.88))
     area("baixo", (alvo.x, alvo.y - 0.8, alvo.z - 0.6), 10, 1.5)
 

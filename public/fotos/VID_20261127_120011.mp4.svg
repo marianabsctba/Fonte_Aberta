@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <linearGradient id="interroga" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff6a5a"/><stop offset=".5" stop-color="#e8201a"/><stop offset="1" stop-color="#a80a08"/>
+  </linearGradient>
+  <linearGradient id="fundoFoto" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff5aa8"/><stop offset=".2" stop-color="#2a1426"/><stop offset=".7" stop-color="#101a16"/><stop offset=".78" stop-color="#3aff9a"/><stop offset=".84" stop-color="#101a16"/><stop offset="1" stop-color="#0a100e"/>
+  </linearGradient>
+  <radialGradient id="pele" cx="45%" cy="35%" r="65%">
+    <stop offset="0" stop-color="#9a6448"/><stop offset=".7" stop-color="#70402a"/><stop offset="1" stop-color="#4a2818"/>
+  </radialGradient>
+  <linearGradient id="camiseta" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#c8c8cc"/></linearGradient>
+  <filter id="borrado" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="3.2"/></filter>
+  <filter id="leve"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#00320f" flood-opacity=".55"/></filter>
+  <clipPath id="recorte"><path d="M0 0 L600 14 L590 640 L8 628 Z"/></clipPath>
+  <g id="pergunta">
+    <text text-anchor="middle" font-family="'Arial Black','Segoe UI Black',Impact,sans-serif" font-weight="900" font-size="200" fill="url(#interroga)" stroke="#6a0000" stroke-width="5">?</text>
+    <path d="M-30 -120 C-20 -140 10 -146 26 -134" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+  </g>
+</defs>
+<rect width="1080" height="1920" fill="#00b140"/>
+<rect width="1080" height="1920" fill="#00d84a" opacity=".12"/>
+
+<!-- titulo -->
+<g font-family="'Segoe UI Black','Arial Black',Arial,sans-serif" font-weight="900" text-anchor="middle" paint-order="stroke" stroke-linejoin="round">
+  <text x="540" y="200" font-size="96" fill="#fff" stroke="#000" stroke-width="14">ELE É O HACKER??</text>
+</g>
+<g transform="translate(540 270)">
+  <rect x="-150" y="-36" width="300" height="60" rx="8" fill="#e8201a"/>
+  <text y="8" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-size="34" fill="#fff" letter-spacing="2">PARTE 1</text>
+</g>
+
+<!-- print borrado do Piu -->
+<g transform="translate(90 360) rotate(-4)" filter="url(#sombra)">
+  <rect width="900" height="520" rx="10" fill="#000"/>
+  <g filter="url(#borrado)">
+    <circle cx="70" cy="80" r="40" fill="#5a4a3a"/>
+    <rect x="128" y="52" width="230" height="26" rx="6" fill="#e7e9ea"/>
+    <rect x="370" y="52" width="180" height="26" rx="6" fill="#71767b"/>
+    <text x="128" y="148" font-family="'Segoe UI',Arial,sans-serif" font-size="34" fill="#e7e9ea">fontes dizem que o grupo Maré Baixa</text>
+    <text x="128" y="196" font-family="'Segoe UI',Arial,sans-serif" font-size="34" fill="#e7e9ea">vai atacar a MegaLar segunda 03:00.</text>
+    <text x="128" y="244" font-family="'Segoe UI',Arial,sans-serif" font-size="34" fill="#e7e9ea">o anúncio foi feito pelo <tspan fill="#f5b301">Kraken</tspan> no</text>
+    <text x="128" y="292" font-family="'Segoe UI',Arial,sans-serif" font-size="34" fill="#e7e9ea">fórum de sempre. apuração em curso.</text>
+    <rect x="128" y="330" width="300" height="22" rx="6" fill="#71767b"/>
+    <rect x="0" y="380" width="900" height="2" fill="#2f3336"/>
+    <g fill="none" stroke="#71767b" stroke-width="5"><circle cx="160" cy="440" r="16"/><path d="M330 430 L360 430 L360 456 M350 446 L360 456 L370 446"/><path d="M540 428 C555 410 580 425 560 445 L540 462 L520 445 C500 425 525 410 540 428 Z"/><path d="M720 446 L740 426 L760 446 M740 426 L740 462"/></g>
+    <text x="190" y="452" font-family="'Segoe UI',Arial,sans-serif" font-size="26" fill="#71767b">412</text>
+    <text x="385" y="452" font-family="'Segoe UI',Arial,sans-serif" font-size="26" fill="#2fc6a5">1,8 mil</text>
+    <text x="578" y="452" font-family="'Segoe UI',Arial,sans-serif" font-size="26" fill="#ff5c6c">3,2 mil</text>
+  </g>
+  <!-- marca de compressao / print torto -->
+  <rect width="900" height="520" rx="10" fill="none" stroke="#2f3336" stroke-width="4"/>
+  <!-- seta vermelha tosca apontando pro Kraken -->
+  <path d="M790 380 C740 350 670 310 600 282" fill="none" stroke="#e8201a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M622 252 L588 282 L632 304" fill="none" stroke="#e8201a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+
+<!-- recorte da foto do Chico -->
+<g transform="translate(200 960) rotate(4)" filter="url(#sombra)">
+  <path d="M-14 -14 L614 0 L604 654 L-6 642 Z" fill="#fff"/>
+  <g clip-path="url(#recorte)">
+    <rect width="620" height="660" fill="url(#fundoFoto)"/>
+    <circle cx="120" cy="150" r="70" fill="#ff4a4a" opacity=".45" filter="url(#borrado)"/>
+    <g filter="url(#leve)">
+      <!-- camiseta e ombros -->
+      <path d="M40 660 C60 540 170 500 310 500 C450 500 560 540 580 660 Z" fill="url(#camiseta)"/>
+      <!-- pescoco -->
+      <path d="M250 400 L370 400 L380 520 C340 545 280 545 240 520 Z" fill="#5e3420"/>
+      <!-- fone no pescoco -->
+      <path d="M200 500 C210 560 410 560 420 500" fill="none" stroke="#3a3a40" stroke-width="18"/>
+      <rect x="178" y="478" width="52" height="80" rx="18" fill="#2a2a30"/><rect x="392" y="478" width="52" height="80" rx="18" fill="#2a2a30"/>
+      <!-- cabeca -->
+      <path d="M310 130 C390 130 430 190 430 270 C430 370 380 440 310 440 C240 440 190 370 190 270 C190 190 230 130 310 130 Z" fill="url(#pele)"/>
+      <ellipse cx="190" cy="290" rx="18" ry="34" fill="#5e3420"/><ellipse cx="430" cy="290" rx="18" ry="34" fill="#5e3420"/>
+      <!-- cabelo penteado pra tras -->
+      <path d="M196 230 C190 150 240 108 310 106 C380 108 432 150 424 232 C410 190 370 168 310 168 C250 168 210 190 196 230 Z" fill="#1a1412"/>
+      <path d="M240 140 C280 126 340 126 380 140" fill="none" stroke="#4a4440" stroke-width="5" opacity=".7"/>
+      <!-- rosto -->
+      <path d="M240 250 C255 242 280 242 292 250" fill="none" stroke="#2a160c" stroke-width="7" stroke-linecap="round"/>
+      <path d="M330 250 C342 242 367 242 382 250" fill="none" stroke="#2a160c" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="266" cy="280" rx="18" ry="11" fill="#f2ece4"/><ellipse cx="356" cy="280" rx="18" ry="11" fill="#f2ece4"/>
+      <circle cx="268" cy="281" r="8" fill="#2a160c"/><circle cx="358" cy="281" r="8" fill="#2a160c"/>
+      <path d="M310 290 C304 320 296 336 300 346 C308 352 320 352 326 346" fill="none" stroke="#3e2014" stroke-width="5" stroke-linecap="round"/>
+      <path d="M272 382 C295 396 330 396 352 380" fill="none" stroke="#3e2014" stroke-width="6" stroke-linecap="round"/>
+      <path d="M280 384 C300 390 325 390 344 384" fill="none" stroke="#8a4a3a" stroke-width="4"/>
+    </g>
+    <!-- pixelado de print -->
+    <rect width="620" height="660" fill="#fff" opacity=".04"/>
+  </g>
+  <!-- circulo vermelho feito a dedo -->
+  <path d="M300 92 C430 84 500 190 480 300 C462 410 380 478 296 470 C190 462 130 380 140 270 C150 170 220 100 330 96 C360 95 380 100 398 108" fill="none" stroke="#e8201a" stroke-width="16" stroke-linecap="round"/>
+</g>
+
+<!-- interrogacoes -->
+<use href="#pergunta" transform="translate(130 1080) rotate(-14) scale(.9)"/>
+<use href="#pergunta" transform="translate(930 1060) rotate(12) scale(1.1)"/>
+<use href="#pergunta" transform="translate(960 1500) rotate(-8) scale(.8)"/>
+<use href="#pergunta" transform="translate(110 1560) rotate(10) scale(.75)"/>
+<use href="#pergunta" transform="translate(860 360) rotate(16) scale(.6)"/>
+
+<!-- legenda -->
+<g transform="translate(540 1770)">
+  <rect x="-450" y="-70" width="900" height="120" rx="20" fill="#fff"/>
+  <text y="14" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="54" fill="#111">mesmo nick... coincidência?</text>
+</g>
+</svg>

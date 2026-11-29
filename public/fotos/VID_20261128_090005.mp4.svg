@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2a2f3a"/><stop offset=".45" stop-color="#f4efe6"/><stop offset=".47" stop-color="#cfc6b8"/><stop offset="1" stop-color="#8a8070"/>
+  </linearGradient>
+  <linearGradient id="paredee" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2c313c"/><stop offset="1" stop-color="#6a7080"/></linearGradient>
+  <linearGradient id="pareded" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a7080"/><stop offset="1" stop-color="#2c313c"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7a7f88"/><stop offset=".3" stop-color="#eef0f3"/><stop offset=".6" stop-color="#b0b5bd"/><stop offset="1" stop-color="#5a5f68"/>
+  </linearGradient>
+  <linearGradient id="chao" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d9d2c4"/><stop offset="1" stop-color="#9a9080"/>
+  </linearGradient>
+  <linearGradient id="laranja" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffa257"/><stop offset=".5" stop-color="#ff6b1a"/><stop offset="1" stop-color="#c94400"/>
+  </linearGradient>
+  <linearGradient id="capacete" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffb070"/><stop offset=".5" stop-color="#ff6b1a"/><stop offset="1" stop-color="#b83a00"/>
+  </linearGradient>
+  <radialGradient id="pele" cx="45%" cy="35%" r="65%">
+    <stop offset="0" stop-color="#ffe6c8"/><stop offset=".7" stop-color="#f6c08e"/><stop offset="1" stop-color="#d9935a"/>
+  </radialGradient>
+  <linearGradient id="caixa" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#e8b77a"/><stop offset="1" stop-color="#a8723a"/>
+  </linearGradient>
+  <radialGradient id="holofote" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#fff6d8" stop-opacity=".8"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>
+  <filter id="borrao"><feGaussianBlur stdDeviation="10"/></filter>
+  <g id="lata">
+    <rect x="-46" y="-190" width="92" height="190" fill="url(#metal)"/>
+    <ellipse cy="-190" rx="46" ry="12" fill="#cfd3d9"/>
+    <ellipse cy="0" rx="46" ry="12" fill="#5a5f68"/>
+  </g>
+  <g id="caixaOff">
+    <rect x="-110" y="-80" width="220" height="160" fill="url(#caixa)"/>
+    <path d="M-110 -80 L-80 -110 L140 -110 L110 -80 Z" fill="#f2cf9a"/>
+    <path d="M110 -80 L140 -110 L140 50 L110 80 Z" fill="#8a5a28"/>
+    <path d="M-20 -110 L-20 -80 M10 -110 L10 -80" stroke="#c9975a" stroke-width="8"/>
+    <rect x="-92" y="-44" width="184" height="90" rx="8" fill="#e8202a"/>
+    <text y="-4" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-weight="900" font-size="46" fill="#fff">70%</text>
+    <text y="36" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-weight="900" font-size="34" fill="#ffd23f">OFF</text>
+  </g>
+</defs>
+<rect width="1080" height="1920" fill="url(#fundo)"/>
+<!-- chao -->
+<path d="M0 1920 L1080 1920 L1080 1560 L540 900 L0 1560 Z" fill="url(#chao)"/>
+<g stroke="#b8ad9c" stroke-width="3" opacity=".7"><path d="M540 900 L180 1920 M540 900 L900 1920 M540 900 L540 1920"/><path d="M300 1300 L780 1300 M150 1520 L930 1520 M0 1800 L1080 1800"/></g>
+<!-- fundo do corredor -->
+<rect x="380" y="700" width="320" height="260" fill="#efe6d4"/>
+<rect x="430" y="740" width="220" height="50" rx="8" fill="#ff6b1a"/>
+<text x="540" y="776" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-weight="900" font-style="italic" font-size="30" fill="#fff">MEGALAR</text>
+<!-- luzes de teto -->
+<g fill="#fffbe8"><rect x="500" y="40" width="80" height="20" rx="6"/><rect x="510" y="300" width="60" height="14" rx="5"/><rect x="518" y="480" width="44" height="10" rx="4"/><rect x="524" y="600" width="32" height="8" rx="3"/></g>
+<path d="M0 -200 L378 570 L378 1260 L0 2100 Z" fill="url(#paredee)"/>
+<g transform="translate(391.9 817.7) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<g transform="translate(371.7 806.5) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#f1c40f"/></g>
+<g transform="translate(348.7 793.7) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(322.7 779.3) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff8fb1"/></g>
+<g transform="translate(293.0 762.8) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(259.3 744.1) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(221.1 722.8) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(177.6 698.7) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(128.2 671.2) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<g transform="translate(72.0 640.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<path d="M0 640 L378 822 L378 826 L0 680 Z" fill="#ff6b1a"/>
+<path d="M0 680 L378 826" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(391.9 915.8) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(371.7 918.0) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(348.7 920.4) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(322.7 923.2) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(293.0 926.4) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(259.3 930.0) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(221.1 934.1) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(177.6 938.7) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(128.2 944.0) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(72.0 950.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<path d="M0 950 L378 915 L378 919 L0 990 Z" fill="#ff6b1a"/>
+<path d="M0 990 L378 919" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(391.9 1013.9) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(371.7 1029.5) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(348.7 1047.1) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(322.7 1067.2) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(293.0 1090.0) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(259.3 1115.9) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(221.1 1145.3) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff8fb1"/></g>
+<g transform="translate(177.6 1178.8) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff8fb1"/></g>
+<g transform="translate(128.2 1216.8) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(72.0 1260.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<path d="M0 1260 L378 1008 L378 1012 L0 1300 Z" fill="#ff6b1a"/>
+<path d="M0 1300 L378 1012" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(391.9 1112.0) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(371.7 1141.0) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(348.7 1173.8) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(322.7 1211.2) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(293.0 1253.6) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(259.3 1301.8) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(221.1 1356.6) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(177.6 1418.8) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#f1c40f"/></g>
+<g transform="translate(128.2 1489.6) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#9b59b6"/></g>
+<g transform="translate(72.0 1570.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<path d="M0 1570 L378 1101 L378 1105 L0 1610 Z" fill="#ff6b1a"/>
+<path d="M0 1610 L378 1105" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(391.9 1210.1) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#f1c40f"/></g>
+<g transform="translate(371.7 1252.4) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(348.7 1300.5) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(322.7 1355.1) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(293.0 1417.2) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#9b59b6"/></g>
+<g transform="translate(259.3 1487.7) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(221.1 1567.8) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff8fb1"/></g>
+<g transform="translate(177.6 1658.9) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#f1c40f"/></g>
+<g transform="translate(128.2 1762.4) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(72.0 1880.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<path d="M0 1880 L378 1194 L378 1198 L0 1920 Z" fill="#ff6b1a"/>
+<path d="M0 1920 L378 1198" stroke="#7a2e00" stroke-width="3"/>
+<path d="M1080 -200 L702 570 L702 1260 L1080 2100 Z" fill="url(#pareded)"/>
+<g transform="translate(688.1 817.7) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(708.3 806.5) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff8fb1"/></g>
+<g transform="translate(731.3 793.7) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(757.3 779.3) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<g transform="translate(787.0 762.8) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(820.7 744.1) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(858.9 722.8) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(902.4 698.7) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(951.8 671.2) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(1008.0 640.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<path d="M1080 640 L702 822 L702 826 L1080 680 Z" fill="#ff6b1a"/>
+<path d="M1080 680 L702 826" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(688.1 915.8) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(708.3 918.0) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ecf0f1"/></g>
+<g transform="translate(731.3 920.4) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff8fb1"/></g>
+<g transform="translate(757.3 923.2) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(787.0 926.4) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(820.7 930.0) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<g transform="translate(858.9 934.1) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ecf0f1"/></g>
+<g transform="translate(902.4 938.7) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(951.8 944.0) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ecf0f1"/></g>
+<g transform="translate(1008.0 950.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<path d="M1080 950 L702 915 L702 919 L1080 990 Z" fill="#ff6b1a"/>
+<path d="M1080 990 L702 919" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(688.1 1013.9) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#9b59b6"/></g>
+<g transform="translate(708.3 1029.5) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(731.3 1047.1) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#f1c40f"/></g>
+<g transform="translate(757.3 1067.2) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#2ecc71"/></g>
+<g transform="translate(787.0 1090.0) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(820.7 1115.9) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(858.9 1145.3) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#9b59b6"/></g>
+<g transform="translate(902.4 1178.8) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(951.8 1216.8) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ecf0f1"/></g>
+<g transform="translate(1008.0 1260.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<path d="M1080 1260 L702 1008 L702 1012 L1080 1300 Z" fill="#ff6b1a"/>
+<path d="M1080 1300 L702 1012" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(688.1 1112.0) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ecf0f1"/></g>
+<g transform="translate(708.3 1141.0) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#9b59b6"/></g>
+<g transform="translate(731.3 1173.8) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(757.3 1211.2) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(787.0 1253.6) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(820.7 1301.8) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(858.9 1356.6) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(902.4 1418.8) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#f1c40f"/></g>
+<g transform="translate(951.8 1489.6) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<g transform="translate(1008.0 1570.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#f1c40f"/></g>
+<path d="M1080 1570 L702 1101 L702 1105 L1080 1610 Z" fill="#ff6b1a"/>
+<path d="M1080 1610 L702 1105" stroke="#7a2e00" stroke-width="3"/>
+<g transform="translate(688.1 1210.1) scale(0.316)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ecf0f1"/></g>
+<g transform="translate(708.3 1252.4) scale(0.360)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#1abc9c"/></g>
+<g transform="translate(731.3 1300.5) scale(0.409)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e74c3c"/></g>
+<g transform="translate(757.3 1355.1) scale(0.464)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff8fb1"/></g>
+<g transform="translate(787.0 1417.2) scale(0.528)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#3498db"/></g>
+<g transform="translate(820.7 1487.7) scale(0.600)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#e67e22"/></g>
+<g transform="translate(858.9 1567.8) scale(0.681)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#34495e"/></g>
+<g transform="translate(902.4 1658.9) scale(0.774)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<g transform="translate(951.8 1762.4) scale(0.880)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<g transform="translate(1008.0 1880.0) scale(1.000)"><use href="#lata"/><rect x="-46" y="-119" width="92" height="58" fill="#ff6b1a"/></g>
+<path d="M1080 1880 L702 1194 L702 1198 L1080 1920 Z" fill="#ff6b1a"/>
+<path d="M1080 1920 L702 1198" stroke="#7a2e00" stroke-width="3"/>
+<ellipse cx="540" cy="1250" rx="520" ry="600" fill="url(#holofote)"/>
+
+<!-- caixas caindo -->
+<g filter="url(#sombra)">
+  <use href="#caixaOff" transform="translate(220 560) rotate(-18) scale(.9)"/>
+  <use href="#caixaOff" transform="translate(880 700) rotate(14) scale(1)"/>
+  <use href="#caixaOff" transform="translate(400 300) rotate(8) scale(.55)"/>
+  <use href="#caixaOff" transform="translate(760 340) rotate(-12) scale(.6)"/>
+  <use href="#caixaOff" transform="translate(160 1080) rotate(24) scale(.8)"/>
+  <use href="#caixaOff" transform="translate(930 1180) rotate(-20) scale(.75)"/>
+</g>
+
+<!-- mascote -->
+<ellipse cx="560" cy="1690" rx="230" ry="40" fill="#000" opacity=".3" filter="url(#borrao)"/>
+<g filter="url(#sombra)">
+  <!-- pernas -->
+  <path d="M500 1440 C490 1530 470 1600 460 1660" fill="none" stroke="#2f4a7a" stroke-width="70" stroke-linecap="round"/>
+  <path d="M600 1440 C660 1480 720 1520 760 1500" fill="none" stroke="#2f4a7a" stroke-width="70" stroke-linecap="round"/>
+  <path d="M400 1650 C400 1620 470 1610 500 1630 L510 1690 L390 1690 Z" fill="#3a2a1e"/>
+  <path d="M390 1680 L512 1680 L512 1696 L388 1696 Z" fill="#ffc21a"/>
+  <path d="M770 1450 C800 1450 820 1500 810 1560 L760 1560 C740 1520 740 1470 770 1450 Z" fill="#3a2a1e"/>
+  <!-- corpo / macacao -->
+  <path d="M420 1180 C420 1080 660 1080 660 1180 L670 1440 C620 1480 460 1480 410 1440 Z" fill="url(#laranja)"/>
+  <path d="M460 1120 L470 1280 M620 1120 L610 1280" stroke="#c94400" stroke-width="16"/>
+  <rect x="470" y="1260" width="140" height="110" rx="16" fill="#e85a10"/>
+  <g transform="translate(510 1280) scale(.65)">
+    <rect width="92" height="92" rx="20" fill="#fff"/>
+    <path d="M46 14 L80 42 L72 42 L72 78 L20 78 L20 42 L12 42 Z" fill="#ff6b1a"/>
+    <path d="M52 34 L34 58 L45 58 L39 74 L60 49 L49 49 Z" fill="#fff"/>
+  </g>
+  <circle cx="465" cy="1290" r="10" fill="#ffd23f"/><circle cx="615" cy="1290" r="10" fill="#ffd23f"/>
+  <!-- bracos -->
+  <path d="M430 1190 C370 1120 330 1020 330 930" fill="none" stroke="url(#laranja)" stroke-width="64" stroke-linecap="round"/>
+  <path d="M650 1200 C720 1240 740 1300 690 1340" fill="none" stroke="url(#laranja)" stroke-width="64" stroke-linecap="round"/>
+  <!-- luvas -->
+  <g fill="#fff" stroke="#d0d0d0" stroke-width="4">
+    <path d="M300 930 C290 880 310 850 330 850 L330 790 C330 770 356 770 356 790 L356 860 C380 860 384 900 370 930 Z"/>
+    <circle cx="680" cy="1345" r="40"/>
+  </g>
+  <!-- cabeca -->
+  <circle cx="545" cy="980" r="150" fill="url(#pele)"/>
+  <ellipse cx="480" cy="1010" rx="28" ry="18" fill="#ff8a7a" opacity=".55"/><ellipse cx="620" cy="1010" rx="28" ry="18" fill="#ff8a7a" opacity=".55"/>
+  <g><ellipse cx="495" cy="950" rx="24" ry="32" fill="#1e1e28"/><ellipse cx="598" cy="950" rx="24" ry="32" fill="#1e1e28"/><circle cx="503" cy="940" r="9" fill="#fff"/><circle cx="606" cy="940" r="9" fill="#fff"/></g>
+  <path d="M480 1030 C510 1090 590 1090 615 1030 Z" fill="#7a1a1a"/>
+  <path d="M500 1056 C525 1072 570 1072 595 1056 C580 1084 515 1084 500 1056 Z" fill="#ff6a6a"/>
+  <path d="M484 1030 L611 1030 L604 1042 L490 1042 Z" fill="#fff"/>
+  <!-- capacete -->
+  <path d="M385 905 C385 760 705 760 705 905 Z" fill="url(#capacete)"/>
+  <path d="M360 900 L730 900 C740 900 742 928 730 930 L360 930 C348 928 350 900 360 900 Z" fill="#e85a10"/>
+  <path d="M528 798 L562 798 L566 900 L524 900 Z" fill="#ffa257"/>
+  <path d="M430 820 C460 790 500 780 520 780" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".45" fill="none"/>
+  <g transform="translate(600 820) scale(.5)">
+    <rect width="92" height="92" rx="20" fill="#fff"/>
+    <path d="M46 14 L80 42 L72 42 L72 78 L20 78 L20 42 L12 42 Z" fill="#ff6b1a"/>
+    <path d="M52 34 L34 58 L45 58 L39 74 L60 49 L49 49 Z" fill="#fff"/>
+  </g>
+</g>
+<!-- notas musicais -->
+<g fill="#1e1e28">
+  <g transform="translate(760 880) rotate(12)"><ellipse rx="18" ry="13"/><rect x="14" y="-70" width="6" height="70"/><path d="M20 -70 C40 -60 44 -40 36 -30 C36 -46 30 -52 20 -54 Z"/></g>
+  <g transform="translate(250 1300) rotate(-12)"><ellipse rx="16" ry="12"/><ellipse cx="50" cy="-10" rx="16" ry="12"/><rect x="12" y="-62" width="6" height="62"/><rect x="62" y="-72" width="6" height="62"/><path d="M12 -62 L68 -72 L68 -60 L12 -50 Z"/></g>
+</g>
+
+<!-- topo: logo e texto -->
+<rect width="1080" height="260" fill="#000" opacity=".0"/>
+<g transform="translate(60 90)">
+  <rect width="92" height="92" rx="20" fill="#ff6b1a"/>
+  <rect width="92" height="46" rx="20" fill="#fff" opacity=".12"/>
+  <path d="M46 14 L80 42 L72 42 L72 78 L20 78 L20 42 L12 42 Z" fill="#fff"/>
+  <path d="M52 34 L34 58 L45 58 L39 74 L60 49 L49 49 Z" fill="#ff6b1a"/>
+  <text x="108" y="64" font-family="'Arial Black','Segoe UI Black',Impact,sans-serif" font-weight="900" font-size="52" font-style="italic" letter-spacing="-1" fill="#fff">MEGA<tspan fill="#ff6b1a">LAR</tspan></text>
+</g>
+<text x="1020" y="150" text-anchor="end" font-family="'Arial Black',Impact,sans-serif" font-weight="900" font-style="italic" font-size="40" fill="#ffd23f" stroke="#000" stroke-width="6" paint-order="stroke">CYBER MONDAY</text>
+
+<!-- legenda estilo video curto -->
+<g transform="translate(540 1820)">
+  <rect x="-470" y="-74" width="940" height="128" rx="22" fill="#fff"/>
+  <g transform="translate(-400 -12)">
+    <path d="M0 -44 L40 -30 L40 6 C40 30 22 44 0 54 C-22 44 -40 30 -40 6 L-40 -30 Z" fill="#20b35a"/>
+    <path d="M-18 4 L-4 18 L20 -10" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="40" y="12" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="66" fill="#111">Plataforma 100% segura</text>
+</g>
+</svg>

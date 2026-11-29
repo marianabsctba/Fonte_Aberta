@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<defs>
+  <radialGradient id="fundo" cx="30%" cy="30%" r="90%">
+    <stop offset="0" stop-color="#f2d9a6"/><stop offset=".5" stop-color="#b98d5a"/><stop offset="1" stop-color="#4a3420"/>
+  </radialGradient>
+  <radialGradient id="cabeca" cx="50%" cy="40%" r="60%">
+    <stop offset="0" stop-color="#b7b2ab"/><stop offset=".6" stop-color="#8d877f"/><stop offset="1" stop-color="#5a554f"/>
+  </radialGradient>
+  <radialGradient id="corpo" cx="50%" cy="20%" r="80%">
+    <stop offset="0" stop-color="#9c968e"/><stop offset="1" stop-color="#4a4540"/>
+  </radialGradient>
+  <radialGradient id="iris" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#3a5a10"/><stop offset=".5" stop-color="#9bcf2a"/><stop offset=".85" stop-color="#e3d23a"/><stop offset="1" stop-color="#8a6a10"/>
+  </radialGradient>
+  <radialGradient id="focinho" cx="50%" cy="40%" r="60%">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8d2ca"/>
+  </radialGradient>
+  <linearGradient id="orelha" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#e8a0a0"/><stop offset="1" stop-color="#b86a6a"/>
+  </linearGradient>
+  <filter id="desfoque"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#2a1a0a" flood-opacity=".55"/></filter>
+  <g id="olho">
+    <ellipse rx="92" ry="100" fill="#2a2520"/>
+    <ellipse rx="84" ry="92" fill="url(#iris)"/>
+    <ellipse rx="30" ry="40" fill="#050505"/>
+    <ellipse cx="-30" cy="-38" rx="16" ry="19" fill="#fff"/>
+    <circle cx="22" cy="26" r="6" fill="#fff" opacity=".8"/>
+    <path d="M-80 -30 C-60 -95 60 -95 80 -30" fill="none" stroke="#fff" stroke-width="4" opacity=".15"/>
+  </g>
+</defs>
+<rect width="1080" height="1080" fill="url(#fundo)"/>
+<!-- fundo desfocado: estante, luminaria e roteador -->
+<g filter="url(#desfoque)">
+  <rect x="760" y="120" width="300" height="420" fill="#5a3a22"/>
+  <rect x="780" y="150" width="40" height="120" fill="#c0392b"/><rect x="830" y="160" width="34" height="110" fill="#2f6fa8"/><rect x="872" y="140" width="46" height="130" fill="#e1b12c"/>
+  <rect x="780" y="300" width="260" height="14" fill="#3a2414"/>
+  <rect x="790" y="330" width="60" height="90" fill="#27ae60"/><rect x="860" y="350" width="40" height="70" fill="#ecf0f1"/>
+  <circle cx="160" cy="180" r="120" fill="#fff3c8" opacity=".8"/>
+  <rect x="0" y="820" width="1080" height="260" fill="#6a4a2e"/>
+</g>
+<!-- roteador -->
+<g transform="translate(30 640) scale(.85)">
+  <rect width="250" height="70" rx="12" fill="#1c1c20"/>
+  <rect y="56" width="250" height="14" rx="6" fill="#0c0c0e"/>
+  <rect x="40" y="-90" width="10" height="96" rx="4" fill="#1c1c20" transform="rotate(-10 45 0)"/>
+  <rect x="200" y="-90" width="10" height="96" rx="4" fill="#1c1c20" transform="rotate(10 205 0)"/>
+  <g><circle cx="40" cy="32" r="6" fill="#2ecc71"/><circle cx="70" cy="32" r="6" fill="#2ecc71"/><circle cx="100" cy="32" r="6" fill="#e74c3c"/><circle cx="130" cy="32" r="6" fill="#f39c12"/><circle cx="160" cy="32" r="6" fill="#e74c3c"/></g>
+  <text x="125" y="-14" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="20" fill="#fff" opacity=".0">.</text>
+</g>
+<!-- corpo -->
+<g filter="url(#sombra)">
+  <path d="M250 1080 C240 860 360 760 540 760 C720 760 840 860 830 1080 Z" fill="url(#corpo)"/>
+  <path d="M420 800 C470 900 610 900 660 800 C640 960 440 960 420 800 Z" fill="#e9e4dd"/>
+  <g stroke="#3e3934" stroke-width="16" stroke-linecap="round" fill="none" opacity=".7"><path d="M300 900 C330 880 350 880 370 890"/><path d="M290 980 C320 960 350 960 370 970"/><path d="M780 900 C750 880 730 880 710 890"/><path d="M790 980 C760 960 730 960 710 970"/></g>
+</g>
+<!-- cabeca -->
+<g filter="url(#sombra)">
+  <path d="M290 330 L260 120 C300 130 400 200 430 250 Z" fill="url(#cabeca)"/>
+  <path d="M790 330 L820 120 C780 130 680 200 650 250 Z" fill="url(#cabeca)"/>
+  <path d="M305 300 L285 160 C320 175 380 220 400 255 Z" fill="url(#orelha)"/>
+  <path d="M775 300 L795 160 C760 175 700 220 680 255 Z" fill="url(#orelha)"/>
+  <path d="M540 230 C760 230 860 360 860 520 C860 700 720 800 540 800 C360 800 220 700 220 520 C220 360 320 230 540 230 Z" fill="url(#cabeca)"/>
+  <!-- listras -->
+  <g fill="#4a4540" opacity=".85">
+    <path d="M540 240 C530 280 528 320 540 360 C552 320 550 280 540 240 Z"/>
+    <path d="M480 250 C470 290 480 320 500 340 C505 300 500 270 480 250 Z"/>
+    <path d="M600 250 C610 290 600 320 580 340 C575 300 580 270 600 250 Z"/>
+    <path d="M420 270 C410 300 420 320 440 330 C445 305 440 285 420 270 Z"/>
+    <path d="M660 270 C670 300 660 320 640 330 C635 305 640 285 660 270 Z"/>
+    <path d="M230 520 C270 510 300 520 320 540 C290 545 260 540 230 520 Z"/>
+    <path d="M240 600 C280 590 310 600 330 620 C300 625 270 620 240 600 Z"/>
+    <path d="M850 520 C810 510 780 520 760 540 C790 545 820 540 850 520 Z"/>
+    <path d="M840 600 C800 590 770 600 750 620 C780 625 810 620 840 600 Z"/>
+  </g>
+  <!-- olhos -->
+  <use href="#olho" transform="translate(410 470)"/>
+  <use href="#olho" transform="translate(670 470)"/>
+  <!-- focinho -->
+  <path d="M540 560 C620 560 680 610 680 670 C680 730 620 770 540 770 C460 770 400 730 400 670 C400 610 460 560 540 560 Z" fill="url(#focinho)"/>
+  <path d="M510 610 L570 610 C572 630 556 648 540 652 C524 648 508 630 510 610 Z" fill="#e88a9a"/>
+  <path d="M520 616 L540 618" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M540 652 L540 684 M505 700 C520 690 560 690 575 700" fill="none" stroke="#5a3a3a" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#7a706a"><circle cx="470" cy="680" r="4"/><circle cx="455" cy="700" r="4"/><circle cx="480" cy="705" r="4"/><circle cx="610" cy="680" r="4"/><circle cx="625" cy="700" r="4"/><circle cx="600" cy="705" r="4"/></g>
+  <g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".9">
+    <path d="M440 680 C360 660 280 660 200 680"/><path d="M440 700 C360 700 290 710 210 740"/><path d="M445 715 C380 730 320 760 250 800"/>
+    <path d="M640 680 C720 660 800 660 880 680"/><path d="M640 700 C720 700 790 710 870 740"/><path d="M635 715 C700 730 760 760 830 800"/>
+  </g>
+</g>
+
+<!-- tensao -->
+<path d="M820 300 C850 330 852 360 836 372 C818 384 800 360 820 300 Z" fill="#bfe6ff" stroke="#fff" stroke-width="3"/>
+<g stroke="#2a1a0a" stroke-width="7" stroke-linecap="round" opacity=".7"><path d="M200 330 L240 350"/><path d="M190 390 L235 395"/><path d="M880 330 L840 350"/><path d="M890 390 L845 395"/></g>
+<!-- legenda -->
+<g font-family="Impact,'Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-weight="900" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="12" stroke-linejoin="round" paint-order="stroke">
+  <text x="540" y="122" font-size="104">CLARO QUE REINICIEI</text>
+  <text x="540" y="1040" font-size="104">(NÃO REINICIEI)</text>
+</g>
+</svg>

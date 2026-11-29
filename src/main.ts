@@ -12,6 +12,7 @@ import './estilo/apps.css';
 import './redes/index';
 import { casoMare } from './caso/mare';
 import { casoTutorial } from './caso/tutorial';
+import { aplicarFotos } from './caso/fotos';
 import { caso, carregarCaso, est, temSalvo } from './motor/estado';
 import type { Caso } from './motor/tipos';
 import { h } from './redes/comum';
@@ -23,7 +24,7 @@ import { som } from './os/som';
 import { ICONES } from './os/icones';
 
 const app = document.getElementById('app')!;
-const CASOS: Caso[] = [casoTutorial, casoMare];
+const CASOS: Caso[] = [casoTutorial, casoMare].map(aplicarFotos);
 
 function capa(): void {
   fecharTodas();

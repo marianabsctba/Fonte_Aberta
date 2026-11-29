@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1080" viewBox="0 0 1080 1080">
+<defs>
+  <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5fb4ff"/><stop offset=".45" stop-color="#a8dcff"/><stop offset=".75" stop-color="#ffe2a8"/><stop offset="1" stop-color="#ffb35c"/>
+  </linearGradient>
+  <radialGradient id="sol" cx="78%" cy="30%" r="45%">
+    <stop offset="0" stop-color="#fffbe6" stop-opacity="1"/><stop offset=".3" stop-color="#fff2b0" stop-opacity=".8"/><stop offset="1" stop-color="#fff2b0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gPetala" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffe14d"/><stop offset=".6" stop-color="#ffbf1a"/><stop offset="1" stop-color="#e07a00"/>
+  </linearGradient>
+  <linearGradient id="gPetala2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f5b400"/><stop offset="1" stop-color="#a84f00"/>
+  </linearGradient>
+  <radialGradient id="miolo" cx="45%" cy="40%" r="60%">
+    <stop offset="0" stop-color="#7a4a1a"/><stop offset=".5" stop-color="#4a2a0c"/><stop offset=".85" stop-color="#2a1504"/><stop offset="1" stop-color="#5a3a10"/>
+  </radialGradient>
+  <linearGradient id="folha" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8fd45a"/><stop offset=".5" stop-color="#3f9a2a"/><stop offset="1" stop-color="#1d5a14"/>
+  </linearGradient>
+  <linearGradient id="porcelana" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#c9c3bb"/><stop offset=".25" stop-color="#ffffff"/><stop offset=".55" stop-color="#f2eee8"/><stop offset="1" stop-color="#a59d93"/>
+  </linearGradient>
+  <radialGradient id="cafe" cx="45%" cy="40%" r="60%">
+    <stop offset="0" stop-color="#d9a066"/><stop offset=".55" stop-color="#8a4f22"/><stop offset="1" stop-color="#3a1a06"/>
+  </radialGradient>
+  <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fffbe0"/><stop offset=".3" stop-color="#ffd84a"/><stop offset=".5" stop-color="#d18f0c"/><stop offset=".56" stop-color="#9a6200"/><stop offset=".8" stop-color="#ffcc33"/><stop offset="1" stop-color="#fff0a8"/>
+  </linearGradient>
+  <filter id="halo" x="-20%" y="-40%" width="140%" height="180%">
+    <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#fff" flood-opacity=".95"/>
+    <feDropShadow dx="0" dy="8" stdDeviation="5" flood-color="#5a2a00" flood-opacity=".6"/>
+  </filter>
+  <filter id="sombra" x="-20%" y="-20%" width="140%" height="150%">
+    <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#6a3a00" flood-opacity=".45"/>
+  </filter>
+  <filter id="vapor" x="-50%" y="-20%" width="200%" height="140%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="borrao"><feGaussianBlur stdDeviation="6"/></filter>
+  <path id="petala" d="M0 -95 C22 -130 20 -205 0 -250 C-20 -205 -22 -130 0 -95 Z" fill="url(#gPetala)"/>
+  <path id="petala2" d="M0 -95 C24 -130 22 -195 0 -238 C-22 -195 -24 -130 0 -95 Z" fill="url(#gPetala2)"/>
+  <path id="brilho" d="M0 -30 C3 -6 6 -3 30 0 C6 3 3 6 0 30 C-3 6 -6 3 -30 0 C-6 -3 -3 -6 0 -30 Z" fill="#fff"/>
+</defs>
+<rect width="1080" height="1080" fill="url(#ceu)"/>
+<rect width="1080" height="1080" fill="url(#sol)"/>
+<g filter="url(#borrao)" fill="#fff">
+  <circle cx="900" cy="560" r="40" opacity=".35"/><circle cx="980" cy="430" r="26" opacity=".4"/><circle cx="760" cy="420" r="18" opacity=".45"/><circle cx="120" cy="230" r="30" opacity=".3"/><circle cx="640" cy="520" r="22" opacity=".35"/><circle cx="1010" cy="650" r="50" opacity=".25"/><circle cx="60" cy="900" r="44" opacity=".25"/>
+</g>
+<g fill="#ffd25a" filter="url(#borrao)"><circle cx="840" cy="320" r="34" opacity=".4"/><circle cx="700" cy="610" r="28" opacity=".35"/></g>
+<path d="M0 940 Q540 900 1080 940 L1080 1080 L0 1080 Z" fill="#8a5428"/>
+<path d="M0 940 Q540 900 1080 940 L1080 958 Q540 918 0 958 Z" fill="#b97a42"/>
+<g stroke="#6a3c18" stroke-width="3" opacity=".5" fill="none"><path d="M0 1000 Q300 985 640 1002 T1080 995"/><path d="M0 1045 Q400 1030 760 1048 T1080 1040"/></g>
+
+<g filter="url(#sombra)">
+  <path d="M330 640 C340 760 300 860 320 960" fill="none" stroke="#2f7a1f" stroke-width="26" stroke-linecap="round"/>
+  <path d="M325 820 C240 760 130 790 100 870 C190 890 280 870 325 820 Z" fill="url(#folha)"/>
+  <path d="M325 820 C250 815 170 835 110 866" fill="none" stroke="#c8f0a0" stroke-width="4" opacity=".6"/>
+  <path d="M332 760 C410 690 520 700 560 770 C470 800 390 795 332 760 Z" fill="url(#folha)"/>
+  <path d="M332 760 C410 745 490 750 552 768" fill="none" stroke="#c8f0a0" stroke-width="4" opacity=".6"/>
+</g>
+<g transform="translate(330 540) rotate(-8)" filter="url(#sombra)">
+  <use xlink:href="#petala2" transform="rotate(9)"/><use xlink:href="#petala2" transform="rotate(27)"/><use xlink:href="#petala2" transform="rotate(45)"/><use xlink:href="#petala2" transform="rotate(63)"/><use xlink:href="#petala2" transform="rotate(81)"/><use xlink:href="#petala2" transform="rotate(99)"/><use xlink:href="#petala2" transform="rotate(117)"/><use xlink:href="#petala2" transform="rotate(135)"/><use xlink:href="#petala2" transform="rotate(153)"/><use xlink:href="#petala2" transform="rotate(171)"/><use xlink:href="#petala2" transform="rotate(189)"/><use xlink:href="#petala2" transform="rotate(207)"/><use xlink:href="#petala2" transform="rotate(225)"/><use xlink:href="#petala2" transform="rotate(243)"/><use xlink:href="#petala2" transform="rotate(261)"/><use xlink:href="#petala2" transform="rotate(279)"/><use xlink:href="#petala2" transform="rotate(297)"/><use xlink:href="#petala2" transform="rotate(315)"/><use xlink:href="#petala2" transform="rotate(333)"/><use xlink:href="#petala2" transform="rotate(351)"/>
+  <use xlink:href="#petala" transform="rotate(0)"/><use xlink:href="#petala" transform="rotate(18)"/><use xlink:href="#petala" transform="rotate(36)"/><use xlink:href="#petala" transform="rotate(54)"/><use xlink:href="#petala" transform="rotate(72)"/><use xlink:href="#petala" transform="rotate(90)"/><use xlink:href="#petala" transform="rotate(108)"/><use xlink:href="#petala" transform="rotate(126)"/><use xlink:href="#petala" transform="rotate(144)"/><use xlink:href="#petala" transform="rotate(162)"/><use xlink:href="#petala" transform="rotate(180)"/><use xlink:href="#petala" transform="rotate(198)"/><use xlink:href="#petala" transform="rotate(216)"/><use xlink:href="#petala" transform="rotate(234)"/><use xlink:href="#petala" transform="rotate(252)"/><use xlink:href="#petala" transform="rotate(270)"/><use xlink:href="#petala" transform="rotate(288)"/><use xlink:href="#petala" transform="rotate(306)"/><use xlink:href="#petala" transform="rotate(324)"/><use xlink:href="#petala" transform="rotate(342)"/>
+  <circle r="110" fill="url(#miolo)"/>
+  <g fill="none" stroke="#1e0f02" stroke-width="7" stroke-dasharray="2 9" stroke-linecap="round" opacity=".8">
+    <circle r="96"/><circle r="80"/><circle r="64"/><circle r="48"/><circle r="32"/><circle r="17"/>
+  </g>
+  <g fill="none" stroke="#c78a3a" stroke-width="4" stroke-dasharray="1 10" stroke-linecap="round" opacity=".7">
+    <circle r="88"/><circle r="72"/><circle r="56"/><circle r="40"/><circle r="24"/>
+  </g>
+  <circle r="110" fill="none" stroke="#e0a030" stroke-width="5" opacity=".6"/>
+  <ellipse cx="-38" cy="-42" rx="40" ry="24" fill="#fff" opacity=".12" transform="rotate(-30 -38 -42)"/>
+</g>
+
+<g transform="translate(770 800)" filter="url(#sombra)">
+  <ellipse cx="0" cy="130" rx="230" ry="50" fill="#a59d93"/>
+  <ellipse cx="0" cy="120" rx="230" ry="48" fill="url(#porcelana)"/>
+  <ellipse cx="0" cy="116" rx="150" ry="28" fill="#d8d2ca"/>
+  <path d="M150 -10 C240 -20 250 90 150 90" fill="none" stroke="url(#porcelana)" stroke-width="28"/>
+  <path d="M150 -10 C240 -20 250 90 150 90" fill="none" stroke="#a59d93" stroke-width="6" opacity=".6"/>
+  <path d="M-160 -60 L160 -60 C160 40 120 120 0 125 C-120 120 -160 40 -160 -60 Z" fill="url(#porcelana)"/>
+  <path d="M-150 -10 C-60 10 60 10 150 -10 L146 10 C60 30 -60 30 -146 10 Z" fill="#ffbf1a"/>
+  <path d="M-130 30 C-60 46 60 46 130 30" fill="none" stroke="#ffbf1a" stroke-width="5"/>
+  <ellipse cx="0" cy="-60" rx="160" ry="38" fill="#efe9e1"/>
+  <ellipse cx="0" cy="-56" rx="142" ry="30" fill="url(#cafe)"/>
+  <path d="M-12 -62 C-30 -78 -52 -60 -20 -46 L-12 -42 L-4 -46 C28 -60 6 -78 -12 -62 Z" fill="#f3dcb8" opacity=".9"/>
+  <path d="M-120 -40 C-110 30 -90 80 -50 105" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".7"/>
+</g>
+<g fill="none" stroke="#fff" stroke-linecap="round" filter="url(#vapor)" opacity=".85">
+  <path d="M720 700 C680 650 760 610 720 560 C690 520 740 490 720 450" stroke-width="18"/>
+  <path d="M790 700 C760 640 830 610 800 550 C780 510 820 480 800 430" stroke-width="14"/>
+  <path d="M850 705 C830 660 880 640 860 600" stroke-width="12"/>
+</g>
+
+<g text-anchor="middle" font-family="'Segoe Script','Brush Script MT','Lucida Handwriting',cursive" font-weight="700">
+  <text x="560" y="190" font-size="150" fill="url(#ouro)" stroke="#6a3a00" stroke-width="5" paint-order="stroke" filter="url(#halo)">Bom dia!</text>
+</g>
+<g text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-style="italic">
+  <text x="700" y="330" font-size="84" fill="url(#ouro)" stroke="#6a3a00" stroke-width="4" paint-order="stroke" filter="url(#halo)">Deus te ama</text>
+</g>
+<text x="700" y="392" text-anchor="middle" font-family="'Segoe Script','Lucida Handwriting',cursive" font-size="34" fill="#8a3a00" stroke="#fff" stroke-width="6" paint-order="stroke">e um domingo abençoado</text>
+<text x="700" y="434" text-anchor="middle" font-family="'Segoe Script','Lucida Handwriting',cursive" font-size="30" fill="#8a3a00" stroke="#fff" stroke-width="6" paint-order="stroke">para você e sua família</text>
+
+<g filter="url(#halo)">
+  <use xlink:href="#brilho" transform="translate(140 110) scale(1.2)"/>
+  <use xlink:href="#brilho" transform="translate(960 150) scale(1.4)"/>
+  <use xlink:href="#brilho" transform="translate(480 260) scale(.7)"/>
+  <use xlink:href="#brilho" transform="translate(990 300) scale(.8)"/>
+  <use xlink:href="#brilho" transform="translate(940 620) scale(1)"/>
+  <use xlink:href="#brilho" transform="translate(560 680) scale(.7)"/>
+  <use xlink:href="#brilho" transform="translate(180 360) scale(.6)"/>
+</g>
+</svg>

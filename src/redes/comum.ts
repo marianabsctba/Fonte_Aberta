@@ -184,7 +184,8 @@ export function midiaEl(m: Midia, opcoes: { menu?: boolean } = {}): HTMLElement 
   else if (m.svg) corpo = svgEl(m.svg);
   else if (m.printTexto !== undefined) corpo = printEl(m);
   else corpo = cenaGenerica(m);
-  const caixa = h('figure', { class: `midia midia-${m.tipo}`, 'data-midia': m.id }, corpo);
+  const caixa = h('figure', { class: `midia midia-${m.tipo}`, 'data-midia': m.id }, corpo,
+    m.imagem && m.tipo === 'video' ? h('span', { class: 'midia-play', 'aria-hidden': 'true' }) : null);
   if (opcoes.menu !== false) {
     const menu = h('div', { class: 'midia-menu' },
       h('button', { title: 'Ver metadados (EXIF)', onclick: (e: Event) => { e.stopPropagation(); abrirFerramenta('exif', m.id); } }, 'EXIF'),

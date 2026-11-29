@@ -80,3 +80,9 @@ body.arrastando { user-select: none; cursor: grabbing; }
 .pagina-vazia { padding: 60px 24px; text-align: center; color: var(--cinza); font-size: 15px; line-height: 1.6; }
 .mencao, .tag, .link { cursor: pointer; }
 .svg { display: inline-block; line-height: 0; }
+
+/* foto renderizada e capa de vídeo */
+.midia > img { background: #222; }
+.midia-video > img { aspect-ratio: 9 / 16; object-fit: cover; max-height: 520px; }
+.midia-play { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%; background: rgba(0,0,0,.45); pointer-events: none; }
+.midia-play::after { content: ''; position: absolute; left: 21px; top: 15px; border-left: 18px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent; }

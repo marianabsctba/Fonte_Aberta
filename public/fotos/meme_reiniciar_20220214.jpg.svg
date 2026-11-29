@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<defs>
+  <linearGradient id="parede" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1c1a33"/><stop offset=".7" stop-color="#2a2547"/><stop offset="1" stop-color="#16142a"/>
+  </linearGradient>
+  <linearGradient id="chao" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3a2e2a"/><stop offset="1" stop-color="#1a1412"/>
+  </linearGradient>
+  <radialGradient id="luzRGB" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#c84dff" stop-opacity=".55"/><stop offset=".5" stop-color="#3fc8ff" stop-opacity=".2"/><stop offset="1" stop-color="#3fc8ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="luzMonitor" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#2f6bff" stop-opacity=".55"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gabinete" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2b2e38"/><stop offset=".15" stop-color="#4a4e5c"/><stop offset=".3" stop-color="#1c1e25"/><stop offset="1" stop-color="#0e0f13"/>
+  </linearGradient>
+  <linearGradient id="vidro" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset=".35" stop-color="#ffffff" stop-opacity=".04"/><stop offset="1" stop-color="#ffffff" stop-opacity=".1"/>
+  </linearGradient>
+  <linearGradient id="anel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff4fd8"/><stop offset=".5" stop-color="#7a5cff"/><stop offset="1" stop-color="#3fe0ff"/>
+  </linearGradient>
+  <linearGradient id="pele" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f1c39b"/><stop offset=".6" stop-color="#d89a6e"/><stop offset="1" stop-color="#a86a45"/>
+  </linearGradient>
+  <linearGradient id="moletom" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7d8a6a"/><stop offset=".5" stop-color="#56624a"/><stop offset="1" stop-color="#323a2b"/>
+  </linearGradient>
+  <linearGradient id="calca" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3a4a6a"/><stop offset="1" stop-color="#1e2840"/>
+  </linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="18"/></filter>
+  <g id="fan">
+    <circle r="62" fill="#0a0a10"/>
+    <circle r="56" fill="none" stroke="url(#anel)" stroke-width="10" filter="url(#glow)"/>
+    <g fill="#2a2a38"><path d="M0 0 C10 -30 30 -40 44 -30 Z"/><path d="M0 0 C30 10 40 30 30 44 Z"/><path d="M0 0 C-10 30 -30 40 -44 30 Z"/><path d="M0 0 C-30 -10 -40 -30 -30 -44 Z"/></g>
+    <circle r="12" fill="#3a3a4a"/>
+  </g>
+</defs>
+<rect width="1080" height="1080" fill="url(#parede)"/>
+<!-- janela noturna -->
+<g transform="translate(90 170)">
+  <rect width="260" height="300" fill="#0b1030"/>
+  <circle cx="190" cy="80" r="34" fill="#f3efd8"/><circle cx="178" cy="72" r="34" fill="#0b1030" opacity=".0"/>
+  <g fill="#fff" opacity=".7"><circle cx="40" cy="60" r="2"/><circle cx="110" cy="40" r="1.5"/><circle cx="80" cy="140" r="1.5"/><circle cx="220" cy="190" r="2"/></g>
+  <rect x="0" y="0" width="260" height="300" fill="none" stroke="#3a3558" stroke-width="16"/>
+  <path d="M130 0 L130 300 M0 150 L260 150" stroke="#3a3558" stroke-width="10"/>
+</g>
+<!-- poster -->
+<g transform="translate(830 150) rotate(3)">
+  <rect width="170" height="230" fill="#e8453c"/>
+  <rect x="12" y="12" width="146" height="150" fill="#1a1a2a"/>
+  <path d="M30 140 L85 40 L140 140 Z" fill="#ffcc33"/>
+  <text x="85" y="200" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="30" fill="#fff">GG EZ</text>
+</g>
+<!-- mesa com monitor -->
+<ellipse cx="200" cy="560" rx="300" ry="220" fill="url(#luzMonitor)"/>
+<g>
+  <rect x="40" y="420" width="330" height="210" rx="10" fill="#111"/>
+  <rect x="52" y="432" width="306" height="180" fill="#1f4fd8"/>
+  <text x="74" y="486" font-family="'Segoe UI',Arial,sans-serif" font-size="40" fill="#fff">x_x</text>
+  <text x="74" y="526" font-family="'Segoe UI',Arial,sans-serif" font-size="15" fill="#fff">Algo deu errado. De novo.</text>
+  <text x="74" y="552" font-family="Consolas,monospace" font-size="13" fill="#cfe0ff">ERRO_FATAL 0x0000DEAD</text>
+  <text x="74" y="576" font-family="Consolas,monospace" font-size="13" fill="#cfe0ff">reiniciando em 3... 2...</text>
+  <rect x="180" y="630" width="50" height="40" fill="#222"/>
+  <rect x="0" y="668" width="440" height="22" fill="#5a3a26"/>
+  <rect x="20" y="690" width="20" height="200" fill="#3a2618"/>
+</g>
+<!-- chao -->
+<rect y="880" width="1080" height="200" fill="url(#chao)"/>
+<ellipse cx="660" cy="920" rx="300" ry="40" fill="#000" opacity=".55" filter="url(#sombra)"/>
+<ellipse cx="680" cy="640" rx="380" ry="380" fill="url(#luzRGB)"/>
+
+<!-- gabinete -->
+<g>
+  <path d="M560 360 L790 340 L800 910 L570 920 Z" fill="url(#gabinete)"/>
+  <path d="M790 340 L830 360 L840 900 L800 910 Z" fill="#0a0b0e"/>
+  <path d="M582 384 L770 368 L778 880 L590 890 Z" fill="#14121e"/>
+  <use href="#fan" transform="translate(680 470)"/>
+  <use href="#fan" transform="translate(682 620)"/>
+  <use href="#fan" transform="translate(684 770)"/>
+  <path d="M582 384 L770 368 L778 880 L590 890 Z" fill="url(#vidro)"/>
+  <path d="M600 400 L640 397 L620 880 L600 880 Z" fill="#fff" opacity=".08"/>
+  <circle cx="815" cy="390" r="6" fill="#ff3355" filter="url(#glow)"/>
+  <rect x="808" y="410" width="14" height="40" rx="3" fill="#1c1c22"/>
+</g>
+
+<!-- homem -->
+<g>
+  <!-- pernas ajoelhado -->
+  <path d="M350 820 C330 880 300 900 260 920 L240 960 L500 960 C520 920 540 880 540 830 Z" fill="url(#calca)"/>
+  <path d="M262 918 C236 916 196 934 190 954 C192 966 250 970 272 964 Z" fill="#e9e9e9"/><path d="M190 954 C192 966 250 970 272 964 L272 972 C240 978 196 974 188 962 Z" fill="#9a9a9a"/>
+  <path d="M520 910 C560 920 580 940 575 965 L470 965 Z" fill="url(#calca)"/>
+  <!-- tronco -->
+  <path d="M360 520 C400 480 520 470 575 510 L585 840 C520 870 400 870 340 830 C320 720 330 600 360 520 Z" fill="url(#moletom)"/>
+  <path d="M380 560 C370 650 370 760 380 830" fill="none" stroke="#2a3022" stroke-width="6" opacity=".5"/>
+  <!-- capuz -->
+  <path d="M390 500 C380 450 430 420 470 430 L520 470 C480 470 430 490 410 530 Z" fill="#4a5640"/>
+  <!-- braco de tras (mao do outro lado) -->
+  <path d="M800 640 C830 645 845 660 840 690 C836 710 812 712 800 700" fill="url(#pele)"/>
+  <g stroke="#9a5e3a" stroke-width="3" fill="none"><path d="M820 660 L838 664"/><path d="M820 676 L840 680"/><path d="M816 692 L836 696"/></g>
+  <!-- cabeca -->
+  <g transform="rotate(14 505 420)">
+    <path d="M500 330 C565 330 590 380 588 430 C586 490 548 520 506 522 C455 524 424 486 424 430 C424 370 452 330 500 330 Z" fill="url(#pele)"/>
+    <ellipse cx="440" cy="440" rx="16" ry="24" fill="#d39466"/>
+    <path d="M430 400 C420 340 470 300 520 310 C570 300 610 340 590 400 C575 370 555 360 540 372 C520 350 480 360 470 380 C455 370 440 380 430 400 Z" fill="#2a1c14"/>
+    <path d="M440 470 C470 525 540 530 575 480 C560 520 520 530 490 524 C460 518 445 500 440 470 Z" fill="#3a2418" opacity=".5"/>
+    <path d="M505 440 C515 446 530 446 540 440" fill="none" stroke="#3a2418" stroke-width="5" stroke-linecap="round"/>
+    <path d="M552 432 C560 436 568 436 574 432" fill="none" stroke="#3a2418" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="520" cy="466" rx="20" ry="10" fill="#ff8a8a" opacity=".45"/>
+    <path d="M530 490 C545 500 562 498 572 486" fill="none" stroke="#6a2a1a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M566 446 C578 456 576 468 566 472" fill="none" stroke="#a86a45" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- braco da frente abracando -->
+  <path d="M420 560 C470 610 560 640 700 620" fill="none" stroke="url(#moletom)" stroke-width="72" stroke-linecap="round"/>
+  <path d="M430 590 C480 630 560 650 680 640" fill="none" stroke="#2a3022" stroke-width="6" opacity=".4"/>
+  <path d="M690 590 C730 580 770 590 770 615 C770 640 740 652 700 650 Z" fill="url(#pele)"/>
+  <g stroke="#9a5e3a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M730 596 C745 596 758 600 762 608"/><path d="M732 614 C748 614 762 618 766 626"/><path d="M728 632 C742 634 754 638 758 644"/></g>
+  <!-- coracoes -->
+  <g fill="#ff5a8a" filter="url(#glow)"><path transform="translate(620 300) scale(1.4)" d="M0 12 C-22 -4 -20 -22 -8 -22 C-3 -22 0 -18 0 -14 C0 -18 3 -22 8 -22 C20 -22 22 -4 0 12 Z"/><path transform="translate(700 260) scale(.9)" d="M0 12 C-22 -4 -20 -22 -8 -22 C-3 -22 0 -18 0 -14 C0 -18 3 -22 8 -22 C20 -22 22 -4 0 12 Z"/></g>
+</g>
+
+<!-- legenda -->
+<g font-family="Impact,'Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-weight="900" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="12" stroke-linejoin="round" paint-order="stroke">
+  <text x="540" y="118" font-size="88">ELE NUNCA ME DEIXA NA MÃO</text>
+  <text x="540" y="1040" font-size="104">(MENTIRA)</text>
+</g>
+</svg>
