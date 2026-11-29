@@ -107,7 +107,7 @@ describe('finais do Maré Baixa', () => {
   const base = (): RespostasRel => ({
     tlp: 'TLP:AMBER+STRICT',
     bluf: 'O Maré Baixa (Kraken, Thiago Bastos Lemes) vai entrar pela vpn-old com a conta svc_vpn_backup vendida pelo insider. Desligar a vpn-old agora.',
-    respostas: { operador: 'kraken', identidade: 'thiago', vetor: 'vpnold', iab: 'balcao', insider: 'wellington', mandante: 'grupo' },
+    respostas: { operador: 's_kraken', identidade: 'thiago', vetor: 'vpnold', iab: 's_balcao', insider: 'wellington', mandante: 'grupo' },
     confianca: { operador: 'muito_provavel', identidade: 'muito_provavel', vetor: 'quase_certo', insider: 'provavel', mandante: 'provavel' },
     iocs: ['s_onion_vaz', 's_hash_loader', 's_ip_c2', 's_carteira_resgate'],
     attack: ['T1133', 'T1078', 'T1486', 'T1498'],
@@ -159,5 +159,32 @@ describe('texto', () => {
     andar('src');
     andar('docs');
     expect(achados).toEqual([]);
+  });
+});
+
+describe('relatório sem resposta escrachada', () => {
+  const certas: Record<string, string[]> = { vetor: ['vpnold'] };
+  const recCertas = ['desligar', 'mfa', 'bloquear', 'backup', 'autoridade', 'insider_rh'];
+  it('a alternativa certa nunca é a mais comprida', () => {
+    for (const p of relatorioMare.perguntas) {
+      const ids = certas[p.id];
+      if (!ids) continue;
+      const fixas = p.opcoes.filter((o) => o.id !== 'indeterminado');
+      const maior = Math.max(...fixas.map((o) => o.rotulo.length));
+      for (const id of ids) expect(fixas.find((o) => o.id === id)!.rotulo.length).toBeLessThan(maior);
+    }
+    const maiorRec = Math.max(...relatorioMare.recomendacoes.map((r) => r.rotulo.length));
+    const recsCertas = relatorioMare.recomendacoes.filter((r) => recCertas.includes(r.id));
+    expect(recsCertas.every((r) => r.rotulo.length < maiorRec)).toBe(true);
+  });
+  it('alternativas com tamanho parecido (nenhuma passa de 1,5x a menor)', () => {
+    for (const lista of [relatorioMare.perguntas.find((p) => p.id === 'vetor')!.opcoes.filter((o) => o.id !== 'indeterminado'), relatorioMare.recomendacoes]) {
+      const t = lista.map((o) => o.rotulo.length);
+      expect(Math.max(...t) / Math.min(...t)).toBeLessThan(1.5);
+    }
+  });
+  it('fatos não concluem: nenhum título afirma quem é quem', () => {
+    const proibidos = /\b(é o|é a|culpad|inocente|insider|mandante|plantad|encomend)/i;
+    expect(casoMare.fatos.filter((f) => proibidos.test(`${f.titulo} ${f.texto}`)).map((f) => f.id)).toEqual([]);
   });
 });

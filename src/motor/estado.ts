@@ -4,7 +4,8 @@ import type { Caso, Fato, FerramentaId, Gatilho, Post, Perfil, Seletor } from '.
 export interface Anotacao {
   id: string;
   texto: string;
-  seletor?: string; // id do seletor reconhecido
+  seletor?: string; // id do seletor do caso (uso interno, nunca mostrado)
+  tipo?: string; // tipo detectado pelo formato do texto
   origem: string; // onde foi anotado (url ou id)
   em: number; // minuto do jogo
   x?: number; // posição no quadro
@@ -265,15 +266,27 @@ export function anotar(texto: string, origem: string): Anotacao | null {
     avisar({ tipo: 'info', titulo: 'Já está no caderno', texto: t });
     return ja;
   }
-  const a: Anotacao = { id: `a${Date.now().toString(36)}${e.anotacoes.length}`, texto: sel?.valor ?? t, seletor: sel?.id, origem, em: e.minuto };
+  const tipo = detectarTipo(t);
+  const a: Anotacao = { id: `a${Date.now().toString(36)}${e.anotacoes.length}`, texto: t, seletor: sel?.id, tipo, origem, em: e.minuto };
   e.anotacoes.push(a);
-  avisar({
-    tipo: 'info',
-    titulo: sel ? `Seletor anotado (${sel.tipo})` : 'Anotado no caderno',
-    texto: a.texto,
-  });
+  avisar({ tipo: 'info', titulo: tipo ? `Anotado (${tipo})` : 'Anotado no caderno', texto: a.texto });
   passarTempo(CUSTO.anotar);
   return a;
+}
+
+/** Tipo pelo formato do texto (o mesmo para pista e para ruído) */
+export function detectarTipo(t: string): string | undefined {
+  const x = t.trim();
+  if (/^[a-z2-7]{56}\.onion(\/.*)?$/i.test(x)) return 'onion';
+  if (/^bc1[a-z0-9]{25,60}$/i.test(x)) return 'carteira';
+  if (/^[a-f0-9]{64}$/i.test(x) || /^[a-f0-9]{40}$/i.test(x) || /^[a-f0-9]{32}$/i.test(x)) return 'hash';
+  if (/^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(x)) return 'e-mail';
+  if (/^(\d{1,3}\.){3}\d{1,3}$/.test(x)) return 'IP';
+  if (/^[a-z]+\.exemplo\/(convite|s|r|u|in)\//i.test(x)) return 'link';
+  if (/^([a-z0-9-]+\.)+[a-z]{2,}(\/\S*)?$/i.test(x)) return 'domínio';
+  if (/^@?[\w.]{2,30}$/.test(x) && !/^\d+$/.test(x)) return 'usuário';
+  if (/^\p{Lu}[\p{L}'-]+( (de |da |do |dos |das )?\p{Lu}[\p{L}'-]+)+$/u.test(x)) return 'nome';
+  return undefined;
 }
 
 export function removerAnotacao(id: string): void {
@@ -316,11 +329,12 @@ export function interagir(tipo: 'curtir' | 'seguir', alvo: string, perfilAlvo?: 
     return false;
   }
   lista.push(alvo);
-  if (perfilAlvo?.suspeito && e.perfilAtivo === 'pessoal') {
+  // OSINT passivo: qualquer interação com a conta pessoal deixa rastro, seja de quem for
+  if (e.perfilAtivo === 'pessoal') {
     perderOpsec(
       tipo === 'curtir'
-        ? `Você curtiu um post de @${perfilAlvo.handle} com a sua conta pessoal. Ele recebeu a notificação. Parabéns, agora ele também faz OSINT, só que em você.`
-        : `Você seguiu @${perfilAlvo.handle} com a conta pessoal. Seguir suspeito com o próprio nome é o equivalente investigativo de bater na porta e se apresentar.`,
+        ? `Você curtiu um post${perfilAlvo ? ` de @${perfilAlvo.handle}` : ''} com a sua conta pessoal. Notificação enviada, rastro deixado. Investigação passiva não curte nada.`
+        : `Você seguiu ${perfilAlvo ? `@${perfilAlvo.handle}` : 'alguém'} com a conta pessoal. Agora seu nome aparece na lista de seguidores de um perfil que você está investigando.`,
     );
   }
   salvar();

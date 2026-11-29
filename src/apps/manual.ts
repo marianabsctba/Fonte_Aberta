@@ -36,16 +36,9 @@ Confiança alta com fonte fraca é chute de gravata. Confiança baixa em coisa �
 Relatório com nome de suspeito e de funcionário do cliente nunca é CLEAR. Se for, a jornalista agradece e o jurídico chora.`],
   ['Modelo Diamante e ATT&CK', `Diamante: adversário, capacidade, infraestrutura e vítima. Toda intrusão liga os quatro vértices; achou dois, procure os outros.
 
-MITRE ATT&CK cataloga táticas e técnicas. Exemplos úteis aqui:
-T1133 External Remote Services (VPN exposta)
-T1078 Valid Accounts (credencial legítima)
-T1566 Phishing
-T1190 Exploit Public-Facing Application
-T1486 Data Encrypted for Impact (ransomware)
-T1498 Network Denial of Service (DDoS)
-T1567 Exfiltration Over Web Service
-T1490 Inhibit System Recovery
-Marque só o que tem evidência. ATT&CK não é bingo.`],
+MITRE ATT&CK cataloga táticas (o objetivo: acesso inicial, persistência, impacto...) e técnicas (o como, com código Txxxx). No relatório, marque só técnica que tenha evidência no caso: anúncio, análise de malware, conversa, configuração exposta. Técnica "provável porque todo ransomware faz" é chute.
+
+Dica de método: leia a página da técnica no ATT&CK antes de marcar e confira se a sua evidência bate com a descrição, não só com o nome. ATT&CK não é bingo.`],
   ['Lei e ética', `LGPD: dado pessoal em investigação precisa de finalidade, necessidade e minimização (art. 6º) e base legal (art. 7º, legítimo interesse ou exercício regular de direitos). Registre o que coletou e por quê.
 
 Código Penal, art. 154-A: invadir dispositivo é crime, mesmo de criminoso. Lei 12.737/2012. Marco Civil da Internet: guarda de registros por provedores, requisição só por ordem judicial.

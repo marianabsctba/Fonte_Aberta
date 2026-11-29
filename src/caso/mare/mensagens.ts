@@ -24,24 +24,19 @@ export const mensagens: Mensagem[] = [
   { de: 'vera', em: d(27, '07:05'), texto: 'O cliente quer o relatório com a conclusão pronta. Clássico. A gente escreve o que a evidência mostra, nem uma vírgula a mais.' },
   { de: 'otavio', em: d(27, '15:00'), texto: 'Estão dizendo no Piu que é um rapaz de Fortaleza, Kraken_CE. Faz sentido: mesmo nome. Podemos fechar com isso? Tenho reunião com o conselho amanhã.' },
   { de: 'bruna', em: d(27, '15:20'), texto: 'nick igual é igual a sobrenome Silva. já vi analista entregar menino de 15 anos por causa de nick. a internet nunca esqueceu e o menino também não.' },
-  { de: 'vera', em: d(27, '19:00'), texto: 'Doze horas. Se ainda não tem pelo menos o vetor, prioriza o vetor. Atribuição prende gente, vetor salva a empresa. As duas coisas são bonitas, uma é urgente.' },
+  { de: 'vera', em: d(27, '19:00'), texto: 'Doze horas. Lembra das PIR do briefing. Atribuição prende gente, saber por onde vão entrar salva a empresa. As duas importam, uma é mais urgente.' },
   { de: 'helio', em: d(28, '09:00'), texto: 'ATENÇÃO: A JORNALISTA PATRÍCIA MOURA LIGOU AQUI. NINGUÉM FALA COM IMPRENSA. O RELATÓRIO É TLP:AMBER NO MÍNIMO. SE VAZAR NOME DE SUSPEITO, QUEM VAI PARA A CAPA SOMOS NÓS.' },
-  { de: 'otavio', em: d(28, '11:00'), texto: 'Recomendo não perder tempo com a infraestrutura legada. Já está tudo descomissionado. Foquem no autor externo.' },
-  { de: 'nelson', em: d(28, '11:30'), texto: '"Descomissionado". Rs. Se alguém achar alguma coisa sobre VPN velha, me manda direto, por favor. Eu tenho acesso ao firewall e nenhum medo do Otávio às 3 da manhã.' },
+  { de: 'otavio', em: d(28, '11:00'), texto: 'Alguma novidade? O conselho pergunta de hora em hora e eu não tenho o que dizer.' },
+  { de: 'nelson', em: d(28, '11:30'), texto: 'Se precisarem de qualquer coisa nossa (logs, inventário, lista de acessos remotos), me peçam direto. Estou aqui desde sexta e já esqueci como é minha casa.' },
   { de: 'vera', em: d(28, '15:00'), texto: 'Metade do tempo. Lembrete: confiança é parte da resposta. "Quase certo" com uma fonte só é chute com gravata.' },
-  { de: 'otavio', em: d(29, '09:00'), texto: 'Se o relatório não sair até hoje à noite, vou acionar uma consultoria parceira de resposta a incidentes. Tenho uma excelente em mente.' },
-  { de: 'bruna', em: d(29, '09:10'), texto: '"uma excelente em mente". anotou?' },
-  { de: 'vera', em: d(29, '21:00'), texto: 'Seis horas. Fecha o que tem. BLUF primeiro: o diretor lê três linhas e decide. O resto é para quem vai trabalhar.' },
+  { de: 'otavio', em: d(29, '09:00'), texto: 'Se o relatório não sair até hoje à noite, vou ter que acionar outra empresa de resposta a incidentes. Sem ofensa.' },
+    { de: 'vera', em: d(29, '21:00'), texto: 'Seis horas. Fecha o que tem. BLUF primeiro: o diretor lê três linhas e decide. O resto é para quem vai trabalhar.' },
   { de: 'vera', em: d(30, '01:00'), texto: 'Duas horas. Se não mandar agora, o relatório vira necrológio.' },
 
-  // condicionadas a fatos
-  { de: 'bruna', em: d(27, '03:00'), seFato: 'F12', texto: 'vi no quadro. Joinville? o cara do ataque "estrangeiro sofisticado" mora do lado do Beto Carrero. kkkkj (desculpa, peguei o vício dele)' },
-  { de: 'nelson', em: d(27, '03:00'), seFato: 'F35', texto: 'Recebi da Vera o que vocês acharam da vpn-old. Desliguei o appliance e revoguei a svc_vpn_backup. Ela ainda tinha sessão aberta de um IP holandês. Vocês acabaram de me dar o melhor sábado da minha vida.' },
-  { de: 'vera', em: d(27, '03:00'), seFato: 'F38', texto: 'Insider. Antes de escrever o nome no relatório, pense: isso vai para RH, jurídico e polícia. Tem que estar sólido e com fonte. Se estiver, escreve. Se não, "provável" e explica por quê.' },
-  { de: 'vera', em: d(27, '03:00'), seFato: 'F64', texto: 'Li o que você ligou no quadro sobre o Otávio. Não manda nada para ele. Isso vai em relatório separado, TLP:RED, direto para o conselho e o jurídico da MegaLar. E respira. Você acabou de achar o verdadeiro cliente do ataque.' },
-  { de: 'otavio', em: d(27, '03:00'), seFato: 'F61', texto: 'Vi que vocês andaram consultando certificados. Isso não está no escopo contratado. Peço que se atenham ao autor externo.' },
-  { de: 'bruna', em: d(27, '03:00'), seFato: 'F20', texto: 'álibi do Kraken_CE com 4,2 mil testemunhas. agora imagina se a gente tivesse entregado o menino pro Otávio.' },
-];
+  // condicionadas a fatos (conselho de método, nunca confirmação)
+  { de: 'vera', em: d(27, '03:00'), seFato: 'F06', texto: 'Base vazada liga e-mail a nick, mas não prova que é a mesma pessoa de hoje. Procura outro caminho independente antes de escrever nome.' },
+  { de: 'helio', em: d(27, '03:00'), seFato: 'F31', texto: 'SE FOR CITAR FUNCIONÁRIO DO CLIENTE, QUE SEJA COM FONTE, DATA E LINGUAGEM DE PROBABILIDADE. NOME SOLTO EM RELATÓRIO VIRA PROCESSO.' },
+            ];
 
 export const arquivos: Arquivo[] = [
   {
@@ -65,7 +60,7 @@ PERGUNTAS DE INTELIGÊNCIA (PIR)
 2. Como o grupo pretende entrar (vetor inicial)?
 3. Houve participação interna?
 4. Quais IoCs bloquear agora?
-5. Quem mais lucra com o ataque?
+5. Qual a motivação provável do ataque?
 
 ENTREGÁVEL
 Relatório de inteligência com BLUF, TLP, avaliação de confiança (Admiralty e linguagem estimativa), mapeamento ATT&CK, IoCs e recomendações. Prazo: antes de 30/11 03:00.`,

@@ -12,7 +12,10 @@ export interface PerguntaRel {
   id: string;
   pir: string;
   texto: string;
+  /** Opções fixas (ficam depois das geradas) */
   opcoes: OpcaoRel[];
+  /** Gera opções a partir do que o jogador conheceu: pessoas vistas ou usuários anotados */
+  origem?: 'pessoas' | 'usuarios';
   confianca: boolean;
 }
 

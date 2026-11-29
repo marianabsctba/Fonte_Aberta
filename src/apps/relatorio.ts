@@ -1,5 +1,5 @@
 // Relatório de inteligência: o entregável que decide o final.
-import { caso, definir, est } from '../motor/estado';
+import { caso, definir, detectarTipo, est } from '../motor/estado';
 import { CONFIANCAS, TLPS, type ConfigRelatorio, type RespostasRel } from '../motor/relatorio';
 import { h } from '../redes/comum';
 import { configRelatorio, encerrar } from '../os/fim';
@@ -37,8 +37,23 @@ export function criarRelatorio(): HTMLElement {
     return h('label', { class: 'rel-check' }, c, h('span', null, rotulo, detalhe ? h('small', null, ` (${detalhe})`) : null));
   };
 
+  // pessoas que o jogador conheceu (viu algum perfil delas ou o quadro revelou)
+  const e = est();
+  const fatosVistos = caso().fatos.filter((f) => e.fatos.includes(f.id));
+  const pessoasConhecidas = caso().pessoas
+    .filter((ps) => fatosVistos.some((f) => f.revelaPessoa === ps.id) || caso().perfis.some((pf) => pf.pessoa === ps.id && e.vistos.includes(pf.id)))
+    .sort((a, b) => a.nome.localeCompare(b.nome))
+    .map((ps) => [ps.id, ps.nome] as [string, string]);
+  // usuários anotados no caderno (valor = seletor do caso, ou o próprio texto)
+  const usuarios = e.anotacoes
+    .filter((a) => (a.tipo ?? detectarTipo(a.texto)) === 'usuário')
+    .map((a) => [a.seletor ?? `t:${a.texto}`, a.texto.replace(/^@/, '')] as [string, string])
+    .filter((x, i, l) => l.findIndex((y) => y[0] === x[0]) === i)
+    .sort((a, b) => a[1].localeCompare(b[1]));
+
   const perguntas = cfg.perguntas.map((p) => {
-    const ops = p.opcoes.filter((o) => conhecido(o.se) || r.respostas[p.id] === o.id).map((o) => [o.id, o.rotulo] as [string, string]);
+    const geradas = p.origem === 'pessoas' ? pessoasConhecidas : p.origem === 'usuarios' ? usuarios : [];
+    const ops = [...geradas, ...p.opcoes.filter((o) => conhecido(o.se) || r.respostas[p.id] === o.id).map((o) => [o.id, o.rotulo] as [string, string])];
     return h('div', { class: 'rel-perg' },
       h('div', { class: 'rel-perg-cab' }, h('span', { class: 'rel-pir' }, p.pir), h('b', null, p.texto)),
       h('div', { class: 'rel-perg-campos' },
@@ -46,8 +61,11 @@ export function criarRelatorio(): HTMLElement {
         p.confianca ? sel(r.confianca[p.id] ?? '', CONFIANCAS.map(([a, b]) => [a, b]), (v) => { r.confianca[p.id] = v; }, 'Confiança') : null));
   });
 
-  const sels = new Map(caso().seletores.map((s) => [s.id, s]));
-  const anotados = est().anotacoes.filter((a) => a.seletor).map((a) => sels.get(a.seletor!)!).filter(Boolean);
+  // candidatos a IoC: tudo que foi anotado com formato de indicador (pista ou não)
+  const TIPOS_IOC = ['IP', 'domínio', 'onion', 'carteira', 'hash', 'e-mail'];
+  const anotados = est().anotacoes
+    .map((a) => ({ id: a.seletor ?? `t:${a.texto}`, valor: a.texto, tipo: a.tipo ?? detectarTipo(a.texto) }))
+    .filter((a) => a.tipo && TIPOS_IOC.includes(a.tipo));
 
   const bluf = h('textarea', { class: 'rel-bluf', rows: 4, maxlength: 1200, placeholder: 'Três linhas: o que vai acontecer, quem está por trás, o que fazer agora.', oninput: (e: Event) => { r.bluf = (e.target as HTMLTextAreaElement).value; contador.textContent = `${r.bluf.length} caracteres`; salvar(); } }, r.bluf) as HTMLTextAreaElement;
   const contador = h('small', { class: 'rel-cont' }, `${r.bluf.length} caracteres`);
@@ -65,9 +83,9 @@ export function criarRelatorio(): HTMLElement {
       h('h1', null, cfg.titulo),
       h('div', { class: 'rel-linha' }, h('span', null, 'Classificação'), sel(r.tlp, TLPS.map((t) => [t, t]), (v) => { r.tlp = v; }))),
     h('section', null, h('h2', null, 'BLUF'), bluf, contador),
-    h('section', null, h('h2', null, 'Avaliação'), h('p', { class: 'rel-ajuda' }, 'As opções aparecem conforme você conhece as pessoas e os fatos. Não conhece? "Não foi possível determinar" é resposta legítima.'), ...perguntas),
+    h('section', null, h('h2', null, 'Avaliação'), h('p', { class: 'rel-ajuda' }, 'Pessoas aparecem conforme você as conhece; contas, conforme você anota usuários no caderno. Não sabe? "Não foi possível determinar" é resposta legítima.'), ...perguntas),
     cfg.usaIocs ? h('section', null, h('h2', null, 'Indicadores (IoCs)'),
-      anotados.length ? h('div', { class: 'rel-grade' }, ...anotados.map((s) => caixa(r.iocs, s.id, s.valor, s.tipo))) : h('p', { class: 'rel-ajuda' }, 'Nenhum seletor anotado. Anote no caderno para listar aqui.')) : null,
+      anotados.length ? h('div', { class: 'rel-grade' }, ...anotados.map((s) => caixa(r.iocs, s.id, s.valor, s.tipo))) : h('p', { class: 'rel-ajuda' }, 'Nada com cara de indicador no caderno ainda (IP, domínio, onion, carteira, hash, e-mail).')) : null,
     cfg.attack.length ? h('section', null, h('h2', null, 'MITRE ATT&CK'), h('div', { class: 'rel-grade' }, ...cfg.attack.map((a) => caixa(r.attack, a.id, a.rotulo)))) : null,
     h('section', null, h('h2', null, 'Recomendações'), h('div', { class: 'rel-lista' }, ...cfg.recomendacoes.map((a) => caixa(r.recomendacoes, a.id, a.rotulo, a.detalhe)))),
     h('footer', { class: 'rel-rodape' }, h('p', null, 'Assinatura: Analista de CTI, Lupa Ácida Inteligência. Revisão: Vera Kowalski.'), enviar),

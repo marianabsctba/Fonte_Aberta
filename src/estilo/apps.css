@@ -14,8 +14,8 @@
 .cad-tipo.t-livre { background: #cfc5ad; color: var(--tinta); }
 .cad-tipo.t-carteira { background: #b7791f; }
 .cad-tipo.t-onion { background: #6b3a86; }
-.cad-tipo.t-email, .cad-tipo.t-usuario { background: var(--caneta); }
-.cad-tipo.t-dominio, .cad-tipo.t-ip { background: var(--verde); }
+.cad-tipo.t-email, .cad-tipo.t-usuario, .cad-tipo.t-nome { background: var(--caneta); }
+.cad-tipo.t-dominio, .cad-tipo.t-ip, .cad-tipo.t-link { background: var(--verde); }
 .cad-tipo.t-hash { background: var(--carimbo); }
 .cad-ioc { font: 700 10px var(--mono); color: var(--carimbo); border: 1px solid var(--carimbo); padding: 1px 4px; border-radius: 2px; }
 .cad-x { margin-left: auto; border: 0; background: none; color: var(--cinza); font-size: 16px; }
