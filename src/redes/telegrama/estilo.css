@@ -1,0 +1,71 @@
+/* Telegrama: tudo escopado em .site-telegrama */
+.site-telegrama {
+  --tg-azul: #2f9fd8;
+  --tg-fundo: #d5e4c7;
+  --tg-texto: #1b1f23;
+  --tg-suave: #6d7f8f;
+  container-type: inline-size;
+  min-height: 100%;
+  background-color: var(--tg-fundo);
+  background-image:
+    radial-gradient(circle at 20px 20px, rgba(255,255,255,.35) 2px, transparent 3px),
+    radial-gradient(circle at 60px 50px, rgba(90,130,70,.18) 3px, transparent 4px);
+  background-size: 80px 80px;
+  color: var(--tg-texto);
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.site-telegrama a { color: inherit; text-decoration: none; }
+.site-telegrama .link, .site-telegrama .mencao, .site-telegrama .tag { color: #168acd; }
+.site-telegrama .link:hover { text-decoration: underline; }
+.site-telegrama .avatar { display: inline-flex; align-items: center; justify-content: center; color: #fff; font-weight: 600; overflow: hidden; position: relative; flex: none; }
+.site-telegrama .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.site-telegrama .tg-topo { position: sticky; top: 0; z-index: 2; background: #fff; display: flex; align-items: center; gap: 16px; padding: 10px 20px; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+.site-telegrama .tg-marca { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--tg-azul); }
+.site-telegrama .tg-marca svg { width: 28px; height: 28px; display: block; }
+.site-telegrama .tg-topo-canal { color: var(--tg-suave); border-left: 1px solid #dde3e8; padding-left: 16px; }
+
+.site-telegrama .tg-corpo { display: grid; grid-template-columns: 300px 1fr; gap: 24px; max-width: 1100px; margin: 0 auto; padding: 20px; box-sizing: border-box; align-items: start; }
+@container (max-width: 820px) {
+  .site-telegrama .tg-corpo { grid-template-columns: 1fr; }
+  .site-telegrama .tg-info { position: static; }
+}
+.site-telegrama .tg-info { position: sticky; top: 72px; background: #fff; border-radius: 12px; padding: 24px; text-align: center; box-shadow: 0 1px 2px rgba(0,0,0,.1); }
+.site-telegrama .tg-info-av { display: flex; justify-content: center; margin-bottom: 12px; }
+.site-telegrama .tg-info h1 { font-size: 22px; margin: 0; }
+.site-telegrama .tg-info-handle { color: var(--tg-azul); margin-bottom: 10px; }
+.site-telegrama .tg-info-num { color: var(--tg-suave); font-size: 14px; }
+.site-telegrama .tg-info-num b { color: var(--tg-texto); }
+.site-telegrama .tg-info-bio { text-align: left; font-size: 14px; margin: 14px 0; white-space: pre-line; }
+.site-telegrama .tg-info-aviso { display: block; color: var(--tg-suave); font-size: 12px; margin-top: 8px; }
+.site-telegrama .tg-botao { background: var(--tg-azul); color: #fff; border: 0; border-radius: 20px; padding: 9px 22px; font: inherit; font-weight: 600; cursor: pointer; }
+.site-telegrama .tg-botao.ativo { background: #e3eef6; color: var(--tg-azul); }
+
+.site-telegrama .tg-lista { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding-bottom: 24px; }
+.site-telegrama .tg-dia { text-align: center; margin: 10px 0 4px; }
+.site-telegrama .tg-dia span { background: rgba(70, 100, 60, .45); color: #fff; font-size: 13px; font-weight: 600; border-radius: 12px; padding: 3px 10px; }
+.site-telegrama .tg-post { display: flex; gap: 8px; align-items: flex-end; }
+.site-telegrama .tg-post-av { flex: none; }
+.site-telegrama .tg-bolha { background: #fff; border-radius: 14px 14px 14px 4px; padding: 8px 12px 6px; max-width: 560px; min-width: 0; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+.site-telegrama .tg-foco .tg-bolha { box-shadow: 0 0 0 3px rgba(47,159,216,.6); }
+.site-telegrama .tg-bolha-nome { color: var(--tg-azul); font-weight: 600; font-size: 14px; margin-bottom: 2px; }
+.site-telegrama .tg-enc { font-size: 13px; color: var(--tg-azul); margin-bottom: 4px; }
+.site-telegrama .tg-enc span { color: var(--tg-suave); }
+.site-telegrama .tg-texto { white-space: normal; word-wrap: break-word; }
+.site-telegrama .tg-citado { margin: 6px 0 0; border-left: 3px solid var(--tg-azul); padding: 2px 10px; background: #eef6fb; border-radius: 0 6px 6px 0; font-size: 14px; }
+.site-telegrama .tg-midia { margin: 4px -6px 6px; }
+.site-telegrama .tg-midia .midia { margin: 0; border-radius: 10px; overflow: hidden; }
+.site-telegrama .tg-rodape { display: flex; justify-content: flex-end; gap: 10px; font-size: 12px; color: var(--tg-suave); margin-top: 4px; }
+.site-telegrama .tg-hora:hover { text-decoration: underline; }
+
+.site-telegrama .tg-inicio, .site-telegrama .tg-erro { max-width: 520px; margin: 60px auto; background: #fff; border-radius: 12px; padding: 32px; text-align: center; box-sizing: border-box; }
+.site-telegrama .tg-erro-icone svg { width: 72px; height: 72px; }
+.site-telegrama .tg-busca { display: flex; gap: 8px; margin-top: 16px; }
+.site-telegrama .tg-busca input { flex: 1; border: 1px solid #d4dce3; border-radius: 20px; padding: 9px 14px; font: inherit; }
+.site-telegrama .tg-achados { margin-top: 16px; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.site-telegrama .tg-achado { display: flex; gap: 10px; align-items: center; padding: 8px; border-radius: 8px; }
+.site-telegrama .tg-achado:hover { background: #f0f4f7; }
+.site-telegrama .tg-achado small { display: block; color: var(--tg-suave); }
+.site-telegrama .tg-nada { color: var(--tg-suave); margin-top: 16px; }

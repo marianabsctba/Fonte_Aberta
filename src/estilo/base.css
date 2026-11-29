@@ -1,0 +1,82 @@
+/* Fonte Aberta: tokens e peças comuns (avatar, mídia, print, páginas vazias). */
+:root {
+  --tinta: #1d1a16;
+  --tinta-2: #3a342b;
+  --papel: #efe6d2;
+  --papel-2: #f7f1e3;
+  --kraft: #c8a46e;
+  --kraft-escuro: #9c7a48;
+  --cortica: #b8875a;
+  --marca: #f2dc4b;
+  --carimbo: #b3261e;
+  --caneta: #1f3a93;
+  --verde: #2f6b3a;
+  --cinza: #7b7365;
+  --sombra: 0 10px 30px rgba(20, 14, 6, 0.35), 0 2px 6px rgba(20, 14, 6, 0.25);
+  --sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --mao: 'Caveat', 'Segoe Print', cursive;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: var(--sans);
+  background: var(--tinta);
+  color: var(--tinta);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+#app { height: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; }
+input, select, textarea { font: inherit; }
+::selection { background: var(--marca); color: var(--tinta); }
+body.arrastando { user-select: none; cursor: grabbing; }
+
+/* avatar */
+.avatar {
+  position: relative; display: inline-grid; place-items: center; flex: none; overflow: hidden;
+  color: #fff; font-weight: 700; font-family: var(--sans); letter-spacing: 0.02em; line-height: 1; user-select: none;
+}
+.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* mídia */
+.midia { position: relative; margin: 0; overflow: hidden; border-radius: inherit; }
+.midia > img, .midia > .svg, .midia > .svg svg { display: block; width: 100%; height: auto; }
+.cena-generica { aspect-ratio: 4 / 3; display: grid; place-items: end start; padding: 14px; position: relative; overflow: hidden; }
+.cena-generica::before {
+  content: ''; position: absolute; inset: 0; opacity: 0.35; mix-blend-mode: overlay;
+  background-image: radial-gradient(circle at 30% 20%, rgba(255,255,255,.5), transparent 45%), repeating-linear-gradient(115deg, rgba(255,255,255,.06) 0 2px, transparent 2px 7px);
+}
+.cena-texto { position: relative; color: #fff; font-size: 13px; line-height: 1.4; text-shadow: 0 1px 3px rgba(0,0,0,.6); max-width: 92%; }
+.cena-rotulo { display: inline-block; font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: .12em; background: rgba(0,0,0,.45); padding: 2px 6px; border-radius: 3px; margin-right: 6px; }
+.midia-video .cena-generica { aspect-ratio: 9 / 16; max-height: 460px; }
+.midia-menu {
+  position: absolute; top: 8px; right: 8px; display: flex; gap: 4px; align-items: center; opacity: 0; transition: opacity .15s;
+  font-family: var(--mono); font-size: 11px;
+}
+.midia:hover .midia-menu, .midia:focus-within .midia-menu { opacity: 1; }
+.midia-menu button { background: rgba(20,16,10,.82); color: var(--marca); border: 1px solid rgba(242,220,75,.4); border-radius: 4px; padding: 3px 7px; font-size: 11px; font-family: var(--mono); }
+.midia-menu button:hover { background: var(--marca); color: var(--tinta); }
+.midia-nome { background: rgba(20,16,10,.7); color: #ddd; padding: 3px 6px; border-radius: 4px; max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* print de tela */
+.print { font-family: var(--mono); font-size: 12px; border-radius: 6px; overflow: hidden; background: #1e1e1e; color: #ddd; text-align: left; }
+.print-barra { display: flex; align-items: center; gap: 6px; padding: 6px 10px; background: #2d2d2d; font-size: 11px; color: #aaa; }
+.print-barra i { width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; }
+.print-barra i:nth-child(2) { background: #ffbd2e; }
+.print-barra i:nth-child(3) { background: #27c93f; }
+.print-barra span { margin-left: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.print-corpo { margin: 0; padding: 12px; white-space: pre-wrap; word-break: break-word; line-height: 1.5; }
+.print-terminal { background: #0c0c0c; color: #c7f3c7; }
+.print-terminal .print-barra { background: #1a1a1a; }
+.print-janela { background: #f3f3f3; color: #222; }
+.print-janela .print-barra { background: #dcdcdc; color: #555; }
+.print-chat { background: #e5ddd5; color: #111; }
+.print-chat .print-barra { background: #cfc6bd; color: #333; }
+.print-navegador { background: #fff; color: #222; }
+.print-navegador .print-barra { background: #e8eaed; color: #444; }
+
+.pagina-vazia { padding: 60px 24px; text-align: center; color: var(--cinza); font-size: 15px; line-height: 1.6; }
+.mencao, .tag, .link { cursor: pointer; }
+.svg { display: inline-block; line-height: 0; }

@@ -1,0 +1,237 @@
+/* ConectaIn: tudo escopado em .site-conectain */
+.site-conectain {
+  --ci-fundo: #f3f1ee;
+  --ci-cartao: #ffffff;
+  --ci-texto: #1f1a24;
+  --ci-suave: #6d6673;
+  --ci-linha: #e2dde6;
+  --ci-cor: #5b2a86;
+  --ci-cor2: #f2b134;
+  --ci-cor-claro: #efe6f7;
+  container-type: inline-size;
+  min-height: 100%;
+  background: var(--ci-fundo);
+  color: var(--ci-texto);
+  font: 14px/1.42 'IBM Plex Sans', 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+.site-conectain * { box-sizing: border-box; }
+.site-conectain a { color: inherit; text-decoration: none; }
+.site-conectain button { font: inherit; cursor: pointer; }
+.site-conectain button:disabled { cursor: not-allowed; }
+.site-conectain h1, .site-conectain h2, .site-conectain h3 { margin: 0 0 6px; }
+.site-conectain h2 { font-size: 20px; font-weight: 600; }
+.site-conectain h3 { font-size: 16px; font-weight: 600; }
+.site-conectain p { margin: 6px 0; }
+.site-conectain .svg { display: inline-flex; line-height: 0; vertical-align: middle; }
+.site-conectain .ci-esp { flex: 1; }
+.site-conectain .ci-suave { color: var(--ci-suave); }
+.site-conectain .ci-peq { font-size: 13px; }
+.site-conectain .ci-link { color: var(--ci-cor); font-weight: 600; }
+.site-conectain .ci-link:hover { text-decoration: underline; }
+
+/* peças comuns */
+.site-conectain .avatar {
+  display: inline-flex; align-items: center; justify-content: center; position: relative;
+  overflow: hidden; color: #fff; font-weight: 600; flex: none; user-select: none;
+}
+.site-conectain .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.site-conectain .midia { margin: 0; position: relative; background: #111; }
+.site-conectain .midia > img, .site-conectain .midia > .svg, .site-conectain .midia > .svg svg { display: block; width: 100%; height: auto; }
+.site-conectain .cena-generica { aspect-ratio: 16 / 9; display: flex; align-items: flex-end; padding: 22px; color: #f6f2f9; }
+.site-conectain .cena-texto { font-size: 15px; text-shadow: 0 1px 2px #0008; }
+.site-conectain .cena-rotulo { display: inline-block; margin-right: 6px; padding: 1px 7px; border-radius: 9px; background: #fff3; font-size: 11px; text-transform: uppercase; }
+.site-conectain .midia-menu { position: absolute; top: 8px; right: 8px; left: auto; bottom: auto; display: flex; gap: 4px; align-items: center; opacity: .3; transition: opacity .15s; }
+.site-conectain .midia:hover .midia-menu { opacity: 1; }
+.site-conectain .midia-menu button { border: 0; border-radius: 6px; padding: 3px 8px; background: #000b; color: #fff; font-size: 11px; font-weight: 600; }
+.site-conectain .midia-menu button:hover { background: var(--ci-cor); }
+.site-conectain .midia-nome { font: 10px 'IBM Plex Mono', monospace; color: #fff; background: #0008; padding: 2px 6px; border-radius: 4px; }
+.site-conectain .print { background: #1e1b24; color: #ddd6e6; }
+.site-conectain .print-barra { display: flex; gap: 5px; align-items: center; padding: 6px 10px; background: #2c2834; font-size: 11px; }
+.site-conectain .print-barra i { width: 9px; height: 9px; border-radius: 50%; background: #666; }
+.site-conectain .print-corpo { margin: 0; padding: 14px; font: 12px/1.5 'IBM Plex Mono', monospace; white-space: pre-wrap; }
+.site-conectain .mencao, .site-conectain .tag, .site-conectain .link { color: var(--ci-cor); font-weight: 600; }
+.site-conectain a.mencao:hover, .site-conectain a.tag:hover, .site-conectain a.link:hover { text-decoration: underline; }
+.site-conectain .pagina-vazia { text-align: center; padding: 80px 20px; color: var(--ci-suave); background: var(--ci-cartao); border-radius: 10px; max-width: 700px; margin: 0 auto; }
+.site-conectain .pagina-vazia strong { color: var(--ci-texto); font-size: 20px; }
+.site-conectain .ci-logo-gen { display: inline-flex; align-items: center; justify-content: center; border-radius: 4px; font-weight: 700; flex: none; }
+
+/* topo */
+.site-conectain .ci-topo { position: sticky; top: 0; z-index: 4; background: var(--ci-cartao); border-bottom: 1px solid var(--ci-linha); }
+.site-conectain .ci-topo-int { max-width: 1128px; margin: 0 auto; height: 54px; display: flex; align-items: center; gap: 10px; padding: 0 16px; }
+.site-conectain .ci-logo { line-height: 0; }
+.site-conectain .ci-logo svg { width: 36px; height: 36px; }
+.site-conectain .ci-busca { display: flex; gap: 8px; align-items: center; background: #ece8f1; border-radius: 6px; padding: 7px 10px; width: 280px; color: var(--ci-suave); }
+.site-conectain .ci-busca input { border: 0; outline: 0; background: none; font: inherit; width: 100%; color: var(--ci-texto); }
+.site-conectain .ci-nav { display: flex; height: 100%; }
+.site-conectain .ci-nav-item {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 76px; padding: 0 6px;
+  color: var(--ci-suave); font-size: 12px; border-bottom: 2px solid transparent;
+}
+.site-conectain .ci-nav-item:hover { color: var(--ci-texto); }
+.site-conectain .ci-nav-item.ativo { color: var(--ci-texto); border-bottom-color: var(--ci-texto); }
+.site-conectain .ci-nav-item.conta { border-left: 1px solid var(--ci-linha); margin-left: 6px; }
+.site-conectain .ci-nav-item.conta.pessoal span:last-child { color: #a06a00; font-weight: 600; }
+.site-conectain .ci-nav-item.conta.fantoche span:last-child { color: #1d7a45; font-weight: 600; }
+
+/* estrutura */
+.site-conectain .ci-corpo { max-width: 1128px; margin: 0 auto; padding: 22px 16px 60px; }
+.site-conectain .ci-tres { display: grid; grid-template-columns: 225px minmax(0, 1fr) 300px; gap: 22px; }
+.site-conectain .ci-duas { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 22px; }
+.site-conectain .ci-unico { max-width: 760px; margin: 0 auto; }
+.site-conectain .ci-esq, .site-conectain .ci-dir, .site-conectain .ci-lateral { align-self: start; }
+.site-conectain .ci-cartao { background: var(--ci-cartao); border-radius: 10px; border: 1px solid var(--ci-linha); margin-bottom: 10px; }
+.site-conectain .ci-sec { padding: 20px 24px; }
+.site-conectain .ci-lat { padding: 14px 16px; }
+.site-conectain .ci-sec-titulo { margin: 18px 4px 10px; font-size: 16px; }
+.site-conectain .ci-fim { padding: 18px; text-align: center; color: var(--ci-suave); }
+.site-conectain .ci-alerta { background: #fff6df; border: 1px solid #f0d58a; color: #6b4b00; padding: 10px 14px; border-radius: 10px; margin-bottom: 10px; font-size: 13.5px; }
+.site-conectain .ci-dica { margin-top: 14px; padding: 12px 14px; border-radius: 8px; background: var(--ci-cor-claro); font-size: 13.5px; }
+
+/* cartão do eu */
+.site-conectain .ci-eu { display: flex; flex-direction: column; align-items: center; text-align: center; overflow: hidden; padding-bottom: 10px; }
+.site-conectain .ci-eu-capa { height: 56px; width: 100%; background: linear-gradient(120deg, #3d0c45, #a4508b); margin-bottom: -32px; }
+.site-conectain .ci-eu .avatar { box-shadow: 0 0 0 3px var(--ci-cartao); margin-bottom: 8px; }
+.site-conectain .ci-eu small { color: var(--ci-suave); padding: 2px 12px 10px; font-size: 12px; }
+.site-conectain .ci-eu-linha { display: flex; justify-content: space-between; width: 100%; padding: 6px 12px; font-size: 12px; color: var(--ci-suave); border-top: 1px solid var(--ci-linha); }
+.site-conectain .ci-eu-linha b { color: var(--ci-cor); }
+.site-conectain .ci-eu-premium { font-size: 12px; padding: 8px 12px; border-top: 1px solid var(--ci-linha); color: var(--ci-suave); }
+.site-conectain .ci-criar { display: flex; gap: 10px; align-items: center; padding: 12px 16px; }
+.site-conectain .ci-criar input { flex: 1; border: 1px solid #b8b0bf; border-radius: 30px; padding: 12px 16px; font: inherit; background: none; }
+
+/* post */
+.site-conectain .ci-post { padding: 12px 0 4px; }
+.site-conectain .ci-post-topo { display: flex; gap: 8px; align-items: flex-start; padding: 0 16px 8px; }
+.site-conectain .ci-post-quem { display: flex; flex-direction: column; min-width: 0; }
+.site-conectain .ci-post-quem small { color: var(--ci-suave); font-size: 12px; line-height: 1.3; }
+.site-conectain .ci-meta { display: flex; gap: 2px; align-items: center; }
+.site-conectain .ci-meta a:hover { text-decoration: underline; }
+.site-conectain .ci-nome { font-weight: 600; display: inline-flex; gap: 4px; align-items: center; }
+.site-conectain .ci-nome:hover { color: var(--ci-cor); text-decoration: underline; }
+.site-conectain .ci-nome-leve:hover { text-decoration: underline; }
+.site-conectain .ci-seguir-txt { border: 0; background: none; color: var(--ci-cor); font-weight: 600; padding: 4px 8px; border-radius: 4px; }
+.site-conectain .ci-seguir-txt:hover { background: var(--ci-cor-claro); }
+.site-conectain .ci-seguir-txt.ativo { color: var(--ci-suave); }
+.site-conectain .ci-artigo { padding: 0 16px; font-size: 17px; }
+.site-conectain .ci-texto { padding: 0 16px 10px; word-wrap: break-word; }
+.site-conectain .ci-ver-mais { border: 0; background: none; color: var(--ci-suave); padding: 0; }
+.site-conectain .ci-ver-mais:hover { color: var(--ci-cor); text-decoration: underline; }
+.site-conectain .ci-midias { margin-bottom: 6px; }
+.site-conectain .ci-contagens { display: flex; gap: 10px; align-items: center; padding: 6px 16px; font-size: 12px; }
+.site-conectain .ci-contagens a:hover { color: var(--ci-cor); text-decoration: underline; }
+.site-conectain .ci-reac-resumo { display: flex; gap: 6px; align-items: center; color: var(--ci-suave); }
+.site-conectain .ci-reac-icones { display: inline-flex; }
+.site-conectain .ci-reac-icones i {
+  font-style: normal; width: 18px; height: 18px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 10px; box-shadow: 0 0 0 1.5px var(--ci-cartao); margin-left: -4px;
+}
+.site-conectain .ci-reac-icones i:first-child { margin-left: 0; }
+.site-conectain .ci-acoes { display: flex; margin: 0 12px; border-top: 1px solid var(--ci-linha); padding: 2px 0; }
+.site-conectain .ci-acao { flex: 1; border: 0; background: none; padding: 10px 4px; border-radius: 4px; color: var(--ci-suave); font-weight: 600; }
+.site-conectain .ci-acao:hover:not(:disabled) { background: #f1edf4; }
+.site-conectain .ci-acao:disabled { opacity: .75; }
+.site-conectain .ci-ac { display: inline-flex; gap: 6px; align-items: center; justify-content: center; }
+.site-conectain .ci-ac.on { color: var(--ci-cor); }
+.site-conectain .ci-coments { padding: 6px 16px 8px; }
+.site-conectain .ci-coment { display: flex; gap: 8px; margin: 8px 0; }
+.site-conectain .ci-coment-col { flex: 1; min-width: 0; }
+.site-conectain .ci-coment-caixa { background: #f2eff5; border-radius: 0 8px 8px 8px; padding: 8px 12px; }
+.site-conectain .ci-coment-topo { display: flex; gap: 8px; align-items: flex-start; }
+.site-conectain .ci-coment-quem { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.site-conectain .ci-coment-quem small { color: var(--ci-suave); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.site-conectain .ci-autor { align-self: flex-start; background: #57505e; color: #fff; font-size: 10px; padding: 0 5px; border-radius: 3px; margin: 2px 0; }
+.site-conectain .ci-coment-txt { margin-top: 6px; word-wrap: break-word; }
+.site-conectain .ci-coment-acoes { display: flex; gap: 8px; align-items: center; padding: 4px 8px; font-size: 12px; }
+.site-conectain .ci-sep { color: var(--ci-linha); }
+.site-conectain .ci-txt-btn { border: 0; background: none; padding: 0; font-size: 12px; font-weight: 600; color: var(--ci-suave); }
+.site-conectain .ci-txt-btn:hover:not(:disabled) { color: var(--ci-cor); }
+.site-conectain .ci-txt-btn.ativo { color: var(--ci-cor); }
+.site-conectain .ci-respostas { margin-top: 2px; }
+.site-conectain .ci-ver-coments { display: inline-block; color: var(--ci-suave); font-weight: 600; font-size: 13px; padding: 4px 0; }
+.site-conectain .ci-ver-coments:hover { color: var(--ci-cor); }
+
+/* perfil */
+.site-conectain .ci-perfil-topo { overflow: hidden; padding-bottom: 16px; }
+.site-conectain .ci-capa { height: 200px; }
+.site-conectain .ci-perfil-foto { margin: -110px 0 0 24px; }
+.site-conectain .ci-perfil-foto .avatar { box-shadow: 0 0 0 4px var(--ci-cartao); }
+.site-conectain .ci-perfil-info { display: flex; gap: 20px; padding: 10px 24px 0; }
+.site-conectain .ci-perfil-col { flex: 1; min-width: 0; }
+.site-conectain .ci-perfil-col h1 { font-size: 24px; font-weight: 600; display: flex; gap: 6px; align-items: center; }
+.site-conectain .ci-headline { font-size: 15px; margin-bottom: 4px; }
+.site-conectain .ci-conexoes { color: var(--ci-cor); font-weight: 600; font-size: 13px; margin-top: 6px; }
+.site-conectain .ci-perfil-empresa { width: 230px; flex: none; display: flex; flex-direction: column; gap: 8px; padding-top: 4px; }
+.site-conectain .ci-emp-mini { display: flex; gap: 8px; align-items: center; font-weight: 600; font-size: 13px; }
+.site-conectain a.ci-emp-mini:hover { color: var(--ci-cor); text-decoration: underline; }
+.site-conectain .ci-perfil-botoes { display: flex; gap: 8px; padding: 14px 24px 0; flex-wrap: wrap; }
+.site-conectain .ci-btn {
+  border: 1px solid var(--ci-cor); background: var(--ci-cartao); color: var(--ci-cor); padding: 6px 16px; border-radius: 20px; font-weight: 600;
+  display: inline-flex; align-items: center;
+}
+.site-conectain .ci-btn:hover:not(:disabled) { background: var(--ci-cor-claro); }
+.site-conectain .ci-btn:disabled { opacity: .55; }
+.site-conectain .ci-btn-cor { background: var(--ci-cor); color: #fff; }
+.site-conectain .ci-btn-cor:hover:not(:disabled) { background: #46206a; }
+.site-conectain .ci-btn-cor.ativo { background: var(--ci-cartao); color: var(--ci-suave); border-color: var(--ci-suave); }
+.site-conectain .ci-btn-peq { padding: 3px 12px; font-size: 12px; margin-top: 6px; }
+.site-conectain .ci-sobre { white-space: normal; }
+.site-conectain .ci-pilulas { display: flex; gap: 8px; margin: 12px 0; }
+.site-conectain .ci-pilulas button { border: 1px solid #8f8797; background: none; border-radius: 16px; padding: 4px 14px; font-weight: 600; color: var(--ci-suave); }
+.site-conectain .ci-pilulas button.on { background: #1d6b4e; border-color: #1d6b4e; color: #fff; }
+.site-conectain .ci-ativ-lista { display: flex; flex-direction: column; }
+.site-conectain .ci-ativ { display: flex; flex-direction: column; gap: 3px; padding: 12px 0; border-top: 1px solid var(--ci-linha); }
+.site-conectain .ci-ativ:hover .ci-ativ-txt { color: var(--ci-cor); }
+.site-conectain .ci-ativ-txt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; white-space: pre-line; }
+.site-conectain .ci-item { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--ci-linha); }
+.site-conectain .ci-item:first-of-type { border-top: 0; }
+.site-conectain .ci-item-txt { flex: 1; min-width: 0; }
+.site-conectain .ci-item-txt p { white-space: normal; }
+.site-conectain .ci-comp { padding: 12px 0; border-top: 1px solid var(--ci-linha); }
+.site-conectain .ci-comp:first-of-type { border-top: 0; }
+.site-conectain .ci-lat-pessoa { display: flex; gap: 10px; padding: 8px 0; border-top: 1px solid var(--ci-linha); }
+.site-conectain .ci-lat-pessoa:first-of-type { border-top: 0; }
+.site-conectain .ci-lat-pessoa small { display: block; color: var(--ci-suave); font-size: 12px; line-height: 1.3; }
+.site-conectain .ci-quemviu-n { display: block; padding: 6px 0; }
+.site-conectain .ci-quemviu-n b { font-size: 22px; color: var(--ci-cor); margin-right: 4px; }
+.site-conectain .ci-noticias { list-style: disc; padding-left: 18px; margin: 8px 0 0; }
+.site-conectain .ci-noticias li { margin-bottom: 10px; }
+.site-conectain .ci-noticias small { display: block; color: var(--ci-suave); font-size: 12px; }
+
+/* empresa */
+.site-conectain .ci-emp-logo { margin: -56px 0 0 24px; }
+.site-conectain .ci-emp-logo .avatar, .site-conectain .ci-emp-logo .ci-logo-gen { box-shadow: 0 0 0 4px var(--ci-cartao); border-radius: 8px !important; }
+.site-conectain .ci-emp-info { padding: 12px 24px 0; }
+.site-conectain .ci-pilha { display: flex; align-items: center; margin-top: 8px; }
+.site-conectain .ci-pilha .avatar { box-shadow: 0 0 0 2px var(--ci-cartao); margin-left: -6px; }
+.site-conectain .ci-pilha .avatar:first-child { margin-left: 0; }
+.site-conectain .ci-emp-abas { display: flex; gap: 4px; padding: 14px 16px 0; margin-top: 14px; border-top: 1px solid var(--ci-linha); overflow-x: auto; }
+.site-conectain .ci-emp-abas button { border: 0; border-bottom: 2px solid transparent; background: none; padding: 8px 12px; font-weight: 600; color: var(--ci-suave); white-space: nowrap; }
+.site-conectain .ci-emp-abas button.ativo { color: #1d6b4e; border-bottom-color: #1d6b4e; }
+.site-conectain .ci-ficha { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 14px 0 0; }
+.site-conectain .ci-ficha dt { font-weight: 600; }
+.site-conectain .ci-ficha dd { margin: 0; color: var(--ci-suave); }
+.site-conectain .ci-vaga { display: flex; gap: 12px; padding: 14px 0; border-top: 1px solid var(--ci-linha); }
+.site-conectain .ci-vaga:first-of-type { border-top: 0; }
+.site-conectain .ci-vaga.fechada { opacity: .7; }
+.site-conectain .ci-vaga-titulo { color: var(--ci-cor); font-size: 15px; }
+.site-conectain .ci-selo-aberta { color: #1d6b4e; font-weight: 600; }
+.site-conectain .ci-selo-fechada { color: #a03a3a; font-weight: 600; }
+.site-conectain .ci-gente { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 10px; }
+.site-conectain .ci-gente-item { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 14px 8px; border: 1px solid var(--ci-linha); border-radius: 10px; }
+.site-conectain .ci-gente-item small { color: var(--ci-suave); font-size: 12px; }
+
+/* responsivo ao contêiner */
+@container (max-width: 1080px) {
+  .site-conectain .ci-tres { grid-template-columns: 210px minmax(0, 1fr); }
+  .site-conectain .ci-dir { display: none; }
+  .site-conectain .ci-duas { grid-template-columns: minmax(0, 1fr) 250px; }
+}
+@container (max-width: 860px) {
+  .site-conectain .ci-tres, .site-conectain .ci-duas { grid-template-columns: minmax(0, 1fr); }
+  .site-conectain .ci-esq, .site-conectain .ci-lateral { display: none; }
+  .site-conectain .ci-busca { width: 180px; }
+  .site-conectain .ci-nav-item { min-width: 56px; }
+  .site-conectain .ci-nav-item > span:last-child { display: none; }
+  .site-conectain .ci-perfil-info { flex-direction: column; }
+  .site-conectain .ci-perfil-empresa { width: auto; }
+  .site-conectain .ci-gente { grid-template-columns: repeat(2, 1fr); }
+}
