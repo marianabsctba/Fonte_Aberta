@@ -488,8 +488,8 @@ ${ONION_BALCAO}
 
 Só escrow ou pagamento direto para quem já comprou comigo. Não vendo pra dois.`),
   po('po_balcao_loja_2', 'po_tatu', '2026-11-12T16:20:00', '8861', 'varejo grande quanto? tô montando caixa', { respondeA: 'po_balcao_loja' }),
-  po('po_balcao_loja_3', 'po_kraken', '2026-11-13T00:48:00', '8861', 'tenho interesse no varejo. jabber na minha assinatura, chama lá', { respondeA: 'po_balcao_loja' }),
-  po('po_balcao_loja_4', 'po_balcao', '2026-11-16T19:30:00', '8861', 'Varejo fechado. Obrigado aos clientes 🌊 Saúde e logística continuam na loja.', { respondeA: 'po_balcao_loja' }),
+  po('po_balcao_loja_3', 'po_sucuri', '2026-11-13T00:48:00', '8861', 'saúde eu passo, dá polícia demais. o resto tá caro pra segunda-feira de ninguém', { respondeA: 'po_balcao_loja' }),
+  po('po_balcao_loja_4', 'po_balcao', '2026-11-16T19:30:00', '8861', 'Varejo fechado. Obrigado aos clientes. Saúde e logística continuam na loja.', { respondeA: 'po_balcao_loja' }),
 
   // ---------- 8869: Siri ----------
   poAbre('po_siri_stress', 'po_siri', '2026-11-19T17:00:00', '8869', 'servicos', '"stress test" semanal, planos novos pra Black Friday',
@@ -535,12 +535,12 @@ maré baixa, peixe na rede 🌊`),
 
 tem analista lendo isso agora, eu sei. oi analista 👋 bebe uma água, vai ser um fim de semana longo
 
-o povo do Piu tá caçando o streamer kkkkj pq msm ninguém pergunta se ele sabe abrir um terminal? deixa, tá bom assim
+o povo do Piu já achou o culpado kkkkj bom trabalho, continuem
 
 MegaLar, o chat tá aberto. o Ostra é educado, eu não
 
 maré baixa, peixe na rede 🌊`, { respondeA: 'po_anuncio' }),
-  po('po_anuncio_10', 'po_jangadeiro', '2026-11-28T03:40:00', '8877', '"tá bom assim". quem planta bandeira não fica feliz com a colheita à toa não, viu.', { respondeA: 'po_anuncio' }),
+  po('po_anuncio_10', 'po_jangadeiro', '2026-11-28T03:40:00', '8877', 'update de madrugada com contagem regressiva. esse aí não dorme não, é?', { respondeA: 'po_anuncio' }),
   po('po_anuncio_11', 'po_ostra', '2026-11-29T12:00:00', '8877', 'Reminder: discount is still possible. We are flexible like the yoga. Chat is open 24 hours, we have shifts.', { respondeA: 'po_anuncio' }),
 ];
 
@@ -561,7 +561,7 @@ const printPainel: Midia = {
   printEstilo: 'navegador',
   printTexto: `FortiGuarda SSL-VPN  ::  Painel de administração
 https://vpn-o**.mega***.exemplo/admin/sessions
-Firmware 6.0.4 build 0231 (2019)   Suporte do fabricante: ENCERRADO
+Firmware 5.6.3 build 1547 (2019)   Suporte do fabricante: ENCERRADO
 
 SESSÕES ATIVAS (3)
 USUÁRIO           ORIGEM             DURAÇÃO    MFA     GRUPO
@@ -595,12 +595,12 @@ Preço: 2,5 BTC, firme. Não vendo pra dois.
 Pagamento direto (só para quem já comprou comigo): bc1q787v0l69ds2x2hq3wq2nszlelrgpcgyda6gyaj
 Novos clientes: escrow do mercado.
 
-Print do painel abaixo como prova de vida. Nome borrado, não sou amador.`,
+Prova de vida no print abaixo.`,
     { preco: '2,5 BTC', escrow: 'Opcional', categoria: 'VPN', pais: 'BR', setor: 'Varejo', status: 'ativo', vendidoEm: '2026-11-16T19:10:00-03:00', visualizacoes: 1288 },
     [printPainel]),
   meFb('me_balcao_varejo_fb1', 'me_tatu', '2026-11-12T18:03:00', 'me_balcao_varejo', 'aceita 1,5? kkk', 1),
   meFb('me_balcao_varejo_fb2', 'me_balcao', '2026-11-12T18:20:00', 'me_balcao_varejo', 'Não. Leia "firme".', 5),
-  meFb('me_balcao_varejo_fb3', 'me_k_n', '2026-11-17T01:12:00', 'me_balcao_varejo', 'entregue no prazo, credencial válida, vendedor sério. recomendo 🌊', 5),
+  meFb('me_balcao_varejo_fb3', 'me_k_n', '2026-11-17T01:12:00', 'me_balcao_varejo', 'entregue no prazo, credencial válida, vendedor sério. recomendo', 5),
 
   me('me_balcao_clinica', 'me_balcao', '2026-11-10T10:00:00',
     '[ACESSO] Rede de clínicas SP, RDP exposto, admin local',
@@ -804,7 +804,7 @@ PE timestamp 2026-07-28 02:14 UTC (pode ser forjado, não confie)
 - Bloquear e caçar conexões para 203.0.113.66
 - Tarefa agendada com nome de atualizador rodando de C:\\ProgramData
 - DLL não assinada carregada por binário assinado fora do diretório dele
-- VPN legada sem MFA: desliguem. Sério. Hoje.
+- Acesso remoto (VPN) sem MFA: revisem.
 
 rule MareBaixa_Loader_Anzol {
   meta:
@@ -817,9 +817,6 @@ rule MareBaixa_Loader_Anzol {
   condition:
     uint16(0) == 0x5A4D and 2 of them
 }
-
-Curiosidade: o mutex decifrado é "peixe_na_rede". Quem assina malware
-com bordão quer ser encontrado, só não sabe ainda.
 
 r.k.`;
 

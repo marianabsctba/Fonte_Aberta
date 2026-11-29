@@ -253,7 +253,7 @@ function paginaInicio(ctx: ContextoPagina): HTMLElement {
     { class: 'tt-feed' },
     lista.length
       ? lista.map((p) => videoFeed(ctx, p))
-      : h('div', { class: 'tt-vazio' }, h('strong', null, aba === 'seguindo' ? 'Ninguém seguido ainda' : 'Sem vídeos por enquanto'), h('p', null, aba === 'seguindo' ? 'Siga contas para ver vídeos delas aqui. Só não siga suspeito com a conta pessoal.' : 'O algoritmo está pensando no que te viciar.')),
+      : h('div', { class: 'tt-vazio' }, h('strong', null, aba === 'seguindo' ? 'Ninguém seguido ainda' : 'Sem vídeos por enquanto'), h('p', null, aba === 'seguindo' ? 'Siga contas para ver vídeos delas aqui. Lembrando que seguir com a conta pessoal deixa rastro.' : 'O algoritmo está pensando no que te viciar.')),
   );
 }
 

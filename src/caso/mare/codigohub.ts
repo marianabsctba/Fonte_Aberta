@@ -6,8 +6,8 @@ const t = (s: string) => `${s.replace(' ', 'T')}:00-03:00`;
 
 const README_ARRASTO = `# rede-de-arrasto 🐙
 
-Scraper **acadêmico** em Python para coletar dados públicos de sites em lote.
-Uso estritamente educacional. Confia.
+Scraper acadêmico em Python para coletar dados públicos de sites em lote.
+Uso educacional.
 
 > maré baixa, peixe na rede
 
@@ -43,7 +43,7 @@ from rede import Rede
 from config import carregar
 
 def main():
-    ap = argparse.ArgumentParser(description="maré baixa, peixe na rede")
+    ap = argparse.ArgumentParser(description="coleta em lote de páginas públicas")
     ap.add_argument("--lista", required=True)
     ap.add_argument("--threads", type=int, default=8)
     args = ap.parse_args()
@@ -76,7 +76,7 @@ export const perfis: Perfil[] = [
       noturno: true,
       repos: [
         {
-          id: 'gh_repo_rede_de_arrasto', nome: 'rede-de-arrasto', descricao: 'Scraper acadêmico em Python. maré baixa, peixe na rede.', linguagem: 'Python', estrelas: 7, forks: 2, fixado: true, atualizado: t('2026-11-09 01:18'), topicos: ['scraping', 'python', 'automacao'],
+          id: 'gh_repo_rede_de_arrasto', nome: 'rede-de-arrasto', descricao: 'Scraper acadêmico em Python para coleta de dados públicos.', linguagem: 'Python', estrelas: 7, forks: 2, fixado: true, atualizado: t('2026-11-09 01:18'), topicos: ['scraping', 'python', 'automacao'],
           readme: README_ARRASTO,
           arquivos: [
             { nome: 'arrasto.py', commit: 'fix: timeout do arrasto', quando: t('2026-11-09 01:18'), conteudo: ARRASTO_PY },

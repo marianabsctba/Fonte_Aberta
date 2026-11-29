@@ -336,7 +336,7 @@ function fCerts(q: string): Saida {
       h(
         'p',
         { class: 'fa-obs' },
-        'Dica de ofício: todo certificado público vai para um registro de transparência, inclusive os de hosts que a empresa jura ter desligado. E quando vários nomes dividem o mesmo certificado, alguém controla todos eles.',
+        'Registros de transparência guardam todo certificado público emitido, inclusive os antigos. CN e SANs listam os nomes cobertos por cada um.',
       ),
     ),
   };
@@ -381,7 +381,7 @@ function fDns(q: string): Saida {
       null,
       h('p', { class: 'fa-resumo' }, ip ? `DNS passivo reverso · nomes que já apontaram para ${n}` : `DNS passivo · ${n} · ${lista.length} registros`),
       tabela(['nome', 'tipo', 'valor', 'primeiro visto', 'último visto'], linhas),
-      h('p', { class: 'fa-obs' }, '"Último visto" recente quer dizer que alguém continua resolvendo esse nome. Host desligado não recebe visita.'),
+      h('p', { class: 'fa-obs' }, '"Último visto" é a última vez que um sensor observou alguém resolvendo esse nome.'),
     ),
   };
 }
@@ -618,7 +618,7 @@ function fExif(q: string): Saida {
       'div',
       { class: 'fa-exif-caixa' },
       corpo,
-      gps ? mapinha(gps.lat, gps.lon) : h('p', { class: 'fa-obs' }, 'Sem coordenadas GPS. Outros campos (software, autor, máquina, datas) também identificam gente.'),
+      gps ? mapinha(gps.lat, gps.lon) : h('p', { class: 'fa-obs' }, 'Sem coordenadas GPS nesta imagem.'),
     ),
   };
 }
@@ -643,7 +643,7 @@ function fReversa(q: string): Saida {
         'div',
         { class: 'fa-reversa' },
         mini,
-        semResultado('Nenhuma ocorrência visualmente parecida.', 'Ou a imagem é original, ou a internet ainda não chegou lá. Imagem inédita é boa notícia: quem postou provavelmente é quem fotografou.'),
+        semResultado('Nenhuma ocorrência visualmente parecida.', 'Ou a imagem é original, ou a internet ainda não chegou lá.'),
       ),
     };
   }
@@ -1067,14 +1067,14 @@ interface DefAba {
 }
 
 const ABAS: DefAba[] = [
-  { id: 'buscador', rotulo: 'Busca', nome: 'Farejador', dica: 'Abre o Farejador no navegador. Aceita "frase exata", site:dominio e -palavra.', ph: 'mare baixa ransomware' },
-  { id: 'whois', rotulo: 'WHOIS', nome: 'WHOIS / RDAP', dica: 'Dados de registro de domínio ou bloco de IP. Saída crua, do jeito que o terminal entrega.', ph: 'megalar.exemplo ou 198.51.100.23' },
+  { id: 'buscador', rotulo: 'Busca', nome: 'Farejador', dica: 'Abre o Farejador no navegador. Aceita "frase exata", site:dominio e -palavra.', ph: 'o que você quer farejar' },
+  { id: 'whois', rotulo: 'WHOIS', nome: 'WHOIS / RDAP', dica: 'Dados de registro de domínio ou bloco de IP. Saída crua, do jeito que o terminal entrega.', ph: 'dominio.exemplo ou 192.0.2.1' },
   { id: 'certs', rotulo: 'Certs', nome: 'Certidão', dica: 'Registros públicos de transparência de certificados TLS. Busca o domínio e todos os subdomínios.', ph: 'megalar.exemplo' },
-  { id: 'dns', rotulo: 'DNS', nome: 'DNS passivo', dica: 'Histórico de resoluções observadas. Com IP, faz a busca reversa (quem apontou para ele).', ph: 'vpn-old.megalar.exemplo' },
+  { id: 'dns', rotulo: 'DNS', nome: 'DNS passivo', dica: 'Histórico de resoluções observadas. Com IP, faz a busca reversa (quem apontou para ele).', ph: 'www.dominio.exemplo ou IP' },
   { id: 'wayback', rotulo: 'Arquivo', nome: 'Arquivo do Tempo', dica: 'Capturas históricas de páginas. O que foi apagado às vezes mora aqui.', ph: 'piu.exemplo/usuario' },
-  { id: 'exif', rotulo: 'EXIF', nome: 'Leitor de Metadados', dica: 'Use o botão EXIF de uma imagem, ou cole o id da mídia.', ph: 'IMG_20261030_224512.jpg' },
+  { id: 'exif', rotulo: 'EXIF', nome: 'Leitor de Metadados', dica: 'Use o botão EXIF de uma imagem, ou cole o id da mídia.', ph: 'id da mídia (ex.: IMG_20260101_120000.jpg)' },
   { id: 'reversa', rotulo: 'Reversa', nome: 'Busca reversa de imagem', dica: 'Onde mais essa imagem (ou uma parecida) apareceu. Use o botão Reversa na imagem.', ph: 'id da mídia' },
-  { id: 'usuarios', rotulo: 'Usuários', nome: 'Enumerador de usuário', dica: 'Checa o mesmo nome de usuário em dezenas de sites. Achar não é provar.', ph: 'tblemes' },
+  { id: 'usuarios', rotulo: 'Usuários', nome: 'Enumerador de usuário', dica: 'Checa o mesmo nome de usuário em dezenas de sites. Achar não é provar.', ph: 'nome_de_usuario' },
   { id: 'vazamentos', rotulo: 'Vazamentos', nome: 'Agregador de vazamentos', dica: 'Por e-mail ou usuário. Só com finalidade e minimização.', ph: 'e-mail ou usuário' },
   { id: 'blockchain', rotulo: 'Blockchain', nome: 'Explorador de blockchain', dica: 'Saldo, histórico e contrapartes. Clique num endereço para seguir o dinheiro.', ph: 'bc1q...' },
   { id: 'hash', rotulo: 'Hash', nome: 'Faro de Hash', dica: 'Reputação de arquivo por hash, em dezenas de motores antivírus. Consultar hash não envia a amostra.', ph: 'SHA-256' },

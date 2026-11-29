@@ -304,7 +304,7 @@ export const posts: Post[] = [
     midia: [
       foto(
         'story_20261127_042011.jpg',
-        'Foto torta de um monitor no escuro. Um terminal ocupa a tela, linhas verdes rolando, desfocadas demais para ler. Na barra de tarefas, o relógio marca 04:19. No canto, a mesma caneca "Café > Sono".',
+        'Foto torta de um monitor no escuro. Um terminal ocupa a tela, linhas verdes rolando, desfocadas demais para ler. Na barra de tarefas, o relógio marca 04:19. No canto, uma caneca "Café > Sono".',
         {
           Make: 'Google',
           Model: 'Pixel 7',
@@ -374,7 +374,7 @@ export const posts: Post[] = [
     apagadoEm: '2026-11-29T23:10:00-03:00',
     texto: 'o boy não sai do PC há 3 dias. se alguém souber o atalho pra desligar um dev, me chama 🙄💻',
     extra: { story: true },
-    midia: [foto('story_20261128_230655.jpg', 'Corredor escuro, porta entreaberta com luz azul de monitor vazando. Um adesivo de polvo na porta.')],
+    midia: [foto('story_20261128_230655.jpg', 'Corredor escuro, porta entreaberta com luz azul de monitor vazando.')],
   },
 
   // ---------- Luana ----------
@@ -429,7 +429,7 @@ export const posts: Post[] = [
     rede: R,
     autor: 'fg_wel_saraiva',
     data: '2026-11-18T10:24:00-03:00',
-    texto: 'Deus é fiel e o pix caiu 🙏🏍️\nDepois de 6 anos segurando a casa dos outros, a gente se dá um presente.',
+    texto: 'Deus é fiel e o pix caiu 🙏🏍️',
     local: 'Moto Center Osasco',
     curtidas: 129,
     midia: [
@@ -453,7 +453,7 @@ export const posts: Post[] = [
               titulo: 'Moto Center Osasco: entregas da semana',
               url: 'motocenterosasco.exemplo/entregas',
               data: '2026-11-18',
-              nota: 'Mesma foto, outro corte. Legenda da loja: "Parabéns, Wellington! Pagamento à vista, sem financiamento."',
+              nota: 'Mesma foto, outro corte. Legenda da loja: "Parabéns, Wellington! Mais um cliente saindo de moto zero."',
             },
           ],
         },
@@ -463,7 +463,7 @@ export const posts: Post[] = [
   com('fg_c_moto_jorge', 'fg_jorge', '2026-11-18T11:02:00-03:00', 'Parabéns sobrinho!!! Mas e esse pix aí, ganhou na loteria? Kkkkk 😂👏👏', 'fg_wel_moto', 6),
   com('fg_c_moto_wel', 'fg_wel_saraiva', '2026-11-18T11:30:00-03:00', '@jorge.pereira.70 bico extra tio, uma consultoria aí 😉', 'fg_c_moto_jorge', 3),
   com('fg_c_moto_pri', 'fg_priscila', '2026-11-18T12:15:00-03:00', 'agora vê se não morre nessa coisa. te amo ❤️', 'fg_wel_moto', 11),
-  com('fg_c_moto_marcos', 'fg_marcos', '2026-11-18T13:40:00-03:00', 'Brabo demais, Wel! Infra tá pagando bem hein 👀', 'fg_wel_moto', 4),
+  com('fg_c_moto_marcos', 'fg_marcos', '2026-11-18T13:40:00-03:00', 'Brabo demais, Wel! Me leva pra dar uma volta 🏍️', 'fg_wel_moto', 4),
   {
     id: 'fg_wel_story_role',
     rede: R,
@@ -491,11 +491,11 @@ export const posts: Post[] = [
     rede: R,
     autor: 'fg_otavio',
     data: '2026-09-22T19:00:00-03:00',
-    texto: 'Casa cheia no Fórum Varejo Seguro 2026. Tema: "A VPN que você esqueceu é a porta que eles lembram." Obrigado a todos! 🛡️🎤\n#CISO #ciberseguranca #varejo',
+    texto: 'Casa cheia no Fórum Varejo Seguro 2026. Tema: "O varejo vai sangrar." Obrigado a todos! 🛡️🎤\n#CISO #ciberseguranca #varejo',
     local: 'Fórum Varejo Seguro, São Paulo',
     curtidas: 640,
     midia: [
-      foto('IMG_8842.jpg', 'Homem grisalho de terno azul no palco, slide gigante atrás dele com um cadeado aberto e a frase "VPN legada = risco invisível". Plateia lotada.', {
+      foto('IMG_8842.jpg', 'Homem grisalho de terno azul no palco, slide gigante atrás dele com uma onda enorme quebrando sobre um carrinho de compras. Plateia lotada.', {
         Make: 'Canon',
         Model: 'Canon EOS R6',
         DateTimeOriginal: '2026:09:22 16:40:03',
@@ -635,7 +635,7 @@ export const posts: Post[] = [
     rede: R,
     autor: 'fg_tati',
     data: '2026-11-27T14:00:00-03:00',
-    texto: 'pra quem tá falando besteira: print do painel de mod da live de ontem. O Chico tava AO VIVO das 21h até 1h30. O tal anúncio foi 22h40. Ele tava gritando com um boss nessa hora. #justicaprochico',
+    texto: 'pra quem tá falando besteira: print do painel de mod da live de ontem. O Chico tava AO VIVO a noite toda. #justicaprochico',
     curtidas: 5400,
     midia: [
       {
@@ -643,7 +643,7 @@ export const posts: Post[] = [
         tipo: 'print',
         descricao: 'Painel de moderação da live',
         printEstilo: 'janela',
-        printTexto: 'Painel do moderador · @kraken_ce\n\nAO VIVO desde 26/11 21:00\n22:40  espectadores: 4.212  pico\n22:41  chat: "CHICO MATA O BOSS"\n22:41  chat: "kkkkkkkk ele morreu de novo"\n01:30  live encerrada · duração 4h30',
+        printTexto: 'Painel do moderador · @kraken_ce\n\nAO VIVO desde 26/11 21:00\n21:40  espectadores: 2.905\n22:40  espectadores: 4.212  pico\n22:41  chat: "kkkkkkkk ele morreu de novo"\n23:30  espectadores: 3.988\n00:55  espectadores: 2.310\n01:30  live encerrada · duração 4h30',
         exif: { Software: 'Captura de Tela do Sistema', DateTimeOriginal: '2026:11:27 13:52:10' },
       },
     ],
@@ -653,7 +653,7 @@ export const posts: Post[] = [
     rede: R,
     autor: 'fg_kraken_ce',
     data: '2026-11-28T06:10:00-03:00',
-    texto: 'gente eu não sou hacker. eu tava em live, tem VOD de 4 horas. eu peguei esse nick em 2024 por causa de um jogo de navio. minha mãe tá recebendo ameaça. por favor parem 😭',
+    texto: 'gente eu não sou hacker. minha mãe tá recebendo ameaça. por favor parem 😭',
     curtidas: 21000,
     midia: [foto('IMG_20261128_060201.jpg', 'Selfie de rapaz com olheira profunda, quarto escuro, ring light desligada ao fundo.')],
   },
@@ -679,5 +679,5 @@ export const posts: Post[] = [
     curtidas: 640,
     midia: [foto('IMG_20261128_155500.jpg', 'Forma de cuca dourada com farofa, vapor subindo.')],
   },
-  com('fg_c_cuca_jess', 'fg_jessica', '2026-11-28T16:12:00-03:00', 'guarda duas que o boy não sai de casa 😩', 'fg_padaria_cuca', 7),
+  com('fg_c_cuca_jess', 'fg_jessica', '2026-11-28T16:12:00-03:00', 'guarda duas pra mim 😩', 'fg_padaria_cuca', 7),
 ];

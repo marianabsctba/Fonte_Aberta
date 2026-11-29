@@ -54,7 +54,7 @@ export const perfis: Perfil[] = [
     retrato: 'thiago',
     suspeito: true,
     criadoEm: t('2019-05-11 02:14'),
-    bio: 'faço uns scripts aí. maré baixa, peixe na rede 🐙',
+    bio: 'faço uns scripts aí 🐙',
     extra: { servidor: 'peixeboi', cargos: ['dev'], dono: true, membroDesde: t('2021-02-20 19:02'), status: 'online', atividade: 'Programando em Python' },
   },
   {
@@ -181,14 +181,14 @@ export const posts: Post[] = [
   p('dc_geral_11', 'dc_gabi', '2026-06-12 20:00', 'geral', 'alguém joga FutManager? to precisando de time pra liga'),
   p('dc_geral_12', 'dc_pastel', '2026-06-12 20:14', 'geral', 'eu jogo mas só no modo carreira chorando'),
   p('dc_geral_13', 'dc_renan', '2026-11-21 19:02', 'geral', 'quem aí vai comprar coisa na black? to de olho numa cadeira gamer que é só um banco de escritório pintado de vermelho'),
-  p('dc_geral_14', 'dc_tlemes', '2026-11-21 19:40', 'geral', 'eu vou passar a black friday ocupado. semana que vem é trabalho grande kkkkj'),
+  p('dc_geral_14', 'dc_tlemes', '2026-11-21 19:40', 'geral', 'eu vou passar a black friday trabalhando, freela não tem feriado kkkkj'),
   p('dc_geral_15', 'dc_zeca', '2026-11-21 19:41', 'geral', 'freela de novo? pq msm vc não arruma emprego normal'),
   p('dc_geral_16', 'dc_tlemes', '2026-11-21 19:43', 'geral', 'pq msm eu ia querer chefe? 🐙', { respondeA: 'dc_geral_15', extra: { reacoes: { '😂': 4 } } }),
   // durante o jogo
-  p('dc_geral_17', 'dc_renan', '2026-11-27 10:12', 'geral', 'vcs viram? um tal de Kraken vai derrubar a MegaLar segunda. tá no Piu todo. @tlemes não é vc né, o polvo do avatar tá meio suspeito kkkk'),
-  p('dc_geral_18', 'dc_tlemes', '2026-11-27 10:58', 'geral', 'slk renan, tem mil kraken na internet. diz que é um streamer de Fortaleza, tá todo mundo falando dele', { respondeA: 'dc_geral_17' }),
+  p('dc_geral_17', 'dc_renan', '2026-11-27 10:12', 'geral', 'vcs viram? um tal de Kraken vai derrubar a MegaLar segunda. tá no Piu todo. alguém aqui sabe o que é ransomware? pergunto pra um amigo kkkk'),
+  p('dc_geral_18', 'dc_tlemes', '2026-11-27 10:58', 'geral', 'slk renan, é um vírus que tranca os arquivos. diz que é um streamer de Fortaleza, tá todo mundo falando dele', { respondeA: 'dc_geral_17' }),
   p('dc_geral_19', 'dc_lulu', '2026-11-27 11:05', 'geral', 'lembrete: falar de crime no servidor = ban. falar de crime dos outros também. vão jogar alguma coisa.'),
-  p('dc_geral_20', 'dc_tlemes', '2026-11-27 04:07', 'geral', 'alguém acordado? noite longa aqui ☕🌊', { apagadoEm: t('2026-11-27 12:00') }),
+  p('dc_geral_20', 'dc_tlemes', '2026-11-27 04:07', 'geral', 'alguém acordado? to virado aqui ☕', { apagadoEm: t('2026-11-27 12:00') }),
   p('dc_geral_21', 'dc_zeca', '2026-11-28 15:30', 'geral', 'o tal streamer postou vídeo chorando. coitado, o cara nem sabe usar Excel'),
   p('dc_geral_22', 'dc_tlemes', '2026-11-28 15:44', 'geral', 'internet é assim, alguém tem que ser o peixe 🎣'),
 
@@ -236,7 +236,7 @@ export const posts: Post[] = [
   p('dc_dev_02', 'dc_lulu', '2022-08-01 23:41', 'dev', 'eu sempre mando. eles nunca leem.'),
   p('dc_dev_03', 'dc_tlemes', '2025-03-02 00:15', 'dev', 'tô largando cheat. o futuro é dado. raspa tudo, organiza, vende o relatório. o pessoal paga bem por informação kkkkj'),
   p('dc_dev_04', 'dc_lulu', '2025-03-02 00:20', 'dev', 'vende relatório de quê, de previsão do tempo?'),
-  p('dc_dev_05', 'dc_tlemes', '2025-03-02 00:22', 'dev', 'de maré 🌊', { respondeA: 'dc_dev_04' }),
+  p('dc_dev_05', 'dc_tlemes', '2025-03-02 00:22', 'dev', 'de preço de concorrente, essas coisas 🙃', { respondeA: 'dc_dev_04' }),
   p('dc_tlemes_print', 'dc_tlemes', '2026-11-08 23:14', 'dev', 'alguém sabe pq msm esse timeout? já aumentei e nada kkkkj', {
     midia: [{
       id: 'Captura_de_tela_2026-11-08_231402.png',
@@ -245,8 +245,8 @@ export const posts: Post[] = [
       descricao: 'Terminal: erro de timeout no arrasto.py',
       printTexto:
         'tbastos@arrasto:~/rede_de_arrasto$ python3 arrasto.py --lista alvos.txt --threads 40\n' +
-        '[arrasto] carregando 1200 alvos...\n' +
-        '[arrasto] 317/1200 ok\n' +
+        '[arrasto] carregando 850 alvos...\n' +
+        '[arrasto] 317/850 ok\n' +
         'Traceback (most recent call last):\n' +
         '  File "/home/tbastos/rede_de_arrasto/arrasto.py", line 88, in <module>\n' +
         '    rede.puxar(timeout=cfg.timeout)\n' +
@@ -260,6 +260,6 @@ export const posts: Post[] = [
   }),
   p('dc_dev_06', 'dc_lulu', '2026-11-08 23:20', 'dev', 'aumenta o timeout ué', { respondeA: 'dc_tlemes_print' }),
   p('dc_dev_07', 'dc_tlemes', '2026-11-08 23:21', 'dev', 'pq msm vc acha que eu tô perguntando 🙃 já tá em 30s', { respondeA: 'dc_dev_06' }),
-  p('dc_dev_08', 'dc_lulu', '2026-11-08 23:25', 'dev', 'então o problema não é o timeout, é o que você tá tentando puxar. 40 threads em 1200 alvos? isso é scraping ou é mutirão?'),
-  p('dc_dev_09', 'dc_tlemes', '2026-11-09 01:20', 'dev', 'resolvi. era retry sem backoff. já subi o fix. maré baixa, peixe na rede 🐙', { extra: { reacoes: { '🐙': 3 } } }),
+  p('dc_dev_08', 'dc_lulu', '2026-11-08 23:25', 'dev', 'então o problema não é o timeout, é o que você tá tentando puxar. 40 threads em 850 alvos? isso é scraping ou é mutirão?'),
+  p('dc_dev_09', 'dc_tlemes', '2026-11-09 01:20', 'dev', 'resolvi. era retry sem backoff. já subi o fix 🐙', { extra: { reacoes: { '🐙': 3 } } }),
 ];

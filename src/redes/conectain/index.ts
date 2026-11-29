@@ -228,7 +228,7 @@ function cartaoPost(ctx: ContextoPagina, p: Post, completo = false): HTMLElement
     resumo,
     h('div', { class: 'ci-acoes' },
       gostei,
-      h('button', { class: 'ci-acao', disabled: true, title: 'Comentar com seu nome real em post de suspeito: não.' }, h('span', { class: 'ci-ac' }, icone(SVG.comentar), 'Comentar')),
+      h('button', { class: 'ci-acao', disabled: true, title: 'Comentar com seu nome real durante investigação: não.' }, h('span', { class: 'ci-ac' }, icone(SVG.comentar), 'Comentar')),
       h('button', { class: 'ci-acao', disabled: true }, h('span', { class: 'ci-ac' }, icone(SVG.repost), 'Compartilhar')),
       h('button', { class: 'ci-acao', disabled: true }, h('span', { class: 'ci-ac' }, icone(SVG.enviar), 'Enviar')),
     ),
@@ -325,7 +325,7 @@ function paginaInicial(ctx: ContextoPagina): HTMLElement {
             h('li', null, h('b', null, 'Varejo em alerta para a Cyber Monday'), h('small', null, 'há 2 h · 12.402 leitores')),
             h('li', null, h('b', null, '"Banho gelado às 4h" é eficaz? Especialistas: não'), h('small', null, 'há 5 h · 3.110 leitores')),
             h('li', null, h('b', null, 'Vagas júnior pedem 8 anos de experiência'), h('small', null, 'há 1 d · 40.877 leitores')),
-            h('li', null, h('b', null, 'Atribuição por nick: por que é furada'), h('small', null, 'há 1 d · 2.004 leitores')),
+            h('li', null, h('b', null, 'Home office: a volta do crachá'), h('small', null, 'há 1 d · 2.004 leitores')),
           ),
         ),
         cartaoQuemViu(ctx),
@@ -337,7 +337,8 @@ function paginaInicial(ctx: ContextoPagina): HTMLElement {
 // ---------- perfil de pessoa ----------
 function paginaPerfil(ctx: ContextoPagina, pf: Perfil): HTMLElement {
   verPerfil(pf);
-  if (pf.suspeito && est().perfilAtivo === 'pessoal') vistosComPessoal.add(pf.id);
+  // Rede profissional avisa qualquer perfil aberto com a conta logada, seja quem for
+  if (est().perfilAtivo === 'pessoal') vistosComPessoal.add(pf.id);
   const x = (pf.extra ?? {}) as Record<string, unknown>;
   const exps = (x.experiencia as Experiencia[] | undefined) ?? [];
   const forms = (x.formacao as Formacao[] | undefined) ?? [];
@@ -350,7 +351,7 @@ function paginaPerfil(ctx: ContextoPagina, pf: Perfil): HTMLElement {
   const slugs = new Set(exps.map((e) => e.slug).filter(Boolean));
   const mesmaEmpresa = (o: Perfil) => ((o.extra?.experiencia as Experiencia[] | undefined) ?? []).some((e) => e.slug && slugs.has(e.slug));
   const outros = caso()
-    .perfis.filter((o) => o.rede === REDE && o.id !== pf.id && !ehEmpresa(o) && !o.suspeito)
+    .perfis.filter((o) => o.rede === REDE && o.id !== pf.id && !ehEmpresa(o))
     .sort((a, b) => Number(mesmaEmpresa(b)) - Number(mesmaEmpresa(a)))
     .slice(0, 5);
 
@@ -385,8 +386,8 @@ function paginaPerfil(ctx: ContextoPagina, pf: Perfil): HTMLElement {
   return casca(ctx, 'perfil',
     h('div', { class: 'ci-duas' },
       h('main', { class: 'ci-principal' },
-        pf.suspeito && est().perfilAtivo === 'pessoal'
-          ? h('div', { class: 'ci-alerta' }, h('b', null, 'Você está com o perfil visível. '), `${pf.nome.split(' ')[0]} vai ver "Analista Júnior de CTI na Lupa Ácida viu seu perfil". Investigação discreta manda abrir isso com a conta fantoche.`)
+        est().perfilAtivo === 'pessoal'
+          ? h('div', { class: 'ci-alerta' }, h('b', null, 'Você está com o perfil visível. '), `${pf.nome.split(' ')[0]} vai ver "Analista Júnior de CTI na Lupa Ácida viu seu perfil".`)
           : null,
         h('section', { class: 'ci-cartao ci-perfil-topo' },
           h('div', { class: 'ci-capa', style: `background:${pf.capa ?? 'linear-gradient(120deg,#c9c3d6,#e9e4f1)'}` }),
@@ -451,7 +452,7 @@ function paginaPerfil(ctx: ContextoPagina, pf: Perfil): HTMLElement {
                 h('div', { class: 'ci-comp' },
                   h('b', null, c.nome),
                   h('div', { class: 'ci-suave ci-peq' }, `👥 ${c.endossos >= 99 ? '99+' : c.endossos} endosso${c.endossos === 1 ? '' : 's'}`),
-                  h('button', { class: 'ci-btn ci-btn-peq', disabled: true, title: 'Endossar suspeito: um clássico do que não fazer.' }, 'Endossar'),
+                  h('button', { class: 'ci-btn ci-btn-peq', disabled: true, title: 'Endossar competência no meio de uma investigação: um clássico do que não fazer.' }, 'Endossar'),
                 ),
               ),
             )
@@ -571,11 +572,11 @@ function paginaQuemViu(ctx: ContextoPagina): HTMLElement {
   const itens: { quem: string; detalhe: string; quando: string }[] = [
     { quem: 'Karla Mendes', detalhe: 'Tech Recruiter. Tem uma vaga incrível de consórcio para você.', quando: 'há 2 dias' },
     { quem: 'Jair Silveira', detalhe: 'Concorda com o seu perfil.', quando: 'há 4 dias' },
-    { quem: 'Alguém da Escudo Prado Consultoria', detalhe: 'Consultoria em segurança da informação, São Paulo. Curioso saber quem foi contratado, aparentemente.', quando: m > 600 ? 'há 3 h' : 'ontem' },
+    { quem: 'Alguém da Escudo Prado Consultoria', detalhe: 'Consultoria em segurança da informação, São Paulo.', quando: m > 600 ? 'há 3 h' : 'ontem' },
   ];
   for (const id of vistosComPessoal) {
     const pf = perfil(id);
-    if (pf) itens.unshift({ quem: `Você apareceu para ${pf.nome}`, detalhe: `Seu perfil pessoal ficou registrado em "Quem viu" de @${pf.handle}. Se essa pessoa é suspeita, ela agora sabe que a Lupa Ácida está olhando.`, quando: 'agora há pouco' });
+    if (pf) itens.unshift({ quem: `Você apareceu para ${pf.nome}`, detalhe: `Seu perfil pessoal ficou registrado em "Quem viu" de @${pf.handle}.`, quando: 'agora há pouco' });
   }
   return casca(ctx, 'quemviu',
     h('div', { class: 'ci-unico' },

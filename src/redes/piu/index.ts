@@ -318,7 +318,7 @@ function paginaInicio(ctx: ContextoPagina): HTMLElement {
     lista = postsDa(REDE, (p) => {
       if (p.respondeA) return false;
       const a = perfil(p.autor);
-      if (!a || a.suspeito || a.privado) return false;
+      if (!a || a.privado) return false;
       return !!a.verificado || (a.seguidores ?? 0) >= 1000 || (p.curtidas ?? 0) >= 500;
     }).slice(0, 60);
   }
@@ -361,8 +361,7 @@ function paginaStatus(ctx: ContextoPagina, _handle: string, id: string): HTMLEle
       h(
         'div',
         { class: 'piu-apagado' },
-        'Este post foi excluído pelo autor. ',
-        h('span', { class: 'piu-cinza' }, 'O que foi publicado na internet, porém, às vezes tem outra opinião sobre isso.'),
+        'Este post foi excluído pelo autor.',
       ),
     );
     return col;
@@ -631,7 +630,7 @@ function navEsquerda(ctx: ContextoPagina): HTMLElement {
 function barraDireita(ctx: ContextoPagina): HTMLElement {
   const seguidos = new Set(est().seguindo);
   const sugestoes = caso()
-    .perfis.filter((p) => p.rede === REDE && p.verificado && !p.suspeito && !seguidos.has(p.id))
+    .perfis.filter((p) => p.rede === REDE && p.verificado && !seguidos.has(p.id))
     .sort((a, b) => semente(a.id + Math.floor(est().minuto / 240)) - semente(b.id + Math.floor(est().minuto / 240)))
     .slice(0, 3);
   const naBusca = ctx.partes[0] === 'busca' || ctx.partes[0] === 'explorar';
@@ -678,7 +677,7 @@ function renderizar(ctx: ContextoPagina): HTMLElement {
   if (!a || a === 'home') centro = paginaInicio(ctx);
   else if (a === 'busca' || a === 'explorar') centro = paginaBusca(ctx);
   else if (a === 'notificacoes') centro = paginaSimples(ctx, 'Notificações', 'Nada de novo. Ninguém curtiu nada seu, o que, para quem investiga, é exatamente o objetivo.');
-  else if (a === 'mensagens') centro = paginaSimples(ctx, 'Mensagens', 'Sua caixa está vazia. Mandar DM para suspeito não é técnica de OSINT, é confissão.');
+  else if (a === 'mensagens') centro = paginaSimples(ctx, 'Mensagens', 'Sua caixa está vazia. Mandar DM durante investigação não é técnica de OSINT, é confissão.');
   else if (a === 'perfil') centro = paginaSimples(ctx, 'Seu perfil', 'Zero posts, zero seguidores, foto padrão. O perfil perfeito para quem investiga: ninguém olha de volta.');
   else if (a === 'salvos') centro = paginaSimples(ctx, 'Salvos', 'Nada salvo. Para guardar uma pista de verdade, use o caderno: ele não some quando o autor apaga o post.');
   else if (b === 'status' && c) centro = paginaStatus(ctx, a, c);

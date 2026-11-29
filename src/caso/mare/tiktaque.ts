@@ -124,7 +124,7 @@ export const posts: Post[] = [
     compartilhamentos: 1300,
     visualizacoes: 480000,
   }),
-  video('tt_chico_corte_2611', 'tt_kraken_ce', '2026-11-27T02:30:00-03:00', 'corte da maratona de hoje: 22h40 o zumbi me pegou na escada e eu xinguei em três idiomas que eu nem falo 💀 #terror #live', cena('VID_20261127_023015.mp4', 'Recorte de live com a webcam do Chico no canto inferior: ele pula da cadeira quando um zumbi surge na escada do jogo. O relógio do sistema no canto da tela mostra 22:40 de 26/11. O contador da live marca 4.187 espectadores.'), {
+  video('tt_chico_corte_2611', 'tt_kraken_ce', '2026-11-27T02:30:00-03:00', 'corte da maratona de hoje: o zumbi me pegou na escada e eu xinguei em três idiomas que eu nem falo 💀 #terror #live', cena('VID_20261127_023015.mp4', 'Recorte de live com a webcam do Chico no canto inferior: ele pula da cadeira quando um zumbi surge na escada do jogo. No canto da tela, o relógio do sistema marca 22:40 e o contador da live, 4.187 espectadores.'), {
     curtidas: 120000,
     compartilhamentos: 8800,
     visualizacoes: 1900000,
@@ -139,7 +139,7 @@ export const posts: Post[] = [
   com('tt_chico_desabafo_c3', 'tt_tati', 'tt_chico_desabafo_c2', '2026-11-28T10:22:00-03:00', '"e se" vocês postaram o vídeo acusando ele ontem com 2 milhões de views', 41000),
   com('tt_chico_desabafo_c4', 'tt_fernando', 'tt_chico_desabafo', '2026-11-28T11:00:00-03:00', 'força mano 🙏 mas analisando friamente o padrão do nickname ainda é intrigante. vou fazer um vídeo explicando', 230),
   com('tt_chico_desabafo_c5', 'tt_kraken_ce', 'tt_chico_desabafo_c4', '2026-11-28T11:15:00-03:00', 'meu nick é por causa de um monstro de jogo de navio, Fernando. pelo amor de Deus', 52000),
-  com('tt_chico_corte_c1', 'tt_tati', 'tt_chico_corte_2611', '2026-11-27T02:41:00-03:00', 'o grito das 22h40 vai pro hall da fama do canal 💀', 9100),
+  com('tt_chico_corte_c1', 'tt_tati', 'tt_chico_corte_2611', '2026-11-27T02:41:00-03:00', 'esse grito vai pro hall da fama do canal 💀', 9100),
 
   // ======== Chico: lives (álibi) ========
   {
@@ -220,14 +220,14 @@ export const posts: Post[] = [
     curtidas: 3100,
     visualizacoes: 41000,
   }),
-  video('tt_jessica_bolo', 'tt_jessica', '2026-11-21T22:10:00-03:00', 'bolo de chocolate com morango pra encomenda de sábado 🍫🍓 participação especial do namorado que não larga o pc nem pra provar #confeitaria #joinville', cena('VID_20261121_221034.mp4', 'Jéssica decora um bolo de chocolate com morangos na cozinha de um apartamento. Ao fundo, pela porta aberta do quarto, um rapaz de costas no computador, fone no pescoço. No canto do monitor principal, um adesivo de polvo roxo. No segundo monitor, uma janela do Discórdia aberta, com lista de canais à esquerda e um ícone de peixe no servidor selecionado. Ele não percebe que está sendo filmado.'), {
+  video('tt_jessica_bolo', 'tt_jessica', '2026-11-21T22:10:00-03:00', 'bolo de chocolate com morango pra encomenda de sábado 🍫🍓 #confeitaria #joinville', cena('VID_20261121_221034.mp4', 'Jéssica decora um bolo de chocolate com morangos na cozinha de um apartamento. Ao fundo, pela porta aberta do quarto, um rapaz de costas no computador, fone no pescoço. No canto do monitor principal, um adesivo de polvo roxo. No segundo monitor, uma janela do Discórdia aberta, com lista de canais à esquerda e um ícone de peixe no servidor selecionado.'), {
     curtidas: 2400,
     compartilhamentos: 90,
     visualizacoes: 28000,
     local: 'Joinville, SC',
   }),
-  com('tt_jessica_bolo_c1', 'tt_jessica', 'tt_jessica_bolo', '2026-11-21T22:30:00-03:00', 'ele nem percebeu que tava sendo filmado kkkk ficou 3h no pc e o bolo ficou pronto antes dele', 310),
-  video('tt_jessica_bf', 'tt_jessica', '2026-11-27T15:00:00-03:00', 'black friday da confeitaria: 3 brigadeiros por 10 🍫 e o namorado sumido em "projeto de cliente" desde quinta #blackfriday', cena('VID_20261127_150040.mp4', 'Vitrine de doces com plaquinha de lousa escrito "BLACK FRIDAY 3 por 10". A porta do quarto, ao fundo, está fechada.'), {
+  com('tt_jessica_bolo_c1', 'tt_jessica', 'tt_jessica_bolo', '2026-11-21T22:30:00-03:00', 'o morango da borda foi o último, juro que não comi nenhum kkkk', 310),
+  video('tt_jessica_bf', 'tt_jessica', '2026-11-27T15:00:00-03:00', 'black friday da confeitaria: 3 brigadeiros por 10 🍫 corre que acaba #blackfriday', cena('VID_20261127_150040.mp4', 'Vitrine de doces com plaquinha de lousa escrito "BLACK FRIDAY 3 por 10". A porta do quarto, ao fundo, está fechada.'), {
     curtidas: 1900,
     visualizacoes: 22000,
   }),
@@ -246,7 +246,7 @@ export const posts: Post[] = [
     visualizacoes: 3600000,
   }),
   com('tt_fernando_analise_c1', 'tt_tati', 'tt_fernando_analise', '2026-11-27T13:20:00-03:00', 'Fernando, ele tava em live com 4 mil pessoas. vai estudar antes de destruir a vida de alguém', 97000),
-  video('tt_tati_prova', 'tt_tati', '2026-11-27T20:00:00-03:00', 'compilado pra quem ainda acha que foi o Chico: o anúncio saiu 22h40 de quarta. olha onde ele tava às 22h40 👇 #justiçapelochico', cena('VID_20261127_200019.mp4', 'Tela dividida: à esquerda, gravação da live do Chico com o relógio do sistema mostrando 22:40 e o contador de espectadores; à direita, o chat rolando com mensagens de 22:40 e 22:41 zoando ele por morrer na escada.'), {
+  video('tt_tati_prova', 'tt_tati', '2026-11-27T20:00:00-03:00', 'compilado da maratona de quarta pra quem não viu: o grito da escada e o chat ao vivo 👇 #justiçapelochico', cena('VID_20261127_200019.mp4', 'Tela dividida: à esquerda, gravação da live do Chico com o relógio do sistema mostrando 22:40 e o contador de espectadores; à direita, o chat rolando com mensagens de 22:40 e 22:41 zoando ele por morrer na escada.'), {
     curtidas: 260000,
     compartilhamentos: 88000,
     visualizacoes: 1700000,

@@ -98,7 +98,11 @@ function buscar(q: string): { res: ResultadoBusca[]; aproximado: boolean } {
     if (p.sites.length && !p.sites.some((s) => dom === s || dom.endsWith(`.${s}`) || r.url.toLowerCase().startsWith(s))) return false;
     if (p.excluir.some((x) => textoDe(r).includes(x))) return false;
     if (!p.termos) return p.sites.length > 0;
-    return r.chaves.every((k) => p.termos.includes(k));
+    if (r.chaves.every((k) => p.termos.includes(k))) return true;
+    // como um buscador de verdade: todas as palavras da consulta aparecem no resultado
+    const palavras = p.termos.split(' ').filter((w) => w.length > 2);
+    const t = textoDe(r);
+    return palavras.length > 0 && palavras.every((w) => t.includes(w));
   });
   const vistos = new Set<string>();
   res = res
@@ -280,7 +284,7 @@ function megaVagas(ctx: ContextoPagina): HTMLElement {
       'CLT · início imediato',
       [
         'Concluir a migração da VPN SSL antiga para a nova plataforma com MFA',
-        'Descomissionar o appliance legado (sim, aquele)',
+        'Descomissionar o appliance legado',
         'Revisar e rotacionar credenciais de contas de serviço',
         'Desejável: experiência com FortiGuarda VPN SSL e Active Directory',
       ],
@@ -325,7 +329,7 @@ function megaSeguranca(ctx: ContextoPagina): HTMLElement {
     h('h2', null, 'Divulgação responsável'),
     h('p', null, 'Pesquisadores que encontrarem falhas podem nos contatar pelo endereço do nosso security.txt. Respondemos em até 90 dias úteis, ou na próxima reestruturação, o que vier depois.'),
     h('pre', { class: 'ml-txt' }, SECURITY_TXT),
-    h('p', { class: 'ml-mini' }, 'O campo Expires é obrigatório e diz até quando o arquivo vale. O nosso venceu em 2021. Como algumas outras coisas por aqui.'),
+    h('p', { class: 'ml-mini' }, 'O campo Expires é obrigatório e diz até quando o arquivo vale. O nosso venceu em 2021.'),
     h('h2', { id: 'agradecimentos' }, 'Agradecimentos'),
     h('p', null, 'Nenhum até o momento. Estamos tão seguros que ninguém achou nada. Ou ninguém achou o e-mail.'),
     h('h2', null, 'Fornecedores homologados de resposta a incidentes'),
@@ -344,7 +348,7 @@ function renderMegalar(ctx: ContextoPagina): HTMLElement {
   if (c === '') miolo = megaInicio();
   else if (c === 'trabalhe-conosco') miolo = megaVagas(ctx);
   else if (c === 'seguranca') miolo = megaSeguranca(ctx);
-  else miolo = pagina404(ctx, 'ml-404', 'Essa página foi descontinuada. Diferente de certos appliances.');
+  else miolo = pagina404(ctx, 'ml-404', 'Essa página foi descontinuada. Igual ao frete grátis.');
   return h('div', { class: 'site-megalar' }, megaTopo(ctx), miolo, megaRodape(ctx));
 }
 
@@ -458,8 +462,8 @@ function renderEscudo(ctx: ContextoPagina): HTMLElement {
   if (c !== '') return pagina404(ctx, 'site-escudoprado', 'Página não encontrada. Nosso tempo de resposta para isso é de até 4 horas.');
   const depo: [string, string, string][] = [
     ['"Em 3 horas e 52 minutos eles já tinham uma apresentação de 40 slides sobre o nosso incidente."', 'Diretor de TI', 'grande rede varejista (nome sob sigilo)'],
-    ['"Depois que contratamos a Escudo Prado, nunca mais tivemos um incidente que não estivesse previsto."', 'CEO', 'rede de farmácias (nome sob sigilo)'],
-    ['"O Otávio previu tudo. Tudo mesmo. Às vezes dá até medo."', 'Gerente de Segurança', 'empresa que você conhece'],
+    ['"Mandaram o orçamento antes de eu terminar de explicar o problema."', 'CEO', 'rede de farmácias (nome sob sigilo)'],
+    ['"O café da reunião era ruim. O relatório, não."', 'Gerente de Segurança', 'empresa que você conhece'],
   ];
   return h(
     'div',
@@ -475,14 +479,14 @@ function renderEscudo(ctx: ContextoPagina): HTMLElement {
       { class: 'ep-hero' },
       h('h1', null, 'Resposta a incidentes em até 4 horas.'),
       h('p', null, 'Especialistas em varejo. Porque ransomware não espera a sua próxima reunião de orçamento.'),
-      h('div', { class: 'ep-cta' }, h('strong', null, 'Plantão Cyber Monday'), ' · contratos assinados até 29/11 têm 20% de desconto e atendimento prioritário na madrugada de segunda.'),
+      h('div', { class: 'ep-cta' }, h('strong', null, 'Plantão Cyber Monday'), ' · contratos assinados até 29/11 têm 20% de desconto e atendimento prioritário durante a Cyber Monday.'),
     ),
     h(
       'section',
       { class: 'ep-servicos', id: 'servicos' },
       [
         ['Resposta a incidentes', 'Contenção, erradicação, recuperação e um relatório executivo que culpa o orçamento.'],
-        ['Avaliação de VPN legada', 'Encontramos o appliance esquecido antes que alguém encontre por você. Geralmente.'],
+        ['Avaliação de acesso remoto', 'Mapeamos o que a sua empresa expõe na internet antes da próxima auditoria.'],
         ['Negociação com criminosos', 'Interlocução profissional, registro de evidências e apoio jurídico. Nunca recomendamos pagar (mas sabemos como).'],
         ['CISO como serviço', 'Liderança experiente, com dedicação parcial. Muito parcial.'],
       ].map(([t, d]) => h('div', { class: 'ep-servico' }, h('h3', null, t), h('p', null, d))),
@@ -492,9 +496,7 @@ function renderEscudo(ctx: ContextoPagina): HTMLElement {
       'section',
       { class: 'ep-fundador', id: 'fundador' },
       h('h2', null, 'Fundador'),
-      h('p', null, h('strong', null, 'Otávio Prado Reis'), ' tem 25 anos de mercado e é CISO de um dos maiores varejistas do país. Palestrante, colunista e autor da previsão "O varejo vai sangrar na Cyber Monday". Fundou a Escudo Prado como projeto paralelo, para levar ao mercado a experiência que acumulou do outro lado da mesa.'),
-      h('p', { class: 'ep-mini' }, 'A Escudo Prado não possui conflito de interesses declarado.'),
-    ),
+      h('p', null, h('strong', null, 'Otávio Prado Reis'), ' tem 25 anos de mercado e é CISO de um dos maiores varejistas do país. Palestrante, colunista e autor da previsão "O varejo vai sangrar na Cyber Monday". Fundou a Escudo Prado como projeto paralelo, para levar ao mercado a experiência que acumulou do outro lado da mesa.'),    ),
     h('footer', { class: 'ep-rodape' }, 'Escudo Prado Consultoria · Av. Brigadeiro Faria Lima, São Paulo/SP · contato@escudoprado.exemplo · (11) 9 0000-1952'),
   );
 }
@@ -617,7 +619,7 @@ registrar({
       h(
         'p',
         { class: 'vo-nota' },
-        'O portal responde. Firmware de 2019, sem tela de segundo fator. Daqui para frente, qualquer tentativa de login sem autorização é crime (art. 154-A do Código Penal, Lei 12.737/2012). Fonte aberta é olhar a porta, não testar a fechadura. Anote e avise o cliente.',
+        'Daqui para frente, qualquer tentativa de login sem autorização é crime (art. 154-A do Código Penal, Lei 12.737/2012). Fonte aberta é olhar a porta, não testar a fechadura.',
       ),
     );
   },

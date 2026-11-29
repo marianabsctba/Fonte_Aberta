@@ -238,7 +238,7 @@ export function vazio(msg: string): HTMLElement {
 
 /** Página de erro quando a rota não existe */
 export function naoEncontrado(rede: string, extra = ''): HTMLElement {
-  return h('div', { class: 'pagina-vazia' }, h('strong', null, 'Esta página não existe.'), h('br'), extra || `Talvez tenha sido apagada. Ou talvez nunca tenha existido, como o MFA da conta de serviço. (${rede})`);
+  return h('div', { class: 'pagina-vazia' }, h('strong', null, 'Esta página não existe.'), h('br'), extra || `Talvez tenha sido apagada. Ou talvez nunca tenha existido, como o frete grátis da Black Friday. (${rede})`);
 }
 
 /** Busca simples em perfis e posts de uma rede */

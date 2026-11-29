@@ -278,7 +278,7 @@ export const perfis: Perfil[] = [
     id: 'piu_rayssa',
     handle: 'rayssa_cearense',
     nome: 'Rayssa 🌵',
-    bio: 'professora de português em Fortaleza. corrijo placa, cardápio e anúncio de hacker',
+    bio: 'professora de português em Fortaleza. corrijo placa, cardápio e cartaz de igreja',
     local: 'Fortaleza, CE',
     criadoEm: '2015-04-12T19:00:00-03:00',
     seguidores: 1460,
@@ -290,7 +290,7 @@ export const perfis: Perfil[] = [
 export const posts: Post[] = [
   // ======== Thiago (tblemes): pouco post, muito rastro ========
   pp('piu_tblemes_cafe', 'piu_tblemes', '2025-03-08T23:41:00-03:00', 'pq msm que todo bug aparece exatamente quando o café acaba ☕', { curtidas: 3 }),
-  pp('piu_tblemes_pesca', 'piu_tblemes', '2025-09-21T07:18:00-03:00', 'maré baixa, peixe na rede 🎣', {
+  pp('piu_tblemes_pesca', 'piu_tblemes', '2025-09-21T07:18:00-03:00', 'maré baixa em São Francisco do Sul, rede cheia antes do café 🎣', {
     curtidas: 9,
     local: 'São Francisco do Sul, SC',
     midia: [foto('IMG_20250921_071833.jpg', 'Amanhecer numa praia de baía com a maré bem baixa. Uma rede de pesca estendida na areia molhada com três peixes pequenos. Ao fundo, morros com mata e um navio cargueiro.', { exif: { Câmera: 'Google Pixel 7', Data: '2025:09:21 07:18:33' } })],
@@ -312,8 +312,8 @@ export const posts: Post[] = [
   pp('piu_luana_oktober', 'piu_luana', '2026-10-11T23:58:00-03:00', 'Oktoberfest com o casal mais grudento de Joinville 🍻 @jess_doces_jlle larga o celular e bebe', { curtidas: 21, local: 'Blumenau, SC' }),
   pp('piu_jessica_dev', 'piu_jessica', '2026-11-21T00:40:00-03:00', 'meu dev favorito virou a noite de novo no pc, falei que se ele não dormir eu desligo o disjuntor 🙄 @tblemes', { curtidas: 37 }),
   pp('piu_luana_resp_jess', 'piu_luana', '2026-11-21T08:10:00-03:00', 'amiga o Thi e aquele PC são um casal, você é a amante 😂', { respondeA: 'piu_jessica_dev', curtidas: 19 }),
-  pp('piu_jessica_bf', 'piu_jessica', '2026-11-27T10:15:00-03:00', 'black friday na confeitaria: brigadeiro 3 por 10 🍫 e o namorado sumido no quarto desde ontem de noite, normal', { curtidas: 29 }),
-  pp('piu_luana_sumido', 'piu_luana', '2026-11-27T22:05:00-03:00', 'alguém viu o Thi? a Jess disse que ele não sai do quarto desde quinta, nem pro bolo de chocolate ele saiu. isso é grave', { curtidas: 11 }),
+  pp('piu_jessica_bf', 'piu_jessica', '2026-11-27T10:15:00-03:00', 'black friday na confeitaria: brigadeiro 3 por 10 🍫 corre que a fornada da manhã já foi', { curtidas: 29 }),
+  pp('piu_luana_sumido', 'piu_luana', '2026-11-27T22:05:00-03:00', 'alguém viu o Thi? sumiu do vôlei de novo e nem respondeu o grupo. a Jess disse que ele tá enfiado no pc', { curtidas: 11 }),
   pp('piu_jessica_resp_lu', 'piu_jessica', '2026-11-27T22:31:00-03:00', 'diz que é "um projeto grande de um cliente". cliente que paga bem e não deixa dormir, conheço o tipo kkk', { respondeA: 'piu_luana_sumido', curtidas: 8 }),
 
   // ======== Chico (Kraken_CE) ========
@@ -323,7 +323,7 @@ export const posts: Post[] = [
   pp('piu_chico_live_aviso', 'piu_kraken_ce', '2026-11-26T20:30:00-03:00', 'HOJE TEM MARATONA DE TERROR ATÉ CAIR 🦑👻 21h no TikTaque, tragam coragem que eu não tenho\ntiktaque.exemplo/@kraken_ce', { curtidas: 2200, compartilhamentos: 180 }),
   pp('piu_chico_pos_live', 'piu_kraken_ce', '2026-11-27T01:42:00-03:00', '4,2 mil pessoas na live hoje 😭😭 recorde do canal. obrigado chat, vou dormir que meu coração não aguenta mais susto', { curtidas: 5400, compartilhamentos: 310 }),
   pp('piu_chico_wtf', 'piu_kraken_ce', '2026-11-27T11:20:00-03:00', 'gente por que meu nome tá nos assuntos do momento?? acabei de acordar e tenho 900 menções me chamando de hacker. eu??', { curtidas: 9800, compartilhamentos: 1200 }),
-  pp('piu_chico_nao_sou_eu', 'piu_kraken_ce', '2026-11-28T05:00:00-03:00', 'não dormi. tô recebendo ameaça, mandaram foto da rua da minha mãe. NÃO SOU HACKER. eu mal sei usar o Excel. eu tava em live na hora que esse anúncio saiu, 4 mil pessoas viram. o nick Kraken_CE eu criei em 2024 por causa de um jogo de navio. por favor parem', {
+  pp('piu_chico_nao_sou_eu', 'piu_kraken_ce', '2026-11-28T05:00:00-03:00', 'não dormi. tô recebendo ameaça, mandaram foto da rua da minha mãe. NÃO SOU HACKER. eu mal sei usar o Excel. por favor parem', {
     curtidas: 41200,
     compartilhamentos: 9800,
     visualizacoes: 1840000,
@@ -332,14 +332,14 @@ export const posts: Post[] = [
 
   // ======== Tati e Rayssa: a defesa ========
   pp('piu_tati_mod', 'piu_tati', '2026-11-20T23:10:00-03:00', 'banido número 47 da noite por pedir VIP em caps lock. o chat do @Kraken_CE é um zoológico e eu sou a tratadora', { curtidas: 320 }),
-  pp('piu_tati_prova', 'piu_tati', '2026-11-27T13:10:00-03:00', 'pra quem tá acusando o Chico: ele tava em LIVE das 21h até 1h30, eu moderei a noite INTEIRA. o tal anúncio saiu 22h40, ele tava gritando com zumbi nessa hora. tem histórico de lives no perfil dele:\ntiktaque.exemplo/@kraken_ce/lives', {
+  pp('piu_tati_prova', 'piu_tati', '2026-11-27T13:10:00-03:00', 'pra quem tá acusando o Chico: ele tava em LIVE ontem de noite, eu moderei a maratona INTEIRA. tem histórico de lives no perfil dele:\ntiktaque.exemplo/@kraken_ce/lives', {
     respondeA: 'piu_just_exposed',
     curtidas: 6100,
     compartilhamentos: 2400,
   }),
   pp('piu_tati_cansada', 'piu_tati', '2026-11-28T08:30:00-03:00', 'passei a madrugada banindo gente mandando endereço da família do Chico no chat. vocês não são justiceiros, vocês são o crime com wi-fi', { curtidas: 4300, compartilhamentos: 900 }),
-  pp('piu_rayssa_nick', 'piu_rayssa', '2026-11-27T07:55:00-03:00', 'gente o perfil do menino diz "Ingressou em fevereiro de 2024". o tal hacker tem nick de fórum antigo. calma', { respondeA: 'piu_just_exposed', curtidas: 980 }),
-  pp('piu_rayssa_arretado', 'piu_rayssa', '2026-11-28T09:40:00-03:00', 'professora de português e cearense falando: o "arretado" daquele anúncio tá usado todo errado. ninguém daqui escreve daquele jeito. é gente de fora fazendo sotaque de novela pra parecer nordestino', {
+  pp('piu_rayssa_nick', 'piu_rayssa', '2026-11-27T07:55:00-03:00', 'gente vocês tão xingando o menino por causa de um apelido. minha prima se chama Kraken no joguinho de fazenda, vou denunciar ela também?', { respondeA: 'piu_just_exposed', curtidas: 980 }),
+  pp('piu_rayssa_arretado', 'piu_rayssa', '2026-11-28T09:40:00-03:00', 'nada a ver com nada, mas aquele "arretado" do anúncio me deu um tique no olho. professora não descansa nem na Black Friday', {
     respondeA: 'piu_just_choro',
     curtidas: 7300,
     compartilhamentos: 2900,
@@ -373,7 +373,7 @@ export const posts: Post[] = [
     curtidas: 3300,
     compartilhamentos: 700,
   }),
-  pp('piu_urgente_2', 'piu_urgente', '2026-11-28T12:00:00-03:00', 'ATUALIZAÇÃO: internautas apontam que o streamer Kraken_CE estava ao vivo no horário do anúncio. Seguimos acompanhando. (Não vamos apagar o post anterior porque engajamento é engajamento.)', {
+  pp('piu_urgente_2', 'piu_urgente', '2026-11-28T12:00:00-03:00', 'ATUALIZAÇÃO: o streamer Kraken_CE nega qualquer envolvimento. Seguimos acompanhando. (Não vamos apagar o post anterior porque engajamento é engajamento.)', {
     curtidas: 1900,
     compartilhamentos: 320,
   }),
@@ -396,7 +396,7 @@ export const posts: Post[] = [
     curtidas: 8800,
     compartilhamentos: 3200,
   }),
-  pp('piu_patricia_vpn', 'piu_patricia', '2026-11-28T16:00:00-03:00', 'Fonte de dentro da MegaLar, sob anonimato: uma VPN antiga "que ninguém lembrava que existia" ainda respondia até esta semana. Se o vetor for esse, é o clássico: o servidor que todo mundo esqueceu, menos o atacante.', {
+  pp('piu_patricia_vpn', 'piu_patricia', '2026-11-28T16:00:00-03:00', 'Fonte de dentro da MegaLar, sob anonimato: o time de TI passou a madrugada "revisando acessos". A empresa não comenta. Oficialmente, segue tudo normal.', {
     curtidas: 2700,
     compartilhamentos: 1500,
   }),
@@ -414,15 +414,15 @@ export const posts: Post[] = [
     visualizacoes: 180000,
   }),
   pp('piu_rafa_ioc_2', 'piu_rafa', '2026-11-27T09:36:00-03:00', 'Observação: hash de loader muda fácil (basta recompilar). Use como ponto de partida, não como verdade eterna. IP de C2 também gira. O que não gira tão fácil é o comportamento.', { respondeA: 'piu_rafa_ioc', curtidas: 880 }),
-  pp('piu_rafa_nick', 'piu_rafa', '2026-11-27T21:00:00-03:00', 'Vi gente "atribuindo" o Maré Baixa a um streamer por causa do apelido. Lembrete grátis: nickname não é identificador único. Pivote por seletor forte (e-mail, carteira, certificado, reuso de infraestrutura), não por vibe.', {
+  pp('piu_rafa_nick', 'piu_rafa', '2026-11-27T21:00:00-03:00', 'Vi gente "atribuindo" o Maré Baixa a um streamer por causa do apelido. Lembrete grátis: nickname não é identificador único. Atribuição se faz com mais de um elo e com calma, não por vibe.', {
     curtidas: 5100,
     compartilhamentos: 1800,
   }),
-  pp('piu_rafa_ttp', 'piu_rafa', '2026-11-28T14:30:00-03:00', 'TTPs prováveis do Maré Baixa pelo histórico das vítimas: T1133 (serviços remotos externos), T1078 (contas válidas), T1486 (dados cifrados para impacto), T1490 (inibir recuperação do sistema). Se você tem VPN velha ligada "por causa do backup": desliga. Hoje. Antes do almoço.', {
+  pp('piu_rafa_ttp', 'piu_rafa', '2026-11-28T14:30:00-03:00', 'TTPs prováveis do Maré Baixa pelo histórico das vítimas: T1133 (serviços remotos externos), T1078 (contas válidas), T1486 (dados cifrados para impacto), T1490 (inibir recuperação do sistema). Se você é varejo, revise hoje o que está exposto na internet. Antes do almoço.', {
     curtidas: 3400,
     compartilhamentos: 2200,
   }),
-  pp('piu_rafa_cert', 'piu_rafa', '2026-11-29T09:00:00-03:00', 'Dica genérica de domingo: achou um domínio do ator? Olhe os logs de transparência de certificado. Tem atacante que reaproveita certificado do jeito que reaproveita senha. Às vezes o SAN conta uma história que o WHOIS esconde.', {
+  pp('piu_rafa_cert', 'piu_rafa', '2026-11-29T09:00:00-03:00', 'Dica genérica de domingo: antes de repostar IoC, confira a fonte e a data. Metade dos "IoCs novos" que circulam nesta semana é lista de 2021 requentada.', {
     curtidas: 1700,
     compartilhamentos: 640,
   }),
@@ -455,7 +455,7 @@ export const posts: Post[] = [
     midia: [foto('IMG_20260920_174410.jpg', 'Homem de terno sem gravata num palco com telão ao fundo escrito "Segurança é cultura, não ferramenta". Logotipo de uma consultoria com escudo no canto do telão.')],
   }),
   pp('piu_otavio_previsao', 'piu_otavio', '2026-11-10T08:30:00-03:00', 'Escrevi no ConectaIn sobre o que eu vejo vindo para o varejo brasileiro na semana da Cyber Monday. Quem trabalha com risco não pode ser pego de surpresa.\nconectain.exemplo/posts/cin_otavio_previsao', { curtidas: 210, compartilhamentos: 44 }),
-  pp('piu_otavio_eu_avisei', 'piu_otavio', '2026-11-27T07:40:00-03:00', 'Há 17 dias alertei publicamente: varejo, semana da Cyber Monday, VPN legada como porta de entrada. Não é bola de cristal, é método. Empresas que precisarem de apoio em resposta a incidente: escudoprado.exemplo', {
+  pp('piu_otavio_eu_avisei', 'piu_otavio', '2026-11-27T07:40:00-03:00', 'Há 17 dias escrevi sobre isso. Não é bola de cristal, é método. Empresas que precisarem de apoio em resposta a incidente: escudoprado.exemplo', {
     curtidas: 640,
     compartilhamentos: 120,
   }),
@@ -473,7 +473,7 @@ export const posts: Post[] = [
 
   // ======== Débora: a pista falsa ========
   pp('piu_debora_senha', 'piu_debora', '2026-10-20T11:12:00-03:00', 'pedi pra TI resetar minha senha pela quarta vez esse mês. o rapaz do suporte já me chama pelo nome. eu nem sei o que é VPN, só sei que ela me odeia', { curtidas: 14 }),
-  pp('piu_debora_promocao', 'piu_debora', '2026-11-03T18:45:00-03:00', 'promoveram alguém de fora pra coordenar a infra e o cara que segura aquilo há 6 anos ficou a ver navios. adivinha quem teve que escrever o comunicado "celebrando novas conquistas" 🙃', { curtidas: 22 }),
+  pp('piu_debora_promocao', 'piu_debora', '2026-11-03T18:45:00-03:00', 'promoveram alguém de fora pra coordenar a infra e quem segura aquilo desde sempre ficou a ver navios. adivinha quem teve que escrever o comunicado "celebrando novas conquistas" 🙃', { curtidas: 22 }),
   pp('piu_debora_desabafo', 'piu_debora', '2026-11-24T19:30:00-03:00', 'escala de 12h na Black Friday, banco de horas que nunca vira folga e diretor falando de "família MegaLar". essa empresa vai quebrar e eu vou rir', { curtidas: 61, compartilhamentos: 4 }),
   pp('piu_debora_bf', 'piu_debora', '2026-11-27T12:30:00-03:00', 'trabalhando na Black Friday porque RH também é "essencial", aparentemente. o clima no escritório tá estranho hoje, o pessoal da TI tá todo trancado numa sala', { curtidas: 18 }),
   pp('piu_debora_medo', 'piu_debora', '2026-11-28T21:10:00-03:00', 'gente eu falei "vai quebrar e eu vou rir" no sentido de desabafo de segunda-feira. alguém da empresa printou. eu mal sei abrir anexo, eu juro', { curtidas: 40 }),

@@ -49,7 +49,7 @@ export const posts: Post[] = [
     visualizacoes: 3120,
     extra: { encaminhadoDe: 'Maré Baixa 🌊', encaminhadoTexto: 'Farmácia Bom Preço pagou. Obrigado pela colaboração. Os dados dos clientes foram apagados (de verdade, a gente tem palavra).' },
   }),
-  b('tg_balcao_08', '2026-10-27 02:50', 'Procurando: gente de dentro. Infra, service desk, quem tiver conta de VPN e um chefe que não reconhece seu trabalho. Pago em BTC, discrição total. Chama no mercado.', { visualizacoes: 3410 }),
+  b('tg_balcao_08', '2026-10-27 02:50', 'Procurando: gente de dentro. Infra, service desk, quem tiver acesso remoto. Pago em BTC, discrição total. Chama no mercado.', { visualizacoes: 3410 }),
   b('tg_balcao_varejo', '2026-11-12 03:12', '🔥 Disponível: varejo BR grande, 1.200 lojas, faturamento de bilhões. Acesso por VPN SSL, conta de serviço sem MFA, persistente. Anúncio completo no mercado, pagamento com garantia. Quem chegar primeiro leva. Black Friday tá aí 😏', { visualizacoes: 4870, compartilhamentos: 38 }),
   b('tg_balcao_vendido', '2026-11-16 19:05', 'VENDIDO varejo BR pro pessoal da maré 🌊\nNegócio rápido, cliente educado, pagamento na hora. É assim que se faz.', { visualizacoes: 5230, compartilhamentos: 61 }),
   b('tg_balcao_09', '2026-11-20 03:00', 'Estoque baixo esta semana. Quem tem acesso pra vender sabe onde me achar.', { visualizacoes: 2040 }),

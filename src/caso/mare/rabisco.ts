@@ -184,9 +184,9 @@ export const posts: Post[] = [
   com('rb_siri_memcached_c2', 'rb_noc_madrugada', 'rb_siri_memcached', 'r/redes', '2026-11-27T09:31:00-03:00', 'Teste de carga legítimo se faz com infraestrutura própria ou contratada, com escopo assinado, janela combinada e o provedor do alvo avisado. Amplificação refletida usa servidores de terceiros como arma, então por definição não tem autorização de ninguém. Isso não é teste, é ataque com crachá falso.', 530),
   com('rb_siri_memcached_c3', 'rb_lei_seca', 'rb_siri_memcached', 'r/redes', '2026-11-27T09:48:00-03:00', 'Só para registro: a Lei 12.737/2012 incluiu no Código Penal a invasão de dispositivo (art. 154-A) e passou a punir a interrupção de serviço telemático ou de informação de utilidade pública (art. 266, §1º). Derrubar o serviço de alguém de propósito é crime, e "era teste" sem contrato não é defesa. Se for no Rabisco perguntando, ainda deixa prova.', 690, { extra: {} }),
   com('rb_siri_memcached_c4', 'rb_siri_stress', 'rb_siri_memcached_c3', 'r/redes', '2026-11-27T10:05:00-03:00', 'relaxa tio é tudo autorizado kkk só queria saber se 300 aguenta', -45),
-  com('rb_siri_memcached_c5', 'rb_pacote_perdido', 'rb_siri_memcached_c4', 'r/redes', '2026-11-27T10:09:00-03:00', 'autorizado por quem, pelo teu chefe do fórum escondido?', 301),
-  com('rb_siri_memcached_c6', 'rb_rafakim', 'rb_siri_memcached', 'r/redes', '2026-11-27T10:40:00-03:00', 'Mods, isso é pedido de ajuda para DDoS. Reportado. E u/siri_stress, uma dica de graça: conta de 2025, post em r/Campinas sobre Barão Geraldo, horário de postagem sempre de madrugada. Se eu vi em dois minutos, imagina quem procura de verdade.', 820),
-  com('rb_siri_memcached_c7', 'rb_estagiario_soc', 'rb_siri_memcached', 'r/redes', '2026-11-27T11:20:00-03:00', 'segunda de madrugada... não é o horário daquele anúncio do Maré Baixa contra a MegaLar? só comentando', 260),
+  com('rb_siri_memcached_c5', 'rb_pacote_perdido', 'rb_siri_memcached_c4', 'r/redes', '2026-11-27T10:09:00-03:00', 'autorizado por quem, pela tua mãe?', 301),
+  com('rb_siri_memcached_c6', 'rb_rafakim', 'rb_siri_memcached', 'r/redes', '2026-11-27T10:40:00-03:00', 'Mods, isso é pedido de ajuda para DDoS. Reportado.', 820),
+  com('rb_siri_memcached_c7', 'rb_estagiario_soc', 'rb_siri_memcached', 'r/redes', '2026-11-27T11:20:00-03:00', 'todo mês aparece um desses perguntando a mesma coisa com "teste" entre aspas. o sub devia ter FAQ só pra isso', 260),
 
   topico('rb_redes_ping', 'rb_pacote_perdido', 'r/redes', '2026-11-25T19:40:00-03:00', 'Por que meu ping vai a 300 todo dia às 19h?', 'resolvi: era meu sogro assistindo novela em 4K no quarto. a QoS agora tem uma regra chamada "sogro".', { curtidas: 2210 }),
   com('rb_redes_ping_c1', 'rb_noc_madrugada', 'rb_redes_ping', 'r/redes', '2026-11-25T20:10:00-03:00', 'melhor documentação de regra de QoS que eu já vi na vida', 980),
@@ -199,17 +199,17 @@ export const posts: Post[] = [
     curtidas: 188,
     extra: { flair: 'Discussão' },
   }),
-  com('rb_fortaleza_kraken_c1', 'rb_tati_mod', 'rb_fortaleza_kraken', 'r/Fortaleza', '2026-11-27T14:12:00-03:00', 'eu modero as lives dele. ele tava EM LIVE das 21h do dia 26 até 1h30 do dia 27, com 4,2 mil pessoas assistindo. o anúncio saiu 22h40. tem o histórico de lives no perfil: tiktaque.exemplo/@kraken_ce/lives', 1240),
+  com('rb_fortaleza_kraken_c1', 'rb_tati_mod', 'rb_fortaleza_kraken', 'r/Fortaleza', '2026-11-27T14:12:00-03:00', 'eu modero as lives dele. ele tava EM LIVE das 21h do dia 26 até 1h30 do dia 27, com 4,2 mil pessoas assistindo. tem o histórico de lives no perfil: tiktaque.exemplo/@kraken_ce/lives', 1240),
   com('rb_fortaleza_kraken_c2', 'rb_fortal_raiz', 'rb_fortaleza_kraken_c1', 'r/Fortaleza', '2026-11-27T14:20:00-03:00', 'mas live pode ser gravada e passada como se fosse ao vivo, né?', 34),
-  com('rb_fortaleza_kraken_c3', 'rb_tati_mod', 'rb_fortaleza_kraken_c2', 'r/Fortaleza', '2026-11-27T14:26:00-03:00', 'ele respondeu o chat em tempo real a noite toda, inclusive gente comentando a hora. às 22h41 o chat inteiro tava zoando ele por ter morrido na escada. gravado não responde pergunta nova.', 870),
-  com('rb_fortaleza_kraken_c4', 'rb_cearense', 'rb_fortaleza_kraken', 'r/Fortaleza', '2026-11-27T14:45:00-03:00', 'e outra: aquele "arretado" do anúncio tá usado todo torto. ninguém daqui escreve daquele jeito. é gente de fora fazendo sotaque de novela pra jogar a culpa pra cá', 1530),
-  com('rb_fortaleza_kraken_c5', 'rb_noc_madrugada', 'rb_fortaleza_kraken', 'r/Fortaleza', '2026-11-27T15:10:00-03:00', 'De fora, mas trabalhando com isso: o perfil do Kraken_CE no TikTaque foi criado em fevereiro de 2024. Nick de fórum criminoso costuma ter história bem mais antiga. Nome parecido é a pista mais barata que existe, e às vezes é colocada de propósito.', 940),
+  com('rb_fortaleza_kraken_c3', 'rb_tati_mod', 'rb_fortaleza_kraken_c2', 'r/Fortaleza', '2026-11-27T14:26:00-03:00', 'ele respondeu o chat em tempo real a noite toda, lendo pergunta nova e zoeira nova. gravado não faz isso.', 870),
+  com('rb_fortaleza_kraken_c4', 'rb_cearense', 'rb_fortaleza_kraken', 'r/Fortaleza', '2026-11-27T14:45:00-03:00', 'e outra, aquele "arretado" do anúncio, macho... deixa pra lá. hacker escreve tudo estranho mesmo', 1530),
+  com('rb_fortaleza_kraken_c5', 'rb_noc_madrugada', 'rb_fortaleza_kraken', 'r/Fortaleza', '2026-11-27T15:10:00-03:00', 'De fora, mas trabalhando com isso: nome parecido é a pista mais barata que existe. Alguém aqui olhou alguma coisa além do apelido antes de acusar?', 940),
   com('rb_fortaleza_kraken_c6', 'rb_fortal_raiz', 'rb_fortaleza_kraken', 'r/Fortaleza', '2026-11-28T10:30:00-03:00', 'edit: vi o vídeo dele chorando. foi mal, galera. apaguei os comentários no Piu. a internet às vezes é um tribunal sem advogado', 610),
 
   // ======================== r/MegaLar ========================
-  topico('rb_mgl_promocao', 'rb_ex_mgl_ti', 'r/MegaLar', '2026-11-04T21:00:00-03:00', 'Promoveram alguém de fora pra coordenar a infra', 'ainda tenho amigos lá dentro. o cara que segura a infra há 6 anos, que sabe onde está cada cabo, ficou de fora da promoção. trouxeram um coordenador de consultoria. o clima tá péssimo.', { curtidas: 96 }),
+  topico('rb_mgl_promocao', 'rb_ex_mgl_ti', 'r/MegaLar', '2026-11-04T21:00:00-03:00', 'Promoveram alguém de fora pra coordenar a infra', 'ainda tenho amigos lá dentro. o cara que segura a infra faz anos, que sabe onde está cada cabo, ficou de fora da promoção. trouxeram um coordenador de consultoria. o clima tá péssimo.', { curtidas: 96 }),
   com('rb_mgl_promocao_c1', 'rb_debinha_rh', 'rb_mgl_promocao', 'r/MegaLar', '2026-11-04T21:40:00-03:00', 'não posso falar nada (literalmente, tem cláusula), mas eu redigi o comunicado e queria sumir', 140),
-  com('rb_mgl_promocao_c2', 'rb_noc_madrugada', 'rb_mgl_promocao', 'r/MegaLar', '2026-11-04T22:15:00-03:00', 'empresa que não reconhece quem segura a casa e depois reclama de "risco interno". gestão de pessoas também é controle de segurança.', 210),
+  com('rb_mgl_promocao_c2', 'rb_noc_madrugada', 'rb_mgl_promocao', 'r/MegaLar', '2026-11-04T22:15:00-03:00', 'clássico. e depois perguntam por que ninguém quer fazer plantão de Black Friday.', 210),
 
   topico('rb_mgl_escala', 'rb_caixa_osasco', 'r/MegaLar', '2026-11-10T12:30:00-03:00', 'Escala da Black Friday saiu: 12h por dia e "banco de horas"', 'alguém mais? minha loja vai ficar aberta das 6h às 23h e a gente revezando. banco de horas que nunca vira folga.', { curtidas: 211 }),
   com('rb_mgl_escala_c1', 'rb_debinha_rh', 'rb_mgl_escala', 'r/MegaLar', '2026-11-10T13:05:00-03:00', 'do RH: não fui eu que fiz a escala, juro. eu só mando o e-mail com emoji de foguete porque me obrigam 🚀', 330),
@@ -219,8 +219,8 @@ export const posts: Post[] = [
 
   topico('rb_mgl_caixa', 'rb_caixa_osasco', 'r/MegaLar', '2026-11-27T16:00:00-03:00', 'Sistema do caixa caiu 4 vezes hoje', 'gerente diz que é volume da Black Friday. eu digo que é castigo. fila até o corredor de tintas.', { curtidas: 150 }),
 
-  topico('rb_mgl_vpn', 'rb_ex_mgl_ti', 'r/MegaLar', '2026-11-28T11:00:00-03:00', 'Ex-TI aqui, lendo sobre o tal Maré Baixa e lembrando de uma coisa', 'quando eu saí tinha uma VPN velha, de 2019, que ninguém desligava porque "o backup depende dela". tinha até conta de serviço que não aceitava segundo fator porque o equipamento era antigo demais. espero de coração que tenham desligado.', { curtidas: 402 }),
-  com('rb_mgl_vpn_c1', 'rb_noc_madrugada', 'rb_mgl_vpn', 'r/MegaLar', '2026-11-28T11:30:00-03:00', '"o backup depende dela" é a frase que mais mantém serviço esquecido vivo no Brasil. junto com "não mexe que funciona".', 290),
+  topico('rb_mgl_vpn', 'rb_ex_mgl_ti', 'r/MegaLar', '2026-11-28T11:00:00-03:00', 'Ex-TI aqui, lendo sobre o tal Maré Baixa e lembrando de uma coisa', 'quando eu saí, metade do que tinha lá era legado que ninguém tinha coragem de desligar porque "alguma coisa depende disso". espero de coração que tenham feito faxina.', { curtidas: 402 }),
+  com('rb_mgl_vpn_c1', 'rb_noc_madrugada', 'rb_mgl_vpn', 'r/MegaLar', '2026-11-28T11:30:00-03:00', '"alguma coisa depende disso" é a frase que mais mantém serviço esquecido vivo no Brasil. junto com "não mexe que funciona".', 290),
   com('rb_mgl_vpn_c2', 'rb_pmoura', 'rb_mgl_vpn', 'r/MegaLar', '2026-11-28T12:05:00-03:00', 'Jornalista aqui. Se quiser conversar em off sobre isso, a DM está aberta. Fonte protegida, sempre.', 44),
 
   // ======================== r/segurancainformacao ========================
@@ -229,21 +229,21 @@ export const posts: Post[] = [
     extra: { flair: 'CTI' },
   }),
   com('rb_seg_farmacia_c1', 'rb_estagiario_soc', 'rb_seg_farmacia', 'r/segurancainformacao', '2026-08-25T19:40:00-03:00', 'então dá pra seguir o resgate pela blockchain até alguém errar?', 120),
-  com('rb_seg_farmacia_c2', 'rb_rafakim', 'rb_seg_farmacia_c1', 'r/segurancainformacao', '2026-08-25T20:02:00-03:00', 'Dá pra seguir. Alguém errar é questão de tempo e de ganância. O erro clássico é misturar dinheiro do crime com carteira de uso pessoal.', 380),
+  com('rb_seg_farmacia_c2', 'rb_rafakim', 'rb_seg_farmacia_c1', 'r/segurancainformacao', '2026-08-25T20:02:00-03:00', 'Dá pra seguir. Se vai dar em alguém é outra história: mixer, exchange sem KYC e paciência jogam contra.', 380),
 
   topico('rb_seg_estagio', 'rb_estagiario_soc', 'r/segurancainformacao', '2026-11-15T18:00:00-03:00', 'É normal ter 4 mil alertas por dia e ninguém olhar?', 'primeiro mês de estágio em SOC. o SIEM grita o dia inteiro e a orientação é "ignora os amarelos".', { curtidas: 520 }),
   com('rb_seg_estagio_c1', 'rb_noc_madrugada', 'rb_seg_estagio', 'r/segurancainformacao', '2026-11-15T18:30:00-03:00', 'normal é. certo não é. regra que ninguém olha é ruído, e ruído é onde ataque se esconde. vira o estagiário que ajusta regra e você vira insubstituível.', 610),
 
-  topico('rb_seg_mare', 'rb_estagiario_soc', 'r/segurancainformacao', '2026-11-27T07:30:00-03:00', 'Megathread: Maré Baixa x MegaLar. O que se sabe?', 'Resumo do que é público até agora:\n1. anúncio no fórum .onion Porão, usuário Kraken, prazo segunda 3h\n2. site de vazamento com contagem regressiva\n3. internet já "descobriu" que é um streamer cearense (spoiler: provavelmente não)\nPosta aqui o que tiver de fonte, com fonte.', {
+  topico('rb_seg_mare', 'rb_estagiario_soc', 'r/segurancainformacao', '2026-11-27T07:30:00-03:00', 'Megathread: Maré Baixa x MegaLar. O que se sabe?', 'Resumo do que é público até agora:\n1. anúncio no fórum .onion Porão, usuário Kraken, prazo segunda 3h\n2. site de vazamento com contagem regressiva\n3. internet já "descobriu" que é um streamer cearense (fonte: confia)\nPosta aqui o que tiver de fonte, com fonte.', {
     curtidas: 1340,
     fixado: true,
     extra: { flair: 'Megathread' },
   }),
   com('rb_seg_mare_c1', 'rb_rafakim', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-27T09:45:00-03:00', 'IoCs que publiquei (TLP:CLEAR): onion do site de vazamento, hash do loader e IP do C2. Thread no Piu: piu.exemplo/rafakim_sec/status/piu_rafa_ioc', 920),
-  com('rb_seg_mare_c2', 'rb_noc_madrugada', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-27T10:00:00-03:00', 'atribuição por apelido é coisa de grupo de família no ZapZap. quem já viu false flag sabe: o atacante escolhe o nome exatamente pra você seguir a pista errada.', 760),
+  com('rb_seg_mare_c2', 'rb_noc_madrugada', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-27T10:00:00-03:00', 'atribuição por apelido é coisa de grupo de família no ZapZap.', 760),
   com('rb_seg_mare_c3', 'rb_lei_seca', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-27T10:30:00-03:00', 'Lembrete: se o grupo publicar dados, não baixe "só pra ver" e muito menos redistribua. Tratar dado pessoal vazado também tem consequência pela LGPD, e expor terceiro pode gerar responsabilidade civil e penal. Analise o fato, não o espólio.', 540),
   com('rb_seg_mare_c4', 'rb_pmoura', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-27T11:00:00-03:00', 'Jornalista aqui. Alguém da MegaLar quer falar em off? Estou cobrindo desde a madrugada. Fonte protegida.', 88),
-  com('rb_seg_mare_c5', 'rb_pacote_perdido', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-27T12:15:00-03:00', 'contagem regressiva em site de vazamento é o melhor marketing de consultoria de resposta a incidente que eu já vi. alguém vai faturar com esse medo, guardem o que eu disse', 1120),
-  com('rb_seg_mare_c6', 'rb_estagiario_soc', 'rb_seg_mare_c5', 'r/segurancainformacao', '2026-11-27T12:40:00-03:00', 'já tem CISO no Piu falando "eu avisei" e linkando a própria consultoria kkkk', 640),
-  com('rb_seg_mare_c7', 'rb_rafakim', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-28T15:00:00-03:00', 'Atualização: pelo histórico de vítimas, TTPs prováveis T1133 e T1078 na entrada (serviço remoto exposto + conta válida). Quem tem VPN legada por aí, revisa hoje. E alguém aí lembre de olhar quem lucra com cada hipótese, não só quem ataca.', 700),
+  com('rb_seg_mare_c5', 'rb_pacote_perdido', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-27T12:15:00-03:00', 'contagem regressiva em site de vazamento é marketing do medo. funciona até com quem não é a vítima, olha esse sub', 1120),
+  com('rb_seg_mare_c6', 'rb_estagiario_soc', 'rb_seg_mare_c5', 'r/segurancainformacao', '2026-11-27T12:40:00-03:00', 'já tem influencer vendendo curso de "hacker ético em 7 dias" em cima disso kkkk', 640),
+  com('rb_seg_mare_c7', 'rb_rafakim', 'rb_seg_mare', 'r/segurancainformacao', '2026-11-28T15:00:00-03:00', 'Atualização: pelo histórico de vítimas, TTPs prováveis T1133 e T1078 na entrada (serviço remoto exposto + conta válida). Revisem o que está exposto antes de segunda.', 700),
 ];

@@ -31,7 +31,6 @@ const TXS: Transacao[] = [
     data: '2025-03-02 14:21',
     de: [W.gorjeta1],
     para: [{ endereco: W.cafe, valor: 0.0008 }],
-    nota: 'Gorjeta pequena. Alguém gostou mesmo do scraper.',
   },
   {
     hash: '665649869f20bdc7c904065357d113b9a7dd5f655349037cef8a2f197d755313',
@@ -44,14 +43,12 @@ const TXS: Transacao[] = [
     data: '2026-08-21 18:40',
     de: [W.outraExchange],
     para: [{ endereco: W.farmacia, valor: 3.1004 }],
-    nota: 'Compra de BTC em exchange, um dia antes do pagamento do resgate.',
   },
   {
     hash: 'e013887a0278c575beb584088649f1c13c8f123ddd90cf416e3459430d9af43f',
     data: '2026-08-22 11:07',
     de: [W.farmacia],
     para: [{ endereco: W.resgate, valor: 3.1 }],
-    nota: 'Pagamento de resgate (vítima pública no site de vazamento: Farmácia Bom Preço).',
   },
   {
     hash: '20eae528a97bdb07a7e165d4ddbf53345324eb0b6cf0079f91dd01563336c6a5',
@@ -61,14 +58,12 @@ const TXS: Transacao[] = [
       { endereco: W.cafe, valor: 0.3 },
       { endereco: W.op, valor: 2.8 },
     ],
-    nota: 'Divisão do resgate em duas saídas. Uma delas vai para um endereço publicado num README. Alguém vai ter uma conversa difícil com o próprio OPSEC.',
   },
   {
     hash: '67d8cad1b574597520dae6a5181ca7a0910d45fe3f2b809b263c7860158bc0a2',
     data: '2026-09-30 22:51',
     de: [W.clienteBalcao],
     para: [{ endereco: W.balcao, valor: 0.9 }],
-    nota: 'Pagamento anterior ao vendedor. Outro acesso, outra vítima.',
   },
   {
     hash: '9bf1c9d7103c32cd850dd3ba2a014c44e9d49a58bee29c2198212b2465e0f92e',
@@ -81,7 +76,7 @@ const TXS: Transacao[] = [
     data: '2026-11-13 16:05',
     de: [W.cfQuente],
     para: [{ endereco: W.otavio, valor: 1.0021 }],
-    nota: 'Saque da CambioFácil. Rótulo da exchange (resposta a ofício, KYC): O. P**** R***, São Paulo/SP.',
+    nota: 'Saque de exchange (CambioFácil).',
   },
   {
     hash: 'a372c75c0825b0cea61d00c8e9356c26b670d43091cc4379a9ce90d4c9d92830',
@@ -95,21 +90,19 @@ const TXS: Transacao[] = [
     data: '2026-11-16 20:12',
     de: [W.op],
     para: [{ endereco: W.balcao, valor: 2.5 }],
-    nota: 'Mesmo dia em que o anúncio do Balcão virou VENDIDO.',
   },
   {
     hash: 'aeeb2c1b7387e5061fc73d3142cfec594886a3535a5616eb0769e9ce0c0dffbe',
     data: '2026-11-16 23:37',
     de: [W.balcao],
     para: [{ endereco: W.insider, valor: 0.4 }],
-    nota: 'Três horas depois de receber, o vendedor repassa uma fração. Comissão de fornecedor.',
   },
   {
     hash: '50262cecc905fea92751af7e2f5f504ab4d9d9846c227a8485dbdc7a652f2b35',
     data: '2026-11-17 10:02',
     de: [W.insider],
     para: [{ endereco: W.cfDeposito, valor: 0.4 }],
-    nota: 'Depósito na CambioFácil. Rótulo da exchange (KYC): W. S******, Osasco/SP.',
+    nota: 'Depósito em exchange (CambioFácil).',
   },
   {
     hash: '754efacf78d548129814582cfd120d70ac90f8527811dd363abbdf7905e2c7cd',
@@ -141,7 +134,7 @@ function montar(endereco: string, rotulo?: string, fixo?: { saldo: number; receb
 const carteiras: Record<string, Carteira> = {};
 for (const c of [
   montar(W.resgate, 'Publicada no site de vazamento do Maré Baixa (pagamento de resgate)'),
-  montar(W.cafe, 'Citada em README público: "me pague um café"'),
+  montar(W.cafe, 'Rótulo comunitário: endereço de doação'),
   montar(W.op),
   montar(W.balcao, 'Aparece em anúncio no mercado Balcão (pagamento)'),
   montar(W.insider, 'Deposita na CambioFácil (KYC: W. S******, Osasco/SP)'),
@@ -209,7 +202,6 @@ Tech Email: oprado.reis@correio.exemplo
 Name Server: NS1.NUVEMPARDA.EXEMPLO
 Name Server: NS2.NUVEMPARDA.EXEMPLO
 DNSSEC: unsigned
-% Privacy service: NÃO CONTRATADO (economizou R$ 29,90 por ano)
 >>> Last update of WHOIS database: 2026-11-27T06:00:00Z <<<`,
 
   'marebaixa-imprensa.exemplo': `Domain Name: MAREBAIXA-IMPRENSA.EXEMPLO
@@ -324,7 +316,7 @@ Registrant Email: abuse@nuvemparda.exemplo
     { "eventAction": "registration", "eventDate": "2015-02-10T00:00:00Z" },
     { "eventAction": "last changed", "eventDate": "2019-07-30T00:00:00Z" }
   ],
-  "remarks": [{ "description": ["Bloco da DMZ antiga. Ultima alteracao em 2019. Ninguem mexe, ninguem lembra."] }]
+  "remarks": [{ "description": ["Contato tecnico: noc@megalar.exemplo"] }]
 }`,
 
   '198.51.100.10': `{
@@ -526,9 +518,7 @@ dev. café. código. 🐙  ·  SC  ·  97 seguidores
 dev. café. código. 🐙  ·  SC  ·  97 seguidores
 
 [post · 18 nov 2026] pq msm que todo projeto vira legado no dia seguinte
-[post · 02 nov 2026] café nº 4 do dia e o bug continua lá, me olhando
-
-(O post de 20/11 não está mais aqui. Apagar depois que alguém arquivou é tipo pedir pra esquecerem que você falou.)`,
+[post · 02 nov 2026] café nº 4 do dia e o bug continua lá, me olhando`,
     },
   ],
   'megalar.exemplo/trabalhe-conosco': [
@@ -578,8 +568,7 @@ firmware 5.6.3 (2019)`,
       conteudo: `FortiGuarda SSL VPN
 Portal de acesso remoto · MegaLar
 Usuário: [          ]  Senha: [          ]  [Entrar]
-firmware 5.6.3 (2019)
-(Mesma tela, mesmo firmware. Em sete anos, nem o favicon mudou.)`,
+firmware 5.6.3 (2019)`,
     },
   ],
   'escudoprado.exemplo': [
@@ -592,7 +581,6 @@ Em breve. Resposta a incidentes para quem não pode parar.`,
       data: '2026-11-11 19:30',
       conteudo: `Escudo Prado Consultoria
 NOVO: Plantão Cyber Monday. Resposta a incidentes em até 4 horas, especialistas em varejo.
-"Os grandes ataques ao varejo vão começar pela VPN legada." (Otávio Prado Reis, fundador)
 Área do cliente: painel.escudoprado.exemplo`,
     },
   ],
@@ -769,7 +757,7 @@ const hashes: Record<string, InfoHash> = {
     primeiroVisto: '2026-11-25 23:58 UTC',
     tipo: 'Win64 EXE (PE32+), 412 KB',
     notas:
-      'Comportamento observado em sandbox: beacon HTTPS para 203.0.113.66:443 a cada 60 s; persistência por tarefa agendada (T1053.005); desativa cópias de sombra antes do payload (T1490). Strings em português ("peixe", "arrasto"). Assinatura digital inválida.',
+      'Comportamento observado em sandbox: beacon HTTPS para 203.0.113.66:443 a cada 60 s; persistência por tarefa agendada (T1053.005); desativa cópias de sombra antes do payload (T1490). Strings em português ("aguarde", "peixe"). Assinatura digital inválida.',
   },
   '08e28137d860d45af5351ce18fe491bde6df6f756840338bad6803ac3a422692': {
     nomes: ['boleto_2via.pdf.exe'],
@@ -785,7 +773,7 @@ const hashes: Record<string, InfoHash> = {
     familia: 'PUA.GameHack',
     primeiroVisto: '2021-03-15 02:10 UTC',
     tipo: 'ZIP',
-    notas: 'Pacote de cheat de 2021. Detecção baixa e irrelevante para o caso; serve para lembrar que todo mundo começa em algum lugar.',
+    notas: 'Pacote de cheat para jogo online. Injeta DLL no processo do jogo. Detecção baixa, típica de PUA.',
   },
 };
 
@@ -798,23 +786,23 @@ const busca: ResultadoBusca[] = [
   { chaves: ['megalar', 'vaga'], titulo: 'Trabalhe conosco | MegaLar', url: 'megalar.exemplo/trabalhe-conosco', trecho: 'Analista de Infraestrutura (migração de VPN legada). Início imediato.' },
   { chaves: ['megalar', 'emprego'], titulo: 'Trabalhe conosco | MegaLar', url: 'megalar.exemplo/trabalhe-conosco', trecho: 'Vagas em lojas e no corporativo de Barueri/SP.' },
   { chaves: ['megalar', 'seguranca'], titulo: 'Segurança da informação | MegaLar', url: 'megalar.exemplo/seguranca', trecho: 'Divulgação responsável de vulnerabilidades e security.txt. A MegaLar leva sua segurança a sério.' },
-  { chaves: ['megalar', 'vpn'], titulo: 'Ex-funcionários da MegaLar | Rostolivro', url: 'rostolivro.exemplo/grupos/megalar-ex-funcionarios', trecho: '"A VPN velha dos backups ainda funciona, ninguém desliga nada lá."' },
+  { chaves: ['megalar', 'vpn'], titulo: 'Ex-funcionários da MegaLar | Rostolivro', url: 'rostolivro.exemplo/grupos/megalar-ex-funcionarios', trecho: 'Grupo para ex-funcionários: vagas, rescisão, fofoca e saudade do vale-refeição.' },
   { chaves: ['megalar', 'reclama'], titulo: 'r/MegaLar: funcionários e clientes desabafando', url: 'rabisco.exemplo/r/MegaLar', trecho: 'Escala de Black Friday, sistema caindo e RH que não responde.' },
   { chaves: ['megalar', 'conectain'], titulo: 'MegaLar | Página da empresa no ConectaIn', url: 'conectain.exemplo/empresa/megalar', trecho: 'Varejo de casa e construção. 1.200 lojas. 31 mil funcionários. Vagas abertas.' },
   { chaves: ['megalar', 'ransomware'], titulo: 'Grupo ameaça varejista às vésperas da Cyber Monday | Piu', url: 'piu.exemplo/busca?q=megalar ransomware', trecho: 'Jornalistas e pesquisadores comentam o anúncio no fórum Porão.' },
-  { chaves: ['megalar', 'cyber monday'], titulo: 'MegaLar confirma Cyber Monday "maior da história"', url: 'megalar.exemplo', trecho: 'A empresa diz que "a infraestrutura está blindada". Boa sorte.' },
+  { chaves: ['megalar', 'cyber monday'], titulo: 'MegaLar confirma Cyber Monday "maior da história"', url: 'megalar.exemplo', trecho: 'A empresa diz que "a infraestrutura está blindada".' },
   // Maré Baixa
   { chaves: ['mare baixa'], titulo: 'Maré Baixa | Sala de Imprensa', url: 'marebaixa-imprensa.exemplo', trecho: 'Kit para jornalistas, comunicados oficiais e FAQ do grupo. Sim, eles têm FAQ.' },
   { chaves: ['mare baixa'], titulo: 'Maré Baixa (canal oficial) | Telegrama', url: 'telegrama.exemplo/s/marebaixa_oficial', trecho: 'Comunicados em português e em russo de tradutor automático.' },
   { chaves: ['mare baixa'], titulo: 'r/segurancainformacao: alguém sabe algo do Maré Baixa?', url: 'rabisco.exemplo/r/segurancainformacao', trecho: 'Discussão sobre o grupo, as vítimas antigas e o site de vazamento.' },
   { chaves: ['mare baixa', 'farmacia'], titulo: 'Farmácia Bom Preço confirma incidente cibernético', url: 'piu.exemplo/busca?q=farmácia bom preço', trecho: 'Em agosto, a rede de farmácias admitiu indisponibilidade e "pagamento a fornecedor de recuperação".' },
   { chaves: ['marebaixa'], titulo: 'marebaixa-imprensa.exemplo', url: 'marebaixa-imprensa.exemplo', trecho: 'Sala de imprensa do grupo. Domínio registrado em 20/11/2026.' },
-  { chaves: ['ransomware', 'varejo'], titulo: 'Previsão: ransomware no varejo na Cyber Monday | ConectaIn', url: 'conectain.exemplo/busca?q=otávio prado ransomware', trecho: 'CISO publica previsão detalhada sobre ataque ao varejo brasileiro começando por VPN legada.' },
+  { chaves: ['ransomware', 'varejo'], titulo: 'O que esperar da Cyber Monday em segurança | ConectaIn', url: 'conectain.exemplo/busca?q=otávio prado ransomware', trecho: 'Executivos do varejo comentam riscos para a temporada de Black Friday e Cyber Monday.' },
   // Kraken
   { chaves: ['kraken'], titulo: 'Kraken_CE (@Kraken_CE) | Piu', url: 'piu.exemplo/Kraken_CE', trecho: 'Streamer de Fortaleza 🌵. 31 mil seguidores. Live todo dia às 21h.' },
   { chaves: ['kraken'], titulo: 'kraken_ce | TikTaque', url: 'tiktaque.exemplo/@kraken_ce', trecho: 'Lives de jogo e muita risada. Conta criada em fevereiro de 2024.' },
   { chaves: ['kraken', 'hacker'], titulo: 'URGENTE: "hacker cearense" estaria por trás de ataque, diz perfil anônimo', url: 'piu.exemplo/busca?q=kraken hacker', trecho: 'Corrente sem fonte acusa streamer. Nenhum veículo confirma. A internet já condenou.' },
-  { chaves: ['kraken', 'fortaleza'], titulo: 'r/Fortaleza: o Kraken é daqui?', url: 'rabisco.exemplo/r/Fortaleza', trecho: 'Thread acusa streamer local; um usuário lembra que ele estava em live.' },
+  { chaves: ['kraken', 'fortaleza'], titulo: 'r/Fortaleza: o Kraken é daqui?', url: 'rabisco.exemplo/r/Fortaleza', trecho: 'Thread sobre o streamer local. Mais de 200 comentários.' },
   { chaves: ['kraken', 'preso'], titulo: 'Streamer "Kraken" é preso pela PF? Checamos: FALSO', url: 'piu.exemplo/busca?q=kraken preso', trecho: 'Montagem com logo de telejornal circula em grupos. Não houve prisão.' },
   { chaves: ['kr4k3n'], titulo: 'kr4k3n_br | perfil antigo em fórum de jogos', url: 'farejador.exemplo/?q=kr4k3n_br forumgamer', trecho: 'Resultado em cache de 2019. O fórum fechou depois de um vazamento de base.' },
   { chaves: ['kr4k3n', 'forumgamer'], titulo: 'ForumGamer vaza base de usuários (2019)', url: 'rabisco.exemplo/r/segurancainformacao', trecho: 'Base com e-mails, IPs de cadastro e hashes de senha circulou em fóruns em junho de 2019.' },
@@ -827,29 +815,30 @@ const busca: ResultadoBusca[] = [
   { chaves: ['ciso', 'megalar'], titulo: 'CISO da MegaLar fala sobre preparação para datas comerciais', url: 'conectain.exemplo/busca?q=ciso megalar', trecho: '"Quem não investe em resposta a incidentes vai investir em resgate."' },
   // Wellington
   { chaves: ['wellington saraiva'], titulo: 'Wellington Saraiva | ConectaIn', url: 'conectain.exemplo/busca?q=wellington saraiva', trecho: 'Analista de Infraestrutura Sênior na MegaLar. Active Directory, VPN, backup.' },
-  { chaves: ['wellington saraiva'], titulo: 'Wellington Saraiva | Fotogrã', url: 'fotogra.exemplo/busca?q=wellington saraiva', trecho: 'Fotos de família, churrasco e, recentemente, uma moto zero.' },
-  { chaves: ['wellington', 'moto'], titulo: 'Wellington Saraiva | Rostolivro', url: 'rostolivro.exemplo/busca?q=wellington saraiva', trecho: 'Tio Jorge comentou: "que moto é essa sobrinho, ganhou na loteria?"' },
+  { chaves: ['wellington saraiva'], titulo: 'Wellington Saraiva | Fotogrã', url: 'fotogra.exemplo/busca?q=wellington saraiva', trecho: 'Fotos de família, churrasco e passeio de domingo.' },
+  { chaves: ['wellington', 'moto'], titulo: 'Wellington Saraiva | Rostolivro', url: 'rostolivro.exemplo/busca?q=wellington saraiva', trecho: 'Perfil pessoal. Família, igreja e grupo de motociclistas de Osasco.' },
   // Thiago
   { chaves: ['thiago lemes'], titulo: 'Thiago Lemes | ConectaIn', url: 'conectain.exemplo/busca?q=thiago lemes', trecho: 'Desenvolvedor freelancer. Python, scraping, automação. Joinville/SC.' },
   { chaves: ['tblemes'], titulo: 'tblemes | CódigoHub', url: 'codigohub.exemplo/tblemes', trecho: 'Repositórios públicos de um dev de Santa Catarina. 🐙' },
   { chaves: ['tblemes'], titulo: 'Thiago L (@tblemes) | Piu', url: 'piu.exemplo/tblemes', trecho: 'dev. café. código. 🐙' },
   { chaves: ['thiago bastos lemes'], titulo: 'Meu filho Thiago Bastos Lemes... | Rostolivro', url: 'rostolivro.exemplo/busca?q=thiago bastos lemes', trecho: 'Mãe orgulhosa conta que o filho "trabalha com segurança de computador".' },
-  { chaves: ['rede-de-arrasto'], titulo: 'tblemes/rede-de-arrasto | CódigoHub', url: 'codigohub.exemplo/tblemes/rede-de-arrasto', trecho: 'Scraper acadêmico em Python. "maré baixa, peixe na rede."' },
+  { chaves: ['rede-de-arrasto'], titulo: 'tblemes/rede-de-arrasto | CódigoHub', url: 'codigohub.exemplo/tblemes/rede-de-arrasto', trecho: 'Scraper acadêmico em Python para coleta de dados públicos.' },
   { chaves: ['rede de arrasto'], titulo: 'tblemes/rede-de-arrasto | CódigoHub', url: 'codigohub.exemplo/tblemes/rede-de-arrasto', trecho: 'Scraper acadêmico em Python. Aceita PR e café.' },
   { chaves: ['peixe na rede'], titulo: 'tblemes/rede-de-arrasto: README', url: 'codigohub.exemplo/tblemes/rede-de-arrasto', trecho: '... coleta de dados públicos. maré baixa, peixe na rede. Me pague um café ...' },
-  { chaves: ['peixeboi'], titulo: 'Peixe Boi Cheats | convite do Discórdia', url: 'discordia.exemplo/convite/peixeboi', trecho: 'Servidor de 2021. O convite ainda funciona, como quase tudo que ninguém revisa.' },
+  { chaves: ['bc1qcafem6xgf8jgdyatwjudas3sqw9qe90h32s3er'], titulo: 'tblemes/rede-de-arrasto: README', url: 'codigohub.exemplo/tblemes/rede-de-arrasto', trecho: '... Gostou? Me pague um café: bc1qcafem6xgf8jgdyatwjudas3sqw9qe90h32s3er ...' },
+  { chaves: ['peixeboi'], titulo: 'Peixe Boi Cheats | convite do Discórdia', url: 'discordia.exemplo/convite/peixeboi', trecho: 'Servidor de 2021 sobre cheats e mods de jogos.' },
   { chaves: ['thi.lemes'], titulo: 'thi.lemes | Fotogrã', url: 'fotogra.exemplo/thi.lemes', trecho: 'Poucos posts. Setup, café, Oktoberfest.' },
   // Mercado e IAB
   { chaves: ['0xbalcao'], titulo: 'balcaoacessos | Telegrama', url: 'telegrama.exemplo/s/balcaoacessos', trecho: 'Canal público de um vendedor de acessos. Prévia web disponível.' },
   { chaves: ['balcao', 'acesso'], titulo: 'Mercado Balcão: anúncio "varejo BR, 1.200 lojas"', url: 'rabisco.exemplo/r/segurancainformacao', trecho: 'Pesquisadores comentam anúncio de acesso inicial a varejista brasileiro em mercado .onion.' },
-  { chaves: ['svc_vpn_backup'], titulo: 'Nenhum resultado público relevante para conta de serviço', url: 'farejador.exemplo/?q=svc_vpn_backup', trecho: 'Conta de serviço não costuma aparecer em busca. Quando aparece, é porque alguém colou onde não devia.' },
-  { chaves: ['vpn-old'], titulo: 'vpn-old.megalar.exemplo', url: 'vpn-old.megalar.exemplo', trecho: 'FortiGuarda SSL VPN. Portal de acesso remoto. Firmware de 2019.' },
+  { chaves: ['svc_vpn_backup'], titulo: 'Nenhum resultado público relevante para conta de serviço', url: 'farejador.exemplo/?q=svc_vpn_backup', trecho: 'Nenhuma página pública indexada menciona esse termo.' },
+  { chaves: ['vpn-old'], titulo: 'vpn-old.megalar.exemplo', url: 'vpn-old.megalar.exemplo', trecho: 'FortiGuarda SSL VPN · Portal de acesso remoto · MegaLar' },
   { chaves: ['fortiguarda'], titulo: 'FortiGuarda SSL VPN 5.6: falhas antigas e appliances esquecidos', url: 'rabisco.exemplo/r/segurancainformacao', trecho: 'Versões sem suporte a MFA moderno ainda aparecem expostas na internet.' },
   // CambioFácil
   { chaves: ['cambiofacil'], titulo: 'CambioFácil | Compre e venda bitcoin com Pix', url: 'farejador.exemplo/?q=cambiofacil kyc', trecho: 'Exchange brasileira com KYC. Atende ofícios de autoridades pelo canal de compliance.' },
   { chaves: ['cambio facil'], titulo: 'CambioFácil | Compre e venda bitcoin com Pix', url: 'farejador.exemplo/?q=cambiofacil kyc', trecho: 'Exchange brasileira com KYC e taxa de 0,5%.' },
   // Siri
-  { chaves: ['siri_stress'], titulo: 'u/siri_stress | Rabisco', url: 'rabisco.exemplo/u/siri_stress', trecho: 'Pergunta muito sobre redes. Muito específico sobre segunda de madrugada.' },
+  { chaves: ['siri_stress'], titulo: 'u/siri_stress | Rabisco', url: 'rabisco.exemplo/u/siri_stress', trecho: 'Usuário do Rabisco. Posts em r/redes e r/Campinas.' },
   // Lupa Ácida
   { chaves: ['lupa acida'], titulo: 'Lupa Ácida Inteligência | Curitiba', url: 'lupaacida.exemplo', trecho: 'Inteligência de ameaças com método, café e uma farmácia no térreo.' },
   // Blogs de segurança e ruído

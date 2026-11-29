@@ -73,7 +73,7 @@ export const posts: Post[] = [
   z('zz_049', 'zz_nelson', '2026-11-24 16:00', 'semana da Black Friday: congelamento de mudanças a partir de quinta. ninguém mexe em nada de produção sem falar comigo'),
   z('zz_050', 'zz_wellington', '2026-11-24 16:20', 'vou tirar sexta e segunda de folga, já tá aprovado no sistema'),
   z('zz_051', 'zz_nelson', '2026-11-24 16:21', 'logo na Black Friday, Wel?'),
-  z('zz_052', 'zz_wellington', '2026-11-24 16:25', 'banco de horas. seis anos segurando essa casa, mereço um fim de semana'),
+  z('zz_052', 'zz_wellington', '2026-11-24 16:25', 'banco de horas. tô devendo folga pra família faz tempo'),
   z('zz_053', 'zz_jonas', '2026-11-26 23:58', 'alguém viu um negócio no Piu falando que vão hackear a MegaLar? tá rodando no grupo da família', { extra: { audio: { duracao: '0:21', transcricao: 'gente, minha tia mandou print no grupo da família dizendo que um tal de Kraken vai derrubar a MegaLar segunda-feira. É verdade isso? Nelson, você tá sabendo?' } } }),
   z('zz_054', 'zz_nelson', '2026-11-27 00:30', 'tô sabendo. ninguém comenta nada fora daqui. vou acionar a consultoria'),
 ];
